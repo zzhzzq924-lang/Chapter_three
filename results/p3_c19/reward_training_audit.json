@@ -1,0 +1,16 @@
+{
+  "source": "results/p3_c16_150_event_full_gr_hm_ppo/actor_training_600/seed_{0,1,2}/training_log.json",
+  "formal_test_accessed": false,
+  "seeds": {
+    "0": {"updates":600,"rollout_steps_observed":[3,4,5,6],"forced_intervention_steps":3426,"illegal_actions":0,"episode_done_rate":0.2966666667,"truncated_rate":0.0,"gae_enabled":true,"gae_lambda":0.95,"mean_clip_fraction":0.0,"mean_abs_intervention_advantage":0.8560043,"all_losses_and_gradients_finite":true},
+    "1": {"updates":600,"rollout_steps_observed":[3,4,5,6],"forced_intervention_steps":3423,"illegal_actions":0,"episode_done_rate":0.2933333333,"truncated_rate":0.0,"gae_enabled":true,"gae_lambda":0.95,"mean_clip_fraction":0.0,"mean_abs_intervention_advantage":0.8555428,"all_losses_and_gradients_finite":true},
+    "2": {"updates":600,"rollout_steps_observed":[3,4,5,6],"forced_intervention_steps":3422,"illegal_actions":0,"episode_done_rate":0.3033333333,"truncated_rate":0.0,"gae_enabled":true,"gae_lambda":0.95,"mean_clip_fraction":0.0,"mean_abs_intervention_advantage":0.8531519,"all_losses_and_gradients_finite":true}
+  },
+  "interpretation": [
+    "Training used forced INTERVENE at every recorded rollout step; this is not the free Actor-only deployment distribution.",
+    "No illegal actions, NaN/Inf, or PPO numerical failures were observed.",
+    "A zero mean clip fraction is an observed diagnostic, not evidence that the policy is optimal.",
+    "The low explicit episode_done rate reflects short rollouts and must not be read as final-schedule failure."
+  ]
+}
+
