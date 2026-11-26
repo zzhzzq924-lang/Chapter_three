@@ -1,0 +1,30 @@
+{
+  "schema": "p3_c19_artifact_manifest_v1",
+  "formal_test_accessed": false,
+  "files": [
+    {
+      "path": "scr\\experiments\\ppo_slr\\run_p3_c19_actor_quality_diagnosis.py",
+      "size": 7816,
+      "sha256": "10b3af2f0fe8c7f68b0bc02118f28a214e1ce84cac6f3fca137b25c2be467c1a",
+      "status": "created"
+    },
+    {
+      "path": "P3_C19_PPO_ACTOR_ACTION_QUALITY_DIAGNOSIS_REPORT.md",
+      "size": 3187,
+      "sha256": "9a244f0a79f2bfe2245cc06ccc0e04f5823565ccbd559ae9c155d74b29b28f29",
+      "status": "created"
+    },
+    {
+      "path": "results\\p3_c19_actor_quality_diagnosis\\reward_training_audit.json",
+      "size": 1542,
+      "sha256": "c729e686a8e0c231aeb96523b64938e18c335d6ca86cb5a325bc71538cb824f7",
+      "status": "created"
+    },
+    {
+      "path": "results\\p3_c19_actor_quality_diagnosis\\root_cause_assessment.md",
+      "size": 2642,
+      "sha256": "cbd7e2105e442a57fa24d7735626e794c7081def52654935e1ddadb44b32d370",
+      "status": "created"
+    }
+  ]
+}
