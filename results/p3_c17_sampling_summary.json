@@ -1,0 +1,22 @@
+{
+  "status": "P3_C17_SAMPLED",
+  "records": 1665,
+  "events": 150,
+  "step_count": 0,
+  "mode_counts": {
+    "PT-only": 461,
+    "MB+PT": 730,
+    "MB-only": 474
+  },
+  "labels": {
+    "beneficial": 88,
+    "harmful": 54,
+    "equal": 1523
+  },
+  "gain_mean": -0.027033633633633637,
+  "gain_min": -4.563,
+  "gain_max": 2.346,
+  "actor_checkpoint_sha256": "b9b907e600e57cfb717d2d39142bf0a9b76b15954905e767c44e288568f70df5",
+  "gate_checkpoint_sha256": "3568bebb5706e2037bcea1463334e1f6140c8f95c17e96625723f302c45914c4",
+  "formal_test_accessed": false
+}
