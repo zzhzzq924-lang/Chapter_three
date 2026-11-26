@@ -1,0 +1,14 @@
+category,model,n,mean_J,std_J,mean_delta_J_vs_IG,improved,tied,worsened,feasible_rate,truncated,legal_different_proposals,gate_accepts,gate_rejects,acceptance_rate,harmful_acceptance_rate
+MB-only,Actor-only,8,4.9135,4.207475222743445,4.337,0,4,4,1.0,4,176,176,0,1.0,
+MB-only,IG,8,0.5765,1.1545909448804803,0.0,0,8,0,1.0,4,0,0,0,0.0,
+MB-only,P3-C18_full_GR-HM-PPO,8,0.5765,1.1545909448804803,0.0,0,8,0,1.0,4,176,0,176,0.0,0.0
+PT-only,Actor-only,8,3.255125,3.4824894988176203,0.0,0,8,0,1.0,4,160,160,0,1.0,
+PT-only,IG,8,3.255125,3.4824894988176203,0.0,0,8,0,1.0,4,0,0,0,0.0,
+PT-only,P3-C18_full_GR-HM-PPO,8,3.255125,3.4824894988176203,0.0,0,8,0,1.0,4,160,0,160,0.0,0.0
+composite-coupled,Actor-only,8,7.716625,1.8483836139651855,4.337,0,4,4,1.0,4,176,176,0,1.0,
+composite-coupled,IG,8,3.379625,3.3665288479938797,0.0,0,8,0,1.0,4,0,0,0,0.0,
+composite-coupled,P3-C18_full_GR-HM-PPO,8,3.379625,3.3665288479938797,0.0,0,8,0,1.0,4,176,0,176,0.0,0.0
+composite-independent,Actor-only,2,3.6565000000000003,1.4855,0.0,0,2,0,1.0,0,35,35,0,1.0,
+composite-independent,IG,2,3.6565000000000003,1.4855,0.0,0,2,0,1.0,0,0,0,0,0.0,
+composite-independent,P3-C18_full_GR-HM-PPO,2,3.6565000000000003,1.4855,0.0,0,2,0,1.0,0,35,0,35,0.0,0.0
+
