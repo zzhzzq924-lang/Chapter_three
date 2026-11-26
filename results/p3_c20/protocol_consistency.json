@@ -1,0 +1,39 @@
+{
+  "formal_test_accessed": false,
+  "results": [
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_only",
+      "reference_actions": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "diagnostic_protocol_actions": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "same_actions": true,
+      "reference_steps": 4,
+      "diagnostic_steps": 4,
+      "reference_J": 8.406,
+      "diagnostic_J": 8.406
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_PT_only",
+      "reference_actions": [
+        0
+      ],
+      "diagnostic_protocol_actions": [
+        0
+      ],
+      "same_actions": true,
+      "reference_steps": 1,
+      "diagnostic_steps": 1,
+      "reference_J": 0.002,
+      "diagnostic_J": 0.002
+    }
+  ]
+}
