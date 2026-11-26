@@ -1,0 +1,10 @@
+{
+  "actor_checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c16_150_event_full_gr_hm_ppo\\actor_training_600\\seed_0\\checkpoints\\policy_update_600.pt",
+  "actor_sha256": "b9b907e600e57cfb717d2d39142bf0a9b76b15954905e767c44e288568f70df5",
+  "proposal_actor": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c18_mature_composite_restoration\\proposal_actor_ppo_residual.pt",
+  "proposal_actor_sha256": "1c6bb02fdadc6ae6c86e31ede3cb172aad8a60ee4ad852c912a96144135241df",
+  "gate_checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c18_mature_composite_restoration\\risk_gate_v2_p3_c18_grouped_oof.pkl",
+  "gate_sha256": "4d3588619d5f77b046b73f26b4b648777620754ef5e704c3cba9f37203d8afab",
+  "consensus_count": 5,
+  "formal_test_accessed": false
+}
