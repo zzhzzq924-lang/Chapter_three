@@ -1,0 +1,10 @@
+category,model,n,mean_J,mean_delta_J_vs_IG,improved,tied,worsened,feasible_rate,truncated,proposal_steps,accepted_residual_steps,acceptance_rate
+MB-only,IG,8,0.5765,0.0,0,8,0,1.0,4,0,0,0.0
+MB-only,P3-C17_full_GR-HM-PPO,8,3.6353750000000002,3.058875,0,5,3,1.0,4,0,6,6.0
+PT-only,IG,8,3.255125,0.0,0,8,0,1.0,4,0,0,0.0
+PT-only,P3-C17_full_GR-HM-PPO,8,3.255125,0.0,0,8,0,1.0,4,0,0,0.0
+composite-coupled,IG,8,3.379625,0.0,0,8,0,1.0,4,0,0,0.0
+composite-coupled,P3-C17_full_GR-HM-PPO,8,6.84125,3.461625,0,4,4,1.0,4,0,7,7.0
+composite-independent,IG,2,3.6565000000000003,0.0,0,2,0,1.0,0,0,0,0.0
+composite-independent,P3-C17_full_GR-HM-PPO,2,3.6565000000000003,0.0,0,2,0,1.0,0,0,0,0.0
+
