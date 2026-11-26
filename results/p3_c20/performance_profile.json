@@ -1,0 +1,30 @@
+{
+  "formal_test_accessed": false,
+  "baseline_clone": {
+    "method": "copy.deepcopy(LocalReschedulingEnv)",
+    "typical_short_branch_seconds": 0.09974210000655148
+  },
+  "optimized_clone": {
+    "method": "copy.copy environment + copy_repair_context + mutable-state copies",
+    "typical_short_branch_seconds": 0.09415360000275541,
+    "speedup": 1.059355138138545
+  },
+  "equivalence": {
+    "trace_equal": true,
+    "steps_equal": true,
+    "final_J_equal": true,
+    "feasible_equal": true,
+    "truncated_equal": true
+  },
+  "long_branch_profile": {
+    "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_PT_only",
+    "completion_steps": 37,
+    "objective_snapshot_completion_count": 41,
+    "objective_snapshot_time_seconds": 15.78164100003778,
+    "environment_transition_time_seconds": 15.48655990001862,
+    "generated_candidate_count": 99,
+    "truncated": true
+  },
+  "interpretation": "The safe clone optimization preserves the transition trace but only modestly reduces wall time. The dominant cost is repeated _objective_snapshot/complete_remaining_by_right_shift during each environment step, not candidate-list copying. No semantic shortcut was enabled."
+}
+
