@@ -1,0 +1,49 @@
+{
+  "schema": "p3_c20_final_summary_v2",
+  "states": 551,
+  "scenario_count": 26,
+  "scenario_modes": {
+    "MB-only": 176,
+    "PT-only": 164,
+    "MB+PT": 211
+  },
+  "valid_ig_states": 71,
+  "invalid_or_truncated_states": 480,
+  "by_mode": {
+    "MB+PT": {
+      "states": 211,
+      "valid": 51,
+      "no_better": 48,
+      "better_candidate": 3,
+      "actor_worse": 4,
+      "actor_equal": 47,
+      "actor_better": 0,
+      "mean_best_gain": 0.08368627450980393,
+      "mean_actor_gain": -0.2510588235294118
+    },
+    "MB-only": {
+      "states": 176,
+      "valid": 16,
+      "no_better": 16,
+      "better_candidate": 0,
+      "actor_worse": 4,
+      "actor_equal": 12,
+      "actor_better": 0,
+      "mean_best_gain": 0.0,
+      "mean_actor_gain": -0.80025
+    },
+    "PT-only": {
+      "states": 164,
+      "valid": 4,
+      "no_better": 4,
+      "better_candidate": 0,
+      "actor_worse": 0,
+      "actor_equal": 4,
+      "actor_better": 0,
+      "mean_best_gain": 0.0,
+      "mean_actor_gain": 0.0
+    }
+  },
+  "j_tolerance": 1e-08,
+  "formal_test_accessed": false
+}
