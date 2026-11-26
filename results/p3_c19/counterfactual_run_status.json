@@ -1,0 +1,20 @@
+{
+  "manifest": "results/p3_c15_formal_composite_actor_training/manifests/p3_c15_dev_manifest.json",
+  "scenario_count": 26,
+  "attempted": true,
+  "completed_full_candidate_enumeration": false,
+  "formal_test_accessed": false,
+  "failure_mode": "runtime_too_slow_in_full_schedule_counterfactual",
+  "stack_path": "LocalReschedulingEnv._objective_snapshot -> complete_remaining_by_right_shift -> copy_repair_context",
+  "observed_issue": "per-candidate final_result repeatedly deep-copies growing repaired_map/scope_expansion_log",
+  "initial_state_smoke": {
+    "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_only",
+    "event_type": "MB+PT",
+    "coupling_label": "composite-coupled",
+    "legal_candidate_count": 5,
+    "ig_flat_action": 0,
+    "candidate_action_types": ["ALT_MACHINE_INSERT", "KEEP_RIGHT_SHIFT", "LOCAL_REINSERT", "ALT_MACHINE_INSERT", "ALT_MACHINE_INSERT"]
+  },
+  "interpretation": "No full candidate-level counts are claimed; this file records the reproducible engineering limitation and the real initial-state candidate evidence."
+}
+
