@@ -1,0 +1,9 @@
+{
+  "raw_records": 1665,
+  "usable_records": 1505,
+  "excluded_records": 160,
+  "excluded_reason": "either counterfactual infeasible or truncated",
+  "raw_events": 150,
+  "usable_events": 146,
+  "formal_test_accessed": false
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "local_path": "results\\p3_c18_mature_composite_restoration\\risk_gate_v2_p3_c18_grouped_oof.pkl",
+    "bytes": 14742074,
+    "sha256": "4D3588619D5F77B046B73F26B4B648777620754EF5E704C3CBA9F37203D8AFAB",
+    "uploaded": false
+  },
+  {
+    "local_path": "results\\p3_c18_mature_composite_restoration\\proposal_actor_ppo_residual.pt",
+    "bytes": 110695,
+    "sha256": "1C6BB02FDADC6AE6C86E31EDE3CB172AAD8A60EE4AD852C912A96144135241DF",
+    "uploaded": false
+  },
+  {
+    "local_path": "results\\p3_c18_mature_composite_restoration\\dev_evaluation\\dev_raw_results.json",
+    "bytes": 2718813,
+    "sha256": "C6E36D8F82AD9D8B5CE2471E109319BDF842C8C897B2255E90346FF5327B58C2",
+    "uploaded": false
+  },
+  {
+    "local_path": "results\\p3_c17_mature_gate_reuse\\full_decision_samples.jsonl",
+    "bytes": 2594937,
+    "sha256": "CC9061913D2BC403E09E4D02BBBA8E91C0AE9FB03A60E289BEA86ECCCAE4AD6E",
+    "uploaded": false
+  }
+]
