@@ -1,0 +1,22 @@
+[
+  {
+    "path": "results\\p3_c17_mature_gate_reuse\\full_decision_samples.jsonl",
+    "sha256": "CC9061913D2BC403E09E4D02BBBA8E91C0AE9FB03A60E289BEA86ECCCAE4AD6E",
+    "bytes": 2594937
+  },
+  {
+    "path": "results\\p3_c17_mature_gate_reuse\\risk_gate_v2_p3_c17_seed0.pkl",
+    "sha256": "3568BEBB5706E2037BCEA1463334E1F6140C8F95C17E96625723F302C45914C4",
+    "bytes": 15073300
+  },
+  {
+    "path": "results\\p3_c17_mature_gate_reuse\\dev_evaluation\\dev_results.json",
+    "sha256": "44452F9EAE118C6C1C6260A10BB61B865F53DD08F588807DB8874C3C5FCFB8FB",
+    "bytes": 2102011
+  },
+  {
+    "path": "results\\p3_c17_mature_gate_reuse\\sampling_summary.json",
+    "sha256": "50E82CFD6BB0CE8F69C124F934429A7F0E43682B9589DC4C8928B4EFDECB33A7",
+    "bytes": 574
+  }
+]
