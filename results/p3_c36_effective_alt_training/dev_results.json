@@ -1,0 +1,185 @@
+[
+  {
+    "model": "A_legacy",
+    "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_only",
+    "scenario_mode": "",
+    "J": 8.406,
+    "feasible": true,
+    "truncated": false,
+    "steps": 4,
+    "runtime_seconds": 0.1269064999942202,
+    "interventions": 4,
+    "actions": [
+      {
+        "step": 0,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 2,
+        "ig": 0
+      },
+      {
+        "step": 1,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 1,
+        "ig": 0
+      },
+      {
+        "step": 2,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 2,
+        "ig": 0
+      },
+      {
+        "step": 3,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 1,
+        "ig": 0
+      }
+    ]
+  },
+  {
+    "model": "A_legacy",
+    "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_PT_only",
+    "scenario_mode": "",
+    "J": 0.002,
+    "feasible": true,
+    "truncated": false,
+    "steps": 1,
+    "runtime_seconds": 0.05848609999520704,
+    "interventions": 0,
+    "actions": [
+      {
+        "step": 0,
+        "operator": "STOP",
+        "candidate": 0,
+        "flat": 0,
+        "ig": 0
+      }
+    ]
+  },
+  {
+    "model": "B_rank_legacy",
+    "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_only",
+    "scenario_mode": "",
+    "J": 8.406,
+    "feasible": true,
+    "truncated": false,
+    "steps": 4,
+    "runtime_seconds": 0.13899019997916184,
+    "interventions": 4,
+    "actions": [
+      {
+        "step": 0,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 2,
+        "ig": 0
+      },
+      {
+        "step": 1,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 1,
+        "ig": 0
+      },
+      {
+        "step": 2,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 2,
+        "ig": 0
+      },
+      {
+        "step": 3,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 1,
+        "ig": 0
+      }
+    ]
+  },
+  {
+    "model": "B_rank_legacy",
+    "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_PT_only",
+    "scenario_mode": "",
+    "J": 0.002,
+    "feasible": true,
+    "truncated": false,
+    "steps": 1,
+    "runtime_seconds": 0.07180950001929887,
+    "interventions": 0,
+    "actions": [
+      {
+        "step": 0,
+        "operator": "STOP",
+        "candidate": 0,
+        "flat": 0,
+        "ig": 0
+      }
+    ]
+  },
+  {
+    "model": "C_rank_relative_ig",
+    "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_only",
+    "scenario_mode": "",
+    "J": 8.406,
+    "feasible": true,
+    "truncated": false,
+    "steps": 4,
+    "runtime_seconds": 0.11502830000245012,
+    "interventions": 4,
+    "actions": [
+      {
+        "step": 0,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 2,
+        "ig": 0
+      },
+      {
+        "step": 1,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 1,
+        "ig": 0
+      },
+      {
+        "step": 2,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 2,
+        "ig": 0
+      },
+      {
+        "step": 3,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 1,
+        "ig": 0
+      }
+    ]
+  },
+  {
+    "model": "C_rank_relative_ig",
+    "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_PT_only",
+    "scenario_mode": "",
+    "J": 0.002,
+    "feasible": true,
+    "truncated": false,
+    "steps": 1,
+    "runtime_seconds": 0.05883480000193231,
+    "interventions": 0,
+    "actions": [
+      {
+        "step": 0,
+        "operator": "STOP",
+        "candidate": 0,
+        "flat": 0,
+        "ig": 0
+      }
+    ]
+  }
+]
