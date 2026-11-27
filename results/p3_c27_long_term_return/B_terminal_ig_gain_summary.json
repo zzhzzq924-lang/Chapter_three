@@ -1,0 +1,11 @@
+{
+  "label": "B_terminal_ig_gain",
+  "updates": 300,
+  "episodes": 125,
+  "env_steps": 1505,
+  "elapsed_seconds": 248.66871630001697,
+  "checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c27_long_term_return\\B_terminal_ig_gain_update_300.pt",
+  "ig_cache_count": 125,
+  "terminal_extra_nonzero": 75,
+  "formal_test_accessed": false
+}
