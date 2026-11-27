@@ -1,0 +1,810 @@
+[
+  {
+    "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_PT_only",
+    "scenario_mode": "PT-only",
+    "trace": [
+      {
+        "step": 1,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 2,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 3,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 4,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 5,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 6,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 7,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 8,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 9,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 10,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 11,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 12,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 13,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 14,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 15,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 16,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": false
+      },
+      {
+        "step": 17,
+        "action_type": null,
+        "reward": 1.0,
+        "previous_J": 0.275,
+        "current_J": 0.275,
+        "done": true
+      }
+    ],
+    "final_J": 0.275,
+    "feasible": true
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_PT_only",
+    "scenario_mode": "PT-only",
+    "trace": [
+      {
+        "step": 1,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.16499999999999998,
+        "current_J": 0.16499999999999998,
+        "done": false
+      },
+      {
+        "step": 2,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.16499999999999998,
+        "current_J": 0.16499999999999998,
+        "done": false
+      },
+      {
+        "step": 3,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.16499999999999998,
+        "current_J": 0.16499999999999998,
+        "done": false
+      },
+      {
+        "step": 4,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.16499999999999998,
+        "current_J": 0.16499999999999998,
+        "done": false
+      },
+      {
+        "step": 5,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.16499999999999998,
+        "current_J": 0.16499999999999998,
+        "done": false
+      },
+      {
+        "step": 6,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.16499999999999998,
+        "current_J": 0.16499999999999998,
+        "done": false
+      },
+      {
+        "step": 7,
+        "action_type": null,
+        "reward": 1.0,
+        "previous_J": 0.16499999999999998,
+        "current_J": 0.16499999999999998,
+        "done": true
+      }
+    ],
+    "final_J": 0.16499999999999998,
+    "feasible": true
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d2_rho2_s20261627",
+    "scenario_mode": "MB+PT",
+    "trace": [
+      {
+        "step": 1,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.003,
+        "current_J": 0.003,
+        "done": false
+      },
+      {
+        "step": 2,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.003,
+        "current_J": 0.003,
+        "done": false
+      },
+      {
+        "step": 3,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.003,
+        "current_J": 0.003,
+        "done": false
+      },
+      {
+        "step": 4,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.003,
+        "current_J": 0.003,
+        "done": false
+      },
+      {
+        "step": 5,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.003,
+        "current_J": 0.003,
+        "done": false
+      },
+      {
+        "step": 6,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.003,
+        "current_J": 0.003,
+        "done": false
+      },
+      {
+        "step": 7,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.003,
+        "current_J": 0.003,
+        "done": false
+      },
+      {
+        "step": 8,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.003,
+        "current_J": 0.003,
+        "done": false
+      },
+      {
+        "step": 9,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.003,
+        "current_J": 0.003,
+        "done": false
+      },
+      {
+        "step": 10,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.003,
+        "current_J": 0.003,
+        "done": false
+      },
+      {
+        "step": 11,
+        "action_type": null,
+        "reward": 1.0,
+        "previous_J": 0.003,
+        "current_J": 0.003,
+        "done": true
+      }
+    ],
+    "final_J": 0.003,
+    "feasible": true
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
+    "scenario_mode": "MB+PT",
+    "trace": [
+      {
+        "step": 1,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 3.579,
+        "current_J": 3.579,
+        "done": false
+      },
+      {
+        "step": 2,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 3.579,
+        "current_J": 3.579,
+        "done": false
+      },
+      {
+        "step": 3,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 3.579,
+        "current_J": 3.579,
+        "done": false
+      },
+      {
+        "step": 4,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 3.579,
+        "current_J": 3.579,
+        "done": false
+      },
+      {
+        "step": 5,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 3.579,
+        "current_J": 3.579,
+        "done": false
+      },
+      {
+        "step": 6,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 3.579,
+        "current_J": 3.579,
+        "done": false
+      },
+      {
+        "step": 7,
+        "action_type": null,
+        "reward": 1.0,
+        "previous_J": 3.579,
+        "current_J": 3.579,
+        "done": true
+      }
+    ],
+    "final_J": 3.579,
+    "feasible": true
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT_MB_only",
+    "scenario_mode": "MB-only",
+    "trace": [
+      {
+        "step": 1,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 2,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 3,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 4,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 5,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 6,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 7,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 8,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 9,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 10,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 11,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 12,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 13,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 14,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 15,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 16,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 17,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 18,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 19,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 20,
+        "action_type": null,
+        "reward": 1.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": true
+      }
+    ],
+    "final_J": 0.0,
+    "feasible": true
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_only",
+    "scenario_mode": "MB-only",
+    "trace": [
+      {
+        "step": 1,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 2,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 3,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 4,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 5,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 6,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 7,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 8,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 9,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 10,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 11,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 12,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 13,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 14,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 15,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 16,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 17,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 18,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 19,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 20,
+        "action_type": null,
+        "reward": 1.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": true
+      }
+    ],
+    "final_J": 0.0,
+    "feasible": true
+  },
+  {
+    "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT_MB_only",
+    "scenario_mode": "MB-only",
+    "trace": [
+      {
+        "step": 1,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 2,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 3,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 4,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 5,
+        "action_type": null,
+        "reward": 1.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": true
+      }
+    ],
+    "final_J": 0.0,
+    "feasible": true
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT_MB_only",
+    "scenario_mode": "MB-only",
+    "trace": [
+      {
+        "step": 1,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 2,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 3,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 4,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 5,
+        "action_type": null,
+        "reward": 0.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": false
+      },
+      {
+        "step": 6,
+        "action_type": null,
+        "reward": 1.0,
+        "previous_J": 0.0,
+        "current_J": 0.0,
+        "done": true
+      }
+    ],
+    "final_J": 0.0,
+    "feasible": true
+  }
+]
