@@ -343,6 +343,7 @@ class LocalReschedulingEnv:
             })
 
         selected = self.candidate_actions[action_index]
+        safety_penalty = 0.0
         cf_snapshot = self._counterfactual_gain(action_index)
         next_context, apply_error = apply_repair_move(self.context, selected)
         if apply_error:
@@ -397,27 +398,32 @@ class LocalReschedulingEnv:
             self.stop_reason = "stop_selected_illegal"
             self.illegal_action_count += 1
             reward += self.illegal_action_penalty
+            safety_penalty += self.illegal_action_penalty
         elif remaining_ops == 0:
             terminal_feasible = self._is_completed_schedule_feasible()
             self.done = True
             self.stop_reason = "repair_complete"
         elif consistency_errors:
             reward += self.no_candidate_penalty
+            safety_penalty += self.no_candidate_penalty
         elif support_error:
             self.done = True
             self.no_candidate_failure = True
             self.stop_reason = f"support_completion_error:{support_error}"
             reward += self.no_candidate_penalty
+            safety_penalty += self.no_candidate_penalty
         elif self.valid_action_count() <= 0:
             self.done = True
             self.no_candidate_failure = True
             self.stop_reason = "no_valid_candidate"
             reward += self.no_candidate_penalty
+            safety_penalty += self.no_candidate_penalty
         elif self.step_count >= self.max_repair_steps:
             self.done = True
             self.truncated = True
             self.stop_reason = "max_steps_reached"
             reward += self.truncated_penalty
+            safety_penalty += self.truncated_penalty
 
         if self.done and terminal_feasible and self.illegal_action_count == 0 and not self.truncated and self.reward_mode not in ("relative_ig_quality_reward", "relative_ig_quality_reward_v2"):
             reward += self.success_reward
@@ -430,6 +436,8 @@ class LocalReschedulingEnv:
             selected=selected,
             action_index=action_index,
             cf_snapshot=cf_snapshot,
+            safety_penalty=safety_penalty,
+            terminal_feasible=terminal_feasible,
         )
         self.cumulative_reward += reward
         self._build_twin_state()
@@ -481,6 +489,8 @@ class LocalReschedulingEnv:
                 selection = select_immediate_greedy_from_env(shadow, IG_LEXICOGRAPHIC)
                 shadow.step(int(selection.selected_flat_action))
             result = shadow.final_result()
+            if result.get("feasible") is not True or result.get("truncated") is True or shadow.done is not True:
+                return None
             value = result.get("final_J", result.get("J"))
             return None if value is None else float(value)
         except Exception:
@@ -1045,6 +1055,8 @@ class LocalReschedulingEnv:
         selected: RepairMove,
         action_index: int,
         cf_snapshot: Optional[Dict[str, Any]] = None,
+        safety_penalty: float = 0.0,
+        terminal_feasible: bool = False,
     ) -> Tuple[float, Dict[str, Any]]:
         base = {
             "reward_mode": self.reward_mode,
@@ -1067,8 +1079,21 @@ class LocalReschedulingEnv:
             cf_extra = float(self.counterfactual_reward_scale) * cf_gain
             terminal_extra = quality if self.done and not self.truncated else 0.0
             if self.reward_mode == "relative_ig_quality_reward_v2":
-                # v2 intentionally removes the dense previous_J-current_J term.
-                base_reward = cf_extra + terminal_extra
+                failed_terminal = bool(
+                    self.done
+                    and (
+                        self.truncated
+                        or self.illegal_action_count > 0
+                        or self.no_candidate_failure
+                        or not terminal_feasible
+                    )
+                )
+                # Safety penalties cannot be cancelled by a positive proxy gain.
+                base_reward = float(safety_penalty) if failed_terminal else (
+                    float(safety_penalty) + cf_extra + terminal_extra
+                )
+                if failed_terminal:
+                    terminal_extra = 0.0
             else:
                 base_reward = legacy_reward + cf_extra + terminal_extra
             base.update({
@@ -1083,6 +1108,9 @@ class LocalReschedulingEnv:
                 "counterfactual_reward_extra": cf_extra,
                 "ig_reference_J": self._ig_reference_J,
                 "dense_previous_current_J": legacy_reward,
+                "safety_penalty": float(safety_penalty),
+                "terminal_feasible": bool(terminal_feasible),
+                "terminal_quality_suppressed": bool(self.reward_mode == "relative_ig_quality_reward_v2" and failed_terminal) if self.reward_mode == "relative_ig_quality_reward_v2" else False,
             })
             if cf_valid:
                 assert abs(float(base["counterfactual_gain"]) - cf_gain) < 1.0e-9
