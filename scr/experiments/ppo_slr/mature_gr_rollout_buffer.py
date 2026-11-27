@@ -39,6 +39,7 @@ class MatureGRRolloutBuffer:
         # training.  When unset, mature rollout-local GAE is unchanged.
         self.advantages_override = None
         self.returns_override = None
+        self.normalized_advantages_override = None
 
     def add(self, step: MatureGRRolloutStep) -> None:
         errors = validate_step(step)
@@ -53,6 +54,7 @@ class MatureGRRolloutBuffer:
         self.bootstrap_observation = None
         self.advantages_override = None
         self.returns_override = None
+        self.normalized_advantages_override = None
 
     def set_bootstrap(self, value: float, done: bool, observation: Any = None) -> None:
         self.bootstrap_done = bool(done)
