@@ -1,0 +1,104 @@
+{
+  "A_legacy": {
+    "MB-only": {
+      "count": 8,
+      "mean_J": 4.9135,
+      "feasible_rate": 1.0,
+      "truncated_rate": 0.0,
+      "interventions": 188,
+      "mean_steps": 23.5
+    },
+    "PT-only": {
+      "count": 8,
+      "mean_J": 3.255125,
+      "feasible_rate": 1.0,
+      "truncated_rate": 0.5,
+      "interventions": 320,
+      "mean_steps": 40.5
+    },
+    "MB+PT coupled": {
+      "count": 8,
+      "mean_J": 7.716625,
+      "feasible_rate": 1.0,
+      "truncated_rate": 0.0,
+      "interventions": 192,
+      "mean_steps": 24.0
+    },
+    "MB+PT independent": {
+      "count": 2,
+      "mean_J": 3.6565000000000003,
+      "feasible_rate": 1.0,
+      "truncated_rate": 0.0,
+      "interventions": 35,
+      "mean_steps": 17.5
+    }
+  },
+  "B_rank_legacy": {
+    "MB-only": {
+      "count": 8,
+      "mean_J": 4.9135,
+      "feasible_rate": 1.0,
+      "truncated_rate": 0.0,
+      "interventions": 188,
+      "mean_steps": 23.5
+    },
+    "PT-only": {
+      "count": 8,
+      "mean_J": 3.255125,
+      "feasible_rate": 1.0,
+      "truncated_rate": 0.5,
+      "interventions": 320,
+      "mean_steps": 40.5
+    },
+    "MB+PT coupled": {
+      "count": 8,
+      "mean_J": 7.716625,
+      "feasible_rate": 1.0,
+      "truncated_rate": 0.0,
+      "interventions": 192,
+      "mean_steps": 24.0
+    },
+    "MB+PT independent": {
+      "count": 2,
+      "mean_J": 3.6565000000000003,
+      "feasible_rate": 1.0,
+      "truncated_rate": 0.0,
+      "interventions": 35,
+      "mean_steps": 17.5
+    }
+  },
+  "C_rank_relative_ig": {
+    "MB-only": {
+      "count": 8,
+      "mean_J": 4.9135,
+      "feasible_rate": 1.0,
+      "truncated_rate": 0.0,
+      "interventions": 188,
+      "mean_steps": 23.5
+    },
+    "PT-only": {
+      "count": 8,
+      "mean_J": 3.255125,
+      "feasible_rate": 1.0,
+      "truncated_rate": 0.5,
+      "interventions": 320,
+      "mean_steps": 40.5
+    },
+    "MB+PT coupled": {
+      "count": 8,
+      "mean_J": 7.716625,
+      "feasible_rate": 1.0,
+      "truncated_rate": 0.0,
+      "interventions": 192,
+      "mean_steps": 24.0
+    },
+    "MB+PT independent": {
+      "count": 2,
+      "mean_J": 3.6565000000000003,
+      "feasible_rate": 1.0,
+      "truncated_rate": 0.0,
+      "interventions": 35,
+      "mean_steps": 17.5
+    }
+  }
+}
