@@ -1,0 +1,77 @@
+{
+  "schema": "candidate_generation_summary_v1",
+  "formal_test_accessed": false,
+  "by_mode": {
+    "MB+PT": {
+      "scenarios": 10,
+      "steps": 211,
+      "generated": {
+        "ALT_MACHINE_INSERT": 77,
+        "KEEP_RIGHT_SHIFT": 211,
+        "LOCAL_REINSERT": 211
+      },
+      "legal": {
+        "ALT_MACHINE_INSERT": 77,
+        "KEEP_RIGHT_SHIFT": 211,
+        "LOCAL_REINSERT": 211
+      },
+      "executed": {
+        "ALT_MACHINE_INSERT": 4,
+        "KEEP_RIGHT_SHIFT": 207
+      },
+      "feasible_rate": 1.0,
+      "truncated": 4,
+      "original_schedule_unchanged": true,
+      "pt_invariant_failures": 0,
+      "missing_remaining_keys": 0
+    },
+    "MB-only": {
+      "scenarios": 8,
+      "steps": 176,
+      "generated": {
+        "ALT_MACHINE_INSERT": 28,
+        "KEEP_RIGHT_SHIFT": 176,
+        "LOCAL_REINSERT": 176
+      },
+      "legal": {
+        "ALT_MACHINE_INSERT": 28,
+        "KEEP_RIGHT_SHIFT": 176,
+        "LOCAL_REINSERT": 176
+      },
+      "executed": {
+        "ALT_MACHINE_INSERT": 4,
+        "KEEP_RIGHT_SHIFT": 172
+      },
+      "feasible_rate": 1.0,
+      "truncated": 4,
+      "original_schedule_unchanged": true,
+      "pt_invariant_failures": 0,
+      "missing_remaining_keys": 0
+    },
+    "PT-only": {
+      "scenarios": 8,
+      "steps": 164,
+      "generated": {
+        "STOP": 4,
+        "KEEP_RIGHT_SHIFT": 160,
+        "LOCAL_REINSERT": 160,
+        "ALT_MACHINE_INSERT": 68
+      },
+      "legal": {
+        "STOP": 4,
+        "KEEP_RIGHT_SHIFT": 160,
+        "LOCAL_REINSERT": 160,
+        "ALT_MACHINE_INSERT": 68
+      },
+      "executed": {
+        "STOP": 4,
+        "KEEP_RIGHT_SHIFT": 160
+      },
+      "feasible_rate": 1.0,
+      "truncated": 4,
+      "original_schedule_unchanged": true,
+      "pt_invariant_failures": 0,
+      "missing_remaining_keys": 0
+    }
+  }
+}
