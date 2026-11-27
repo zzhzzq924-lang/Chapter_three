@@ -50,7 +50,15 @@ def compute_mature_gr_ppo_loss_tensors(
             gae_lambda=gae_lambda,
             bootstrap_value=bootstrap_value,
         )
-    advantages = _normalize_advantages(gae["advantages"])
+    if getattr(rollout_buffer, "normalized_advantages_override", None) is not None:
+        normalized = list(rollout_buffer.normalized_advantages_override)
+        advantages = {
+            "advantages_before_norm": list(gae["advantages"]),
+            "advantages_after_norm": normalized,
+            "advantages": normalized,
+        }
+    else:
+        advantages = _normalize_advantages(gae["advantages"])
 
     objectives = []
     value_errors = []
