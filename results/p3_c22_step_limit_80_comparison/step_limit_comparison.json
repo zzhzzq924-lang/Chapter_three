@@ -1,0 +1,6392 @@
+{
+  "schema": "p3_c22_step_limit_comparison_v1",
+  "formal_test_accessed": false,
+  "caps": [
+    40,
+    80
+  ],
+  "results": [
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk07",
+      "cap": 40,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.249,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.12260610001976602,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk07",
+      "cap": 80,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.249,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.11850529999355786,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk07",
+      "cap": 40,
+      "steps": 1,
+      "truncated": false,
+      "stop_reason": "stop_selected_legal",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 16,
+      "deterministic_completion_ops": 16,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.002,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.0877584999834653,
+      "trace": [
+        {
+          "index": 0,
+          "type": "STOP"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk07",
+      "cap": 80,
+      "steps": 1,
+      "truncated": false,
+      "stop_reason": "stop_selected_legal",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 16,
+      "deterministic_completion_ops": 16,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.002,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.0868252000072971,
+      "trace": [
+        {
+          "index": 0,
+          "type": "STOP"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk07",
+      "cap": 40,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.251,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.12965879999683239,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk07",
+      "cap": 80,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.251,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.1314297000062652,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk07",
+      "cap": 40,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.249,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.1184345000074245,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk07",
+      "cap": 80,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.249,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.11591270001372322,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk07",
+      "cap": 40,
+      "steps": 1,
+      "truncated": false,
+      "stop_reason": "stop_selected_legal",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 16,
+      "deterministic_completion_ops": 16,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.003,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.08587159999297,
+      "trace": [
+        {
+          "index": 0,
+          "type": "STOP"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk07",
+      "cap": 80,
+      "steps": 1,
+      "truncated": false,
+      "stop_reason": "stop_selected_legal",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 16,
+      "deterministic_completion_ops": 16,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.003,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.08552130000316538,
+      "trace": [
+        {
+          "index": 0,
+          "type": "STOP"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk07",
+      "cap": 40,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.252,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.12762970000039786,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk07",
+      "cap": 80,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.252,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.12778979999711737,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk07",
+      "cap": 40,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.249,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.11647589999483898,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk07",
+      "cap": 80,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.249,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.11845270000048913,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk07",
+      "cap": 40,
+      "steps": 1,
+      "truncated": false,
+      "stop_reason": "stop_selected_legal",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 16,
+      "deterministic_completion_ops": 16,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.006,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.08613800001330674,
+      "trace": [
+        {
+          "index": 0,
+          "type": "STOP"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk07",
+      "cap": 80,
+      "steps": 1,
+      "truncated": false,
+      "stop_reason": "stop_selected_legal",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 16,
+      "deterministic_completion_ops": 16,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.006,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.0882648000260815,
+      "trace": [
+        {
+          "index": 0,
+          "type": "STOP"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk07",
+      "cap": 40,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.255,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.13454049997380935,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk07",
+      "cap": 80,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.255,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.13410759999533184,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk07",
+      "cap": 40,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.249,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.11774720001267269,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk07",
+      "cap": 80,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.249,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.11849419999634847,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk07",
+      "cap": 40,
+      "steps": 1,
+      "truncated": false,
+      "stop_reason": "stop_selected_legal",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 16,
+      "deterministic_completion_ops": 16,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.002,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.08358710000175051,
+      "trace": [
+        {
+          "index": 0,
+          "type": "STOP"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk07",
+      "cap": 80,
+      "steps": 1,
+      "truncated": false,
+      "stop_reason": "stop_selected_legal",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 16,
+      "deterministic_completion_ops": 16,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.002,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.08410340000409633,
+      "trace": [
+        {
+          "index": 0,
+          "type": "STOP"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk07",
+      "cap": 40,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.251,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.12911979999626055,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk07",
+      "cap": 80,
+      "steps": 4,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 5,
+      "deterministic_completion_ops": 5,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.251,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 0.13202230000752024,
+      "trace": [
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk08",
+      "cap": 40,
+      "steps": 40,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 3,
+      "completion_ops_before_finalization": 26,
+      "deterministic_completion_ops": 29,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.0,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 8.142965100007132,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk08",
+      "cap": 80,
+      "steps": 43,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 0,
+      "deterministic_completion_ops": 0,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.0,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 8.192664300004253,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk08",
+      "cap": 40,
+      "steps": 40,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 1,
+      "completion_ops_before_finalization": 179,
+      "deterministic_completion_ops": 180,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 5.068,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 16.492845800006762,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk08",
+      "cap": 80,
+      "steps": 80,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 1,
+      "completion_ops_before_finalization": 137,
+      "deterministic_completion_ops": 138,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 10.569999999999999,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 30.532402199984062,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk08",
+      "cap": 40,
+      "steps": 40,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 4,
+      "completion_ops_before_finalization": 33,
+      "deterministic_completion_ops": 37,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 5.068,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 11.923783000005642,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk08",
+      "cap": 80,
+      "steps": 44,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 0,
+      "deterministic_completion_ops": 0,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 5.068,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 12.029641900007846,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk08",
+      "cap": 40,
+      "steps": 40,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 3,
+      "completion_ops_before_finalization": 26,
+      "deterministic_completion_ops": 29,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.0,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 8.12941269998555,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk08",
+      "cap": 80,
+      "steps": 43,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 0,
+      "deterministic_completion_ops": 0,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.0,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 8.204479299980449,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk08",
+      "cap": 40,
+      "steps": 40,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 1,
+      "completion_ops_before_finalization": 179,
+      "deterministic_completion_ops": 180,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 6.507,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 16.46893689999706,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk08",
+      "cap": 80,
+      "steps": 80,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 1,
+      "completion_ops_before_finalization": 137,
+      "deterministic_completion_ops": 138,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 12.002999999999998,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 30.634888300002785,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk08",
+      "cap": 40,
+      "steps": 40,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 4,
+      "completion_ops_before_finalization": 33,
+      "deterministic_completion_ops": 37,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 6.507,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 11.955902999994578,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk08",
+      "cap": 80,
+      "steps": 44,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 0,
+      "deterministic_completion_ops": 0,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 6.507,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 12.04879030000302,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk08",
+      "cap": 40,
+      "steps": 40,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 3,
+      "completion_ops_before_finalization": 26,
+      "deterministic_completion_ops": 29,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.0,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 8.39657559999614,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk08",
+      "cap": 80,
+      "steps": 43,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 0,
+      "deterministic_completion_ops": 0,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 0.0,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 8.749067700002342,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk08",
+      "cap": 40,
+      "steps": 40,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 1,
+      "completion_ops_before_finalization": 179,
+      "deterministic_completion_ops": 180,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 9.385,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 16.536618200014345,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk08",
+      "cap": 80,
+      "steps": 80,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 1,
+      "completion_ops_before_finalization": 137,
+      "deterministic_completion_ops": 138,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 14.96,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 30.61209890001919,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk08",
+      "cap": 40,
+      "steps": 40,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 4,
+      "completion_ops_before_finalization": 33,
+      "deterministic_completion_ops": 37,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 9.385,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 11.932431100023678,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk08",
+      "cap": 80,
+      "steps": 44,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 0,
+      "deterministic_completion_ops": 0,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 9.385,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 12.054187700006878,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk08",
+      "cap": 40,
+      "steps": 40,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 3,
+      "completion_ops_before_finalization": 26,
+      "deterministic_completion_ops": 29,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 3.616,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 11.445895400014706,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_only",
+      "scenario_mode": "MB-only",
+      "base_instance": "mk08",
+      "cap": 80,
+      "steps": 43,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 0,
+      "deterministic_completion_ops": 0,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 3.616,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 11.445053200004622,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk08",
+      "cap": 40,
+      "steps": 40,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 1,
+      "completion_ops_before_finalization": 179,
+      "deterministic_completion_ops": 180,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 5.068,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 16.44190649999655,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_PT_only",
+      "scenario_mode": "PT-only",
+      "base_instance": "mk08",
+      "cap": 80,
+      "steps": 80,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 1,
+      "completion_ops_before_finalization": 137,
+      "deterministic_completion_ops": 138,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 10.569999999999999,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 30.70646480002324,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "ALT_MACHINE_INSERT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk08",
+      "cap": 40,
+      "steps": 40,
+      "truncated": true,
+      "stop_reason": "max_steps_reached",
+      "remaining_ops_before_finalization": 4,
+      "completion_ops_before_finalization": 33,
+      "deterministic_completion_ops": 37,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 5.068,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 11.904228800005512,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_PT",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk08",
+      "cap": 80,
+      "steps": 44,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 0,
+      "deterministic_completion_ops": 0,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 5.068,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 12.051127699989593,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td21_m1_d2_rho1.25_s20269510",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk07",
+      "cap": 40,
+      "steps": 21,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 0,
+      "deterministic_completion_ops": 0,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 2.1710000000000003,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 1.195025099994382,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk07_td21_m1_d2_rho1.25_s20269510",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk07",
+      "cap": 80,
+      "steps": 21,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 0,
+      "deterministic_completion_ops": 0,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 2.1710000000000003,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 1.201127299980726,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td2_m2_d2_rho1.25_s20279501",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk08",
+      "cap": 40,
+      "steps": 14,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 0,
+      "deterministic_completion_ops": 0,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 5.142,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 2.6491674999997485,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    },
+    {
+      "scenario_id": "mk08_td2_m2_d2_rho1.25_s20279501",
+      "scenario_mode": "MB+PT",
+      "base_instance": "mk08",
+      "cap": 80,
+      "steps": 14,
+      "truncated": false,
+      "stop_reason": "repair_complete",
+      "remaining_ops_before_finalization": 0,
+      "completion_ops_before_finalization": 0,
+      "deterministic_completion_ops": 0,
+      "remaining_ops_after_finalization": 0,
+      "final_J": 5.142,
+      "feasible": true,
+      "finalization_mode": "deterministic_right_shift_copy",
+      "runtime_seconds": 2.685195300000487,
+      "trace": [
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        },
+        {
+          "index": 0,
+          "type": "KEEP_RIGHT_SHIFT"
+        }
+      ]
+    }
+  ],
+  "prefix_checks": [
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 4,
+      "steps_80": 4
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_PT_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 1,
+      "steps_80": 1
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_PT",
+      "prefix_40_actions_identical": true,
+      "steps_40": 4,
+      "steps_80": 4
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 4,
+      "steps_80": 4
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_PT_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 1,
+      "steps_80": 1
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_PT",
+      "prefix_40_actions_identical": true,
+      "steps_40": 4,
+      "steps_80": 4
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 4,
+      "steps_80": 4
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_PT_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 1,
+      "steps_80": 1
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_PT",
+      "prefix_40_actions_identical": true,
+      "steps_40": 4,
+      "steps_80": 4
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 4,
+      "steps_80": 4
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_PT_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 1,
+      "steps_80": 1
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_PT",
+      "prefix_40_actions_identical": true,
+      "steps_40": 4,
+      "steps_80": 4
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 40,
+      "steps_80": 43
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_PT_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 40,
+      "steps_80": 80
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_PT",
+      "prefix_40_actions_identical": true,
+      "steps_40": 40,
+      "steps_80": 44
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 40,
+      "steps_80": 43
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_PT_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 40,
+      "steps_80": 80
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_PT",
+      "prefix_40_actions_identical": true,
+      "steps_40": 40,
+      "steps_80": 44
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 40,
+      "steps_80": 43
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_PT_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 40,
+      "steps_80": 80
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_PT",
+      "prefix_40_actions_identical": true,
+      "steps_40": 40,
+      "steps_80": 44
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 40,
+      "steps_80": 43
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_PT_only",
+      "prefix_40_actions_identical": true,
+      "steps_40": 40,
+      "steps_80": 80
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_PT",
+      "prefix_40_actions_identical": true,
+      "steps_40": 40,
+      "steps_80": 44
+    },
+    {
+      "scenario_id": "mk07_td21_m1_d2_rho1.25_s20269510",
+      "prefix_40_actions_identical": true,
+      "steps_40": 21,
+      "steps_80": 21
+    },
+    {
+      "scenario_id": "mk08_td2_m2_d2_rho1.25_s20279501",
+      "prefix_40_actions_identical": true,
+      "steps_40": 14,
+      "steps_80": 14
+    }
+  ],
+  "summary": {
+    "40": {
+      "scenarios": 26,
+      "truncated": 12,
+      "feasible_rate": 1.0,
+      "by_mode": {
+        "MB+PT": {
+          "scenarios": 10,
+          "truncated": 4,
+          "feasible_rate": 1.0,
+          "mean_steps": 21.1,
+          "mean_remaining_ops_before_finalization": 1.6,
+          "mean_deterministic_completion_ops": 16.8,
+          "mean_final_J": 3.435,
+          "mean_runtime_seconds": 5.208148729999084
+        },
+        "MB-only": {
+          "scenarios": 8,
+          "truncated": 4,
+          "feasible_rate": 1.0,
+          "mean_steps": 22.0,
+          "mean_remaining_ops_before_finalization": 1.5,
+          "mean_deterministic_completion_ops": 17.0,
+          "mean_final_J": 0.5765,
+          "mean_runtime_seconds": 4.573764062504779
+        },
+        "PT-only": {
+          "scenarios": 8,
+          "truncated": 4,
+          "feasible_rate": 1.0,
+          "mean_steps": 20.5,
+          "mean_remaining_ops_before_finalization": 0.5,
+          "mean_deterministic_completion_ops": 98.0,
+          "mean_final_J": 3.255125,
+          "mean_runtime_seconds": 8.285457825000776
+        }
+      }
+    },
+    "80": {
+      "scenarios": 26,
+      "truncated": 4,
+      "feasible_rate": 1.0,
+      "by_mode": {
+        "MB+PT": {
+          "scenarios": 10,
+          "truncated": 0,
+          "feasible_rate": 1.0,
+          "mean_steps": 22.7,
+          "mean_remaining_ops_before_finalization": 0.0,
+          "mean_deterministic_completion_ops": 2.0,
+          "mean_final_J": 3.435,
+          "mean_runtime_seconds": 5.259541959999479
+        },
+        "MB-only": {
+          "scenarios": 8,
+          "truncated": 0,
+          "feasible_rate": 1.0,
+          "mean_steps": 23.5,
+          "mean_remaining_ops_before_finalization": 0.0,
+          "mean_deterministic_completion_ops": 2.5,
+          "mean_final_J": 0.5765,
+          "mean_runtime_seconds": 4.632828674999473
+        },
+        "PT-only": {
+          "scenarios": 8,
+          "truncated": 4,
+          "feasible_rate": 1.0,
+          "mean_steps": 40.5,
+          "mean_remaining_ops_before_finalization": 0.5,
+          "mean_deterministic_completion_ops": 77.0,
+          "mean_final_J": 6.0145,
+          "mean_runtime_seconds": 15.35382111250874
+        }
+      }
+    }
+  }
+}
