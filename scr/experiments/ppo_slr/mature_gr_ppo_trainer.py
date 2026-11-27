@@ -51,8 +51,11 @@ class MatureGRPPOTrainer:
         env: Any,
         max_steps: int,
         forced_gate_id_when_legal: int | None = None,
+        reset_env: bool = True,
+        collect_final_result: bool = True,
     ) -> MatureGRRolloutBuffer:
-        env.reset()
+        if reset_env:
+            env.reset()
         buffer = MatureGRRolloutBuffer()
         accept_count = 0
         intervene_count = 0
@@ -122,7 +125,10 @@ class MatureGRPPOTrainer:
         self.last_rollout_diagnostics = {
             "rollout_steps": len(buffer),
             "episode_done": bool(env.done),
-            "final_result": env.final_result(),
+            # Finalization is an expensive deterministic evaluation and is
+            # never a policy step.  Long-horizon training may defer it until
+            # episode evaluation while legacy callers retain the old default.
+            "final_result": env.final_result() if collect_final_result else None,
             "accept_count": accept_count,
             "intervention_count": intervene_count,
             "forced_gate_id_when_legal": forced_gate_id_when_legal,
@@ -140,6 +146,12 @@ class MatureGRPPOTrainer:
         if illegal_count or empty_residual_count or hidden_cost or not validation["ok"]:
             raise RuntimeError(f"unsafe GR rollout: {self.last_rollout_diagnostics}")
         return buffer
+
+    def update_epochs(self, buffer: MatureGRRolloutBuffer, epochs: int = 4) -> list[Dict[str, Any]]:
+        """Apply PPO updates to one fixed rollout; old log-probs remain in buffer."""
+        if int(epochs) <= 0:
+            raise ValueError("epochs must be positive")
+        return [self.update_once(buffer) for _ in range(int(epochs))]
 
     def update_once(self, buffer: MatureGRRolloutBuffer) -> Dict[str, Any]:
         params_before = _snapshot_parameters(self.policy)
