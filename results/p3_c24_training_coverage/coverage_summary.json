@@ -1,0 +1,22 @@
+{
+  "schema": "p3_c24_training_coverage_v1",
+  "formal_test_accessed": false,
+  "max_repair_steps": 80,
+  "actor_sha256": "b9b907e600e57cfb717d2d39142bf0a9b76b15954905e767c44e288568f70df5",
+  "events": 150,
+  "states": 1711,
+  "generated": {
+    "KEEP_RIGHT_SHIFT": 1711,
+    "LOCAL_REINSERT": 1711,
+    "ALT_MACHINE_INSERT": 3261
+  },
+  "actor_selected": {
+    "LOCAL_REINSERT": 1709,
+    "ALT_MACHINE_INSERT": 2
+  },
+  "events_with_alt": 150,
+  "events_with_mbpt": 70,
+  "truncated_events": 0,
+  "feasible_rate": 1.0,
+  "elapsed_seconds": 99.81432879998465
+}

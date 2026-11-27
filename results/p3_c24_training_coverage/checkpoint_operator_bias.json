@@ -1,0 +1,62 @@
+{
+  "schema": "p3_c24_checkpoint_operator_bias_v1",
+  "formal_test_accessed": false,
+  "max_repair_steps": 80,
+  "results": {
+    "mature600": {
+      "checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\formal_experiments\\gr_hm_ppo_complete_training_matrix_20260720_145022\\current_all\\seed_0\\checkpoints\\policy_update_600.pt",
+      "sha256": "6362f625969415649f4831610ceed36daf18d2329da16f238401a0593227ccf1",
+      "states": 1711,
+      "selected": {
+        "LOCAL_REINSERT": 1704,
+        "ALT_MACHINE_INSERT": 7
+      },
+      "mean_alt_prob": 0.05737880276645899,
+      "alt_prob_samples": null
+    },
+    "p3c16_0": {
+      "checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c16_150_event_full_gr_hm_ppo\\actor_training_600\\seed_0\\checkpoints\\policy_update_0.pt",
+      "sha256": "0a157df9559c381201adc8c6b790038411d0bbd34d9442077f99039d4ed9e2d5",
+      "states": 1711,
+      "selected": {
+        "LOCAL_REINSERT": 1704,
+        "ALT_MACHINE_INSERT": 7
+      },
+      "mean_alt_prob": 0.05737880276645899,
+      "alt_prob_samples": null
+    },
+    "p3c16_200": {
+      "checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c16_150_event_full_gr_hm_ppo\\actor_training_600\\seed_0\\checkpoints\\policy_update_200.pt",
+      "sha256": "ebb5079f2c4787447507081d6d7ee5cb11192375349fcbc22c02576c5889dd83",
+      "states": 1711,
+      "selected": {
+        "LOCAL_REINSERT": 1709,
+        "ALT_MACHINE_INSERT": 2
+      },
+      "mean_alt_prob": 0.022191434314236265,
+      "alt_prob_samples": null
+    },
+    "p3c16_400": {
+      "checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c16_150_event_full_gr_hm_ppo\\actor_training_600\\seed_0\\checkpoints\\policy_update_400.pt",
+      "sha256": "2669d2400be92a4dae75fd4ce80b28607dcdfce82a6ee61a3d882249ffc836b9",
+      "states": 1711,
+      "selected": {
+        "LOCAL_REINSERT": 1710,
+        "ALT_MACHINE_INSERT": 1
+      },
+      "mean_alt_prob": 0.01254670368071202,
+      "alt_prob_samples": null
+    },
+    "p3c16_600": {
+      "checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c16_150_event_full_gr_hm_ppo\\actor_training_600\\seed_0\\checkpoints\\policy_update_600.pt",
+      "sha256": "b9b907e600e57cfb717d2d39142bf0a9b76b15954905e767c44e288568f70df5",
+      "states": 1711,
+      "selected": {
+        "LOCAL_REINSERT": 1709,
+        "ALT_MACHINE_INSERT": 2
+      },
+      "mean_alt_prob": 0.008949773576740134,
+      "alt_prob_samples": null
+    }
+  }
+}
