@@ -1,0 +1,11 @@
+{
+  "label": "C_global_advantage_terminal_gain",
+  "updates": 300,
+  "episodes": 124,
+  "env_steps": 1514,
+  "elapsed_seconds": 249.81795279998914,
+  "global_episode_advantage_scale": true,
+  "terminal_ig_gain": true,
+  "nonzero_terminal_extra": 70,
+  "formal_test_accessed": false
+}
