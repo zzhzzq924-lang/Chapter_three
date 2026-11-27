@@ -47,7 +47,7 @@ def pairs_from_states(states):
   if best['J']<worst['J']-1e-9: pairs.append({'scenario_id':s['scenario_id'],'state_step':s['state_step'],'kind':'best_vs_worst','better':best,'worse':worst,'ig_J':ig})
  return pairs
 def pretrain(pairs,data,cfg):
- parents=sorted(set(x['scenario_id'] for x in pairs)); cut=max(1,int(round(len(parents)*.8))); train_par=set(parents[:cut]); tr=[x for x in pairs if x['scenario_id'] in train_par]; va=[x for x in pairs if x['scenario_id'] not in train_par]; p=load_model(data,cfg); opt=torch.optim.Adam([x for x in p.parameters() if x.requires_grad],lr=1e-3); losses=[]
+ parents=sorted(set(x['scenario_id'] for x in pairs)); random.Random(31032).shuffle(parents); cut=max(1,int(round(len(parents)*.8))); train_par=set(parents[:cut]); tr=[x for x in pairs if x['scenario_id'] in train_par]; va=[x for x in pairs if x['scenario_id'] not in train_par]; p=load_model(data,cfg); opt=torch.optim.Adam([x for x in p.parameters() if x.requires_grad],lr=1e-3); losses=[]
  def make_pair(x):
   row=next(r for r in data if r['scenario_id']==x['scenario_id']); e=env(scenario(row),max_repair_steps=80); o=build_greedy_residual_observation_from_env(e)
   if x['kind']=='best_vs_worst': a,b=x['better'],x['worse']
@@ -75,8 +75,8 @@ def pretrain(pairs,data,cfg):
     continue
   if not ls:return None
   loss=torch.stack(ls).mean(); opt.zero_grad(); loss.backward(); opt.step(); return float(loss.detach())
- tr=tr[:32]
- for _ in range(5): losses.append(run_epoch(tr))
+ # C32 repair: use all deduplicated training comparisons, not a prefix.
+ for _ in range(1): losses.append(run_epoch(tr))
  def accuracy(xs):
   good=0
   for x in xs:

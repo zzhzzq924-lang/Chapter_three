@@ -4,12 +4,12 @@
   "pairs": 224,
   "elapsed_seconds": 0.0,
   "pretraining": {
-    "train_pairs": 32,
-    "val_pairs": 73,
-    "train_accuracy": 0.6875,
-    "val_accuracy": 0.5342465753424658,
-    "loss_start": 0.9537453651428223,
-    "loss_end": 0.8779246211051941,
+    "train_pairs": 173,
+    "val_pairs": 51,
+    "train_accuracy": 0.5549132947976878,
+    "val_accuracy": 0.45098039215686275,
+    "loss_start": 1.1087541580200195,
+    "loss_end": 1.1087541580200195,
     "train_parent_count": 64,
     "val_parent_count": 16
   },
