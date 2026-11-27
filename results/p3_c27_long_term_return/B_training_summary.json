@@ -1,0 +1,21 @@
+{
+  "updates": 300,
+  "episodes": 124,
+  "env_steps": 1513,
+  "elapsed_seconds": 189.50198239999008,
+  "frozen_exact": true,
+  "frozen_before": {
+    "global_encoder": "dad628b665ae5677db80f447f691815c3ab2e055119cf1d7a8ce6a563f36e275",
+    "gate_scorer": "7b58458827c2cbe3834ec8810013f1c5179ef796826c34e9a63a680e7e8f158a",
+    "external_gate_model": "0ae5d0286b79c7b8316761762094e4fe72cbf00ea57ee5fb14147f34daee6794",
+    "gate_reference_policy": "ad7753e5f965cd3009f80127e5c5748691de2f78c559c95f6e377d25eda0bde8"
+  },
+  "frozen_after": {
+    "global_encoder": "dad628b665ae5677db80f447f691815c3ab2e055119cf1d7a8ce6a563f36e275",
+    "gate_scorer": "7b58458827c2cbe3834ec8810013f1c5179ef796826c34e9a63a680e7e8f158a",
+    "external_gate_model": "0ae5d0286b79c7b8316761762094e4fe72cbf00ea57ee5fb14147f34daee6794",
+    "gate_reference_policy": "ad7753e5f965cd3009f80127e5c5748691de2f78c559c95f6e377d25eda0bde8"
+  },
+  "checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c27_long_term_return\\B_full_episode_return_update_300.pt",
+  "formal_test_accessed": false
+}

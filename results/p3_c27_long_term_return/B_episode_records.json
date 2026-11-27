@@ -1,0 +1,994 @@
+[
+  {
+    "episode_id": 1,
+    "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_PT_only",
+    "steps": 17,
+    "segments": 3,
+    "J": 0.275,
+    "feasible": true
+  },
+  {
+    "episode_id": 2,
+    "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_PT_only",
+    "steps": 7,
+    "segments": 2,
+    "J": 0.16499999999999998,
+    "feasible": true
+  },
+  {
+    "episode_id": 3,
+    "scenario_id": "mk01_td10_m1_d2_rho2_s20261627",
+    "steps": 11,
+    "segments": 2,
+    "J": 0.003,
+    "feasible": true
+  },
+  {
+    "episode_id": 4,
+    "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
+    "steps": 7,
+    "segments": 2,
+    "J": 3.579,
+    "feasible": true
+  },
+  {
+    "episode_id": 5,
+    "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT_MB_only",
+    "steps": 20,
+    "segments": 4,
+    "J": 1.603,
+    "feasible": true
+  },
+  {
+    "episode_id": 6,
+    "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_only",
+    "steps": 20,
+    "segments": 4,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 7,
+    "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT_MB_only",
+    "steps": 5,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 8,
+    "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT_MB_only",
+    "steps": 6,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 9,
+    "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_PT_only",
+    "steps": 6,
+    "segments": 1,
+    "J": 0.20700000000000002,
+    "feasible": true
+  },
+  {
+    "episode_id": 10,
+    "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_PT_only",
+    "steps": 10,
+    "segments": 2,
+    "J": 1.2570000000000001,
+    "feasible": true
+  },
+  {
+    "episode_id": 11,
+    "scenario_id": "mk01_td10_m2_d2_rho1.5_s20261638",
+    "steps": 14,
+    "segments": 3,
+    "J": 0.22200000000000003,
+    "feasible": true
+  },
+  {
+    "episode_id": 12,
+    "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT",
+    "steps": 17,
+    "segments": 3,
+    "J": 0.275,
+    "feasible": true
+  },
+  {
+    "episode_id": 13,
+    "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_PT_only",
+    "steps": 51,
+    "segments": 9,
+    "J": 1.6280000000000001,
+    "feasible": true
+  },
+  {
+    "episode_id": 14,
+    "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_PT_only",
+    "steps": 22,
+    "segments": 4,
+    "J": 2.5599999999999996,
+    "feasible": true
+  },
+  {
+    "episode_id": 15,
+    "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_MB_only",
+    "steps": 5,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 16,
+    "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_PT_only",
+    "steps": 8,
+    "segments": 2,
+    "J": 2.114,
+    "feasible": true
+  },
+  {
+    "episode_id": 17,
+    "scenario_id": "mk01_td58_m3_d8_rho2_s20261624",
+    "steps": 7,
+    "segments": 2,
+    "J": 2.464,
+    "feasible": true
+  },
+  {
+    "episode_id": 18,
+    "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT_MB_only",
+    "steps": 20,
+    "segments": 4,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 19,
+    "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT_MB_only",
+    "steps": 20,
+    "segments": 4,
+    "J": 2.795,
+    "feasible": true
+  },
+  {
+    "episode_id": 20,
+    "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_PT_only",
+    "steps": 14,
+    "segments": 3,
+    "J": 2.198,
+    "feasible": true
+  },
+  {
+    "episode_id": 21,
+    "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_PT_only",
+    "steps": 52,
+    "segments": 9,
+    "J": 1.625,
+    "feasible": true
+  },
+  {
+    "episode_id": 22,
+    "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT_PT_only",
+    "steps": 10,
+    "segments": 2,
+    "J": 1.157,
+    "feasible": true
+  },
+  {
+    "episode_id": 23,
+    "scenario_id": "mk01_td10_m1_d8_rho1.25_s20261634",
+    "steps": 13,
+    "segments": 3,
+    "J": 1.645,
+    "feasible": true
+  },
+  {
+    "episode_id": 24,
+    "scenario_id": "mk01_td67_m2_d2_rho1.5_s20261602_MB_only",
+    "steps": 6,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 25,
+    "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT",
+    "steps": 21,
+    "segments": 4,
+    "J": 1.625,
+    "feasible": true
+  },
+  {
+    "episode_id": 26,
+    "scenario_id": "mk01_td67_m2_d6_rho1.25_s20261607",
+    "steps": 6,
+    "segments": 1,
+    "J": 0.055,
+    "feasible": true
+  },
+  {
+    "episode_id": 27,
+    "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_PT_only",
+    "steps": 11,
+    "segments": 2,
+    "J": 6.348,
+    "feasible": true
+  },
+  {
+    "episode_id": 28,
+    "scenario_id": "mk01_td10_m2_d2_rho2_s20261639",
+    "steps": 14,
+    "segments": 3,
+    "J": 0.35300000000000004,
+    "feasible": true
+  },
+  {
+    "episode_id": 29,
+    "scenario_id": "mk01_td10_m1_d6_rho1.25_s20261631",
+    "steps": 11,
+    "segments": 2,
+    "J": 0.14500000000000002,
+    "feasible": true
+  },
+  {
+    "episode_id": 30,
+    "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT",
+    "steps": 17,
+    "segments": 3,
+    "J": 0.275,
+    "feasible": true
+  },
+  {
+    "episode_id": 31,
+    "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT_MB_only",
+    "steps": 6,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 32,
+    "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_PT_only",
+    "steps": 11,
+    "segments": 2,
+    "J": 2.256,
+    "feasible": true
+  },
+  {
+    "episode_id": 33,
+    "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_only",
+    "steps": 3,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 34,
+    "scenario_id": "mk01_td10_m1_d4_rho1.5_s20261629",
+    "steps": 11,
+    "segments": 2,
+    "J": 0.114,
+    "feasible": true
+  },
+  {
+    "episode_id": 35,
+    "scenario_id": "mk01_td58_m3_d6_rho1.5_s20261620",
+    "steps": 7,
+    "segments": 2,
+    "J": 3.291,
+    "feasible": true
+  },
+  {
+    "episode_id": 36,
+    "scenario_id": "mk01_td10_m2_d6_rho1.25_s20261643",
+    "steps": 15,
+    "segments": 3,
+    "J": 1.803,
+    "feasible": true
+  },
+  {
+    "episode_id": 37,
+    "scenario_id": "mk01_td10_m1_d4_rho1.25_s20261628",
+    "steps": 11,
+    "segments": 2,
+    "J": 0.113,
+    "feasible": true
+  },
+  {
+    "episode_id": 38,
+    "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_PT_only",
+    "steps": 23,
+    "segments": 4,
+    "J": 2.3659999999999997,
+    "feasible": true
+  },
+  {
+    "episode_id": 39,
+    "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_only",
+    "steps": 17,
+    "segments": 3,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 40,
+    "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_only",
+    "steps": 5,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 41,
+    "scenario_id": "mk01_td10_m1_d6_rho2_s20261633",
+    "steps": 11,
+    "segments": 2,
+    "J": 0.14700000000000002,
+    "feasible": true
+  },
+  {
+    "episode_id": 42,
+    "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT",
+    "steps": 18,
+    "segments": 3,
+    "J": 0.359,
+    "feasible": true
+  },
+  {
+    "episode_id": 43,
+    "scenario_id": "mk01_td58_m3_d4_rho1.5_s20261617",
+    "steps": 7,
+    "segments": 2,
+    "J": 3.291,
+    "feasible": true
+  },
+  {
+    "episode_id": 44,
+    "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT_MB_only",
+    "steps": 4,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 45,
+    "scenario_id": "mk01_td58_m3_d2_rho2_s20261615",
+    "steps": 7,
+    "segments": 2,
+    "J": 0.116,
+    "feasible": true
+  },
+  {
+    "episode_id": 46,
+    "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_PT_only",
+    "steps": 37,
+    "segments": 7,
+    "J": 2.52,
+    "feasible": true
+  },
+  {
+    "episode_id": 47,
+    "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_only",
+    "steps": 17,
+    "segments": 3,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 48,
+    "scenario_id": "mk01_td58_m3_d8_rho1.5_s20261623",
+    "steps": 7,
+    "segments": 2,
+    "J": 1.385,
+    "feasible": true
+  },
+  {
+    "episode_id": 49,
+    "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT",
+    "steps": 21,
+    "segments": 4,
+    "J": 0.63,
+    "feasible": true
+  },
+  {
+    "episode_id": 50,
+    "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_MB_only",
+    "steps": 6,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 51,
+    "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_only",
+    "steps": 20,
+    "segments": 4,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 52,
+    "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_only",
+    "steps": 6,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 53,
+    "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT",
+    "steps": 7,
+    "segments": 2,
+    "J": 2.52,
+    "feasible": true
+  },
+  {
+    "episode_id": 54,
+    "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT",
+    "steps": 6,
+    "segments": 1,
+    "J": 3.291,
+    "feasible": true
+  },
+  {
+    "episode_id": 55,
+    "scenario_id": "mk01_td10_m1_d2_rho1.25_s20261625",
+    "steps": 11,
+    "segments": 2,
+    "J": 0.001,
+    "feasible": true
+  },
+  {
+    "episode_id": 56,
+    "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_only",
+    "steps": 17,
+    "segments": 3,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 57,
+    "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT",
+    "steps": 5,
+    "segments": 1,
+    "J": 1.157,
+    "feasible": true
+  },
+  {
+    "episode_id": 58,
+    "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_PT_only",
+    "steps": 17,
+    "segments": 3,
+    "J": 0.275,
+    "feasible": true
+  },
+  {
+    "episode_id": 59,
+    "scenario_id": "mk01_td67_m2_d4_rho1.5_s20261605",
+    "steps": 7,
+    "segments": 2,
+    "J": 3.3270000000000004,
+    "feasible": true
+  },
+  {
+    "episode_id": 60,
+    "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT_MB_only",
+    "steps": 12,
+    "segments": 2,
+    "J": 4.34,
+    "feasible": true
+  },
+  {
+    "episode_id": 61,
+    "scenario_id": "mk01_td67_m2_d2_rho1.5_s20261602",
+    "steps": 7,
+    "segments": 2,
+    "J": 2.326,
+    "feasible": true
+  },
+  {
+    "episode_id": 62,
+    "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT_MB_only",
+    "steps": 5,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 63,
+    "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_PT_only",
+    "steps": 23,
+    "segments": 4,
+    "J": 2.3659999999999997,
+    "feasible": true
+  },
+  {
+    "episode_id": 64,
+    "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_PT_only",
+    "steps": 18,
+    "segments": 3,
+    "J": 3.291,
+    "feasible": true
+  },
+  {
+    "episode_id": 65,
+    "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_PT_only",
+    "steps": 16,
+    "segments": 3,
+    "J": 0.4650000000000001,
+    "feasible": true
+  },
+  {
+    "episode_id": 66,
+    "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT_MB_only",
+    "steps": 5,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 67,
+    "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_only",
+    "steps": 6,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 68,
+    "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_PT_only",
+    "steps": 10,
+    "segments": 2,
+    "J": 1.2570000000000001,
+    "feasible": true
+  },
+  {
+    "episode_id": 69,
+    "scenario_id": "mk01_td58_m3_d8_rho1.25_s20261622",
+    "steps": 7,
+    "segments": 2,
+    "J": 0.134,
+    "feasible": true
+  },
+  {
+    "episode_id": 70,
+    "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT",
+    "steps": 9,
+    "segments": 2,
+    "J": 4.247999999999999,
+    "feasible": true
+  },
+  {
+    "episode_id": 71,
+    "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_only",
+    "steps": 20,
+    "segments": 4,
+    "J": 1.603,
+    "feasible": true
+  },
+  {
+    "episode_id": 72,
+    "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT_MB_only",
+    "steps": 6,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 73,
+    "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_only",
+    "steps": 6,
+    "segments": 1,
+    "J": 1.444,
+    "feasible": true
+  },
+  {
+    "episode_id": 74,
+    "scenario_id": "mk01_td67_m2_d8_rho1.25_s20261610",
+    "steps": 6,
+    "segments": 1,
+    "J": 0.067,
+    "feasible": true
+  },
+  {
+    "episode_id": 75,
+    "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT",
+    "steps": 12,
+    "segments": 2,
+    "J": 2.256,
+    "feasible": true
+  },
+  {
+    "episode_id": 76,
+    "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT_PT_only",
+    "steps": 7,
+    "segments": 2,
+    "J": 4.148,
+    "feasible": true
+  },
+  {
+    "episode_id": 77,
+    "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_PT_only",
+    "steps": 7,
+    "segments": 2,
+    "J": 4.148,
+    "feasible": true
+  },
+  {
+    "episode_id": 78,
+    "scenario_id": "mk01_td67_m2_d2_rho2_s20261603",
+    "steps": 6,
+    "segments": 1,
+    "J": 0.057999999999999996,
+    "feasible": true
+  },
+  {
+    "episode_id": 79,
+    "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_only",
+    "steps": 20,
+    "segments": 4,
+    "J": 1.6119999999999999,
+    "feasible": true
+  },
+  {
+    "episode_id": 80,
+    "scenario_id": "mk01_td58_m3_d2_rho1.25_s20261613",
+    "steps": 7,
+    "segments": 2,
+    "J": 2.254,
+    "feasible": true
+  },
+  {
+    "episode_id": 81,
+    "scenario_id": "mk01_td67_m2_d8_rho2_s20261612",
+    "steps": 6,
+    "segments": 1,
+    "J": 0.07,
+    "feasible": true
+  },
+  {
+    "episode_id": 82,
+    "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT_MB_only",
+    "steps": 20,
+    "segments": 4,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 83,
+    "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT_MB_only",
+    "steps": 13,
+    "segments": 3,
+    "J": 1.1559999999999997,
+    "feasible": true
+  },
+  {
+    "episode_id": 84,
+    "scenario_id": "mk01_td10_m1_d8_rho2_s20261636",
+    "steps": 13,
+    "segments": 3,
+    "J": 1.647,
+    "feasible": true
+  },
+  {
+    "episode_id": 85,
+    "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT_MB_only",
+    "steps": 5,
+    "segments": 1,
+    "J": 2.1819999999999995,
+    "feasible": true
+  },
+  {
+    "episode_id": 86,
+    "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT_MB_only",
+    "steps": 5,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 87,
+    "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT",
+    "steps": 14,
+    "segments": 3,
+    "J": 4.319999999999999,
+    "feasible": true
+  },
+  {
+    "episode_id": 88,
+    "scenario_id": "mk01_td58_m3_d4_rho2_s20261618",
+    "steps": 7,
+    "segments": 2,
+    "J": 0.198,
+    "feasible": true
+  },
+  {
+    "episode_id": 89,
+    "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_only",
+    "steps": 4,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 90,
+    "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT_MB_only",
+    "steps": 6,
+    "segments": 1,
+    "J": 1.444,
+    "feasible": true
+  },
+  {
+    "episode_id": 91,
+    "scenario_id": "mk01_td10_m1_d8_rho1.5_s20261635",
+    "steps": 11,
+    "segments": 2,
+    "J": 3.805,
+    "feasible": true
+  },
+  {
+    "episode_id": 92,
+    "scenario_id": "mk01_td58_m3_d4_rho1.25_s20261616",
+    "steps": 7,
+    "segments": 2,
+    "J": 2.254,
+    "feasible": true
+  },
+  {
+    "episode_id": 93,
+    "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT_MB_only",
+    "steps": 17,
+    "segments": 3,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 94,
+    "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT_PT_only",
+    "steps": 8,
+    "segments": 2,
+    "J": 2.114,
+    "feasible": true
+  },
+  {
+    "episode_id": 95,
+    "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_PT_only",
+    "steps": 51,
+    "segments": 9,
+    "J": 2.731,
+    "feasible": true
+  },
+  {
+    "episode_id": 96,
+    "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_only",
+    "steps": 5,
+    "segments": 1,
+    "J": 2.1819999999999995,
+    "feasible": true
+  },
+  {
+    "episode_id": 97,
+    "scenario_id": "mk01_td58_m3_d6_rho1.25_s20261619",
+    "steps": 7,
+    "segments": 2,
+    "J": 3.29,
+    "feasible": true
+  },
+  {
+    "episode_id": 98,
+    "scenario_id": "mk01_td58_m3_d6_rho2_s20261621",
+    "steps": 7,
+    "segments": 2,
+    "J": 0.116,
+    "feasible": true
+  },
+  {
+    "episode_id": 99,
+    "scenario_id": "mk01_td10_m2_d6_rho2_s20261645",
+    "steps": 15,
+    "segments": 3,
+    "J": 1.805,
+    "feasible": true
+  },
+  {
+    "episode_id": 100,
+    "scenario_id": "mk01_td10_m1_d6_rho1.5_s20261632",
+    "steps": 11,
+    "segments": 2,
+    "J": 0.14600000000000002,
+    "feasible": true
+  },
+  {
+    "episode_id": 101,
+    "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT",
+    "steps": 11,
+    "segments": 2,
+    "J": 1.362,
+    "feasible": true
+  },
+  {
+    "episode_id": 102,
+    "scenario_id": "mk01_td10_m2_d8_rho1.25_s20261646",
+    "steps": 15,
+    "segments": 3,
+    "J": 3.8590000000000004,
+    "feasible": true
+  },
+  {
+    "episode_id": 103,
+    "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT",
+    "steps": 5,
+    "segments": 1,
+    "J": 2.183,
+    "feasible": true
+  },
+  {
+    "episode_id": 104,
+    "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT",
+    "steps": 21,
+    "segments": 4,
+    "J": 2.731,
+    "feasible": true
+  },
+  {
+    "episode_id": 105,
+    "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_only",
+    "steps": 3,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 106,
+    "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_only",
+    "steps": 13,
+    "segments": 3,
+    "J": 1.1559999999999997,
+    "feasible": true
+  },
+  {
+    "episode_id": 107,
+    "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT_MB_only",
+    "steps": 17,
+    "segments": 3,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 108,
+    "scenario_id": "mk01_td67_m2_d8_rho1.5_s20261611",
+    "steps": 6,
+    "segments": 1,
+    "J": 0.068,
+    "feasible": true
+  },
+  {
+    "episode_id": 109,
+    "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT_MB_only",
+    "steps": 3,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 110,
+    "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT_MB_only",
+    "steps": 17,
+    "segments": 3,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 111,
+    "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_PT_only",
+    "steps": 14,
+    "segments": 3,
+    "J": 5.351,
+    "feasible": true
+  },
+  {
+    "episode_id": 112,
+    "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT_MB_only",
+    "steps": 4,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 113,
+    "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_only",
+    "steps": 5,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 114,
+    "scenario_id": "mk01_td67_m2_d6_rho2_s20261609",
+    "steps": 6,
+    "segments": 1,
+    "J": 0.168,
+    "feasible": true
+  },
+  {
+    "episode_id": 115,
+    "scenario_id": "mk01_td10_m2_d6_rho1.5_s20261644",
+    "steps": 15,
+    "segments": 3,
+    "J": 1.8039999999999998,
+    "feasible": true
+  },
+  {
+    "episode_id": 116,
+    "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT",
+    "steps": 11,
+    "segments": 2,
+    "J": 1.362,
+    "feasible": true
+  },
+  {
+    "episode_id": 117,
+    "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT_PT_only",
+    "steps": 37,
+    "segments": 7,
+    "J": 2.622,
+    "feasible": true
+  },
+  {
+    "episode_id": 118,
+    "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_only",
+    "steps": 4,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 119,
+    "scenario_id": "mk01_td10_m2_d4_rho2_s20261642",
+    "steps": 15,
+    "segments": 3,
+    "J": 1.7269999999999999,
+    "feasible": true
+  },
+  {
+    "episode_id": 120,
+    "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT_MB_only",
+    "steps": 3,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 121,
+    "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT",
+    "steps": 14,
+    "segments": 3,
+    "J": 2.198,
+    "feasible": true
+  },
+  {
+    "episode_id": 122,
+    "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_only",
+    "steps": 5,
+    "segments": 1,
+    "J": 0.0,
+    "feasible": true
+  },
+  {
+    "episode_id": 123,
+    "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT_PT_only",
+    "steps": 10,
+    "segments": 2,
+    "J": 1.157,
+    "feasible": true
+  },
+  {
+    "episode_id": 124,
+    "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT_PT_only",
+    "steps": 36,
+    "segments": 6,
+    "J": 3.579,
+    "feasible": true
+  }
+]
