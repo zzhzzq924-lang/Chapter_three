@@ -1,0 +1,16 @@
+{
+  "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_PT_only",
+  "action_index": 2,
+  "snapshot": {
+    "valid": true,
+    "gain": -0.012549019607843149,
+    "ig_J": 0.275,
+    "action_J": 0.29100000000000004,
+    "reason": "evaluated"
+  },
+  "logged_gain": -0.012549019607843149,
+  "reward": -0.0031372549019607872,
+  "done": false,
+  "aligned": true,
+  "formal_test_accessed": false
+}
