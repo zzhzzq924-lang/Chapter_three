@@ -1,0 +1,17 @@
+{
+  "events_sampled": 80,
+  "states": 211,
+  "pairs": 224,
+  "elapsed_seconds": 0.0,
+  "pretraining": {
+    "train_pairs": 32,
+    "val_pairs": 73,
+    "train_accuracy": 0.6875,
+    "val_accuracy": 0.5342465753424658,
+    "loss_start": 0.9537453651428223,
+    "loss_end": 0.8779246211051941,
+    "train_parent_count": 64,
+    "val_parent_count": 16
+  },
+  "formal_test_accessed": false
+}
