@@ -1,0 +1,26 @@
+{
+  "A_legacy": {
+    "updates": 10,
+    "elapsed_seconds": 3.891187200002605,
+    "checkpoint_hash": "b346305d60d0c4cb830657f98517ef511cf0b7dd8fdb9f792189ffbe0a6313a2",
+    "frozen_parameter_max_abs_delta": 0.0,
+    "mean_operator_gradient_norm": 0.5689589800274109,
+    "mean_candidate_gradient_norm": 0.08504146598446535
+  },
+  "B_rank_legacy": {
+    "updates": 10,
+    "elapsed_seconds": 3.958916700008558,
+    "checkpoint_hash": "b11bec73b0404cfa92f06a6fae82d6285f80a1d4198e09d5ffa55926acf0ed6b",
+    "frozen_parameter_max_abs_delta": 0.0,
+    "mean_operator_gradient_norm": 1.5867357881482624,
+    "mean_candidate_gradient_norm": 0.08871742547848696
+  },
+  "C_rank_relative_ig": {
+    "updates": 10,
+    "elapsed_seconds": 8.323288999992656,
+    "checkpoint_hash": "04344357cf5c04bd6088604fda53dd00b61bbca49db8e52272e2b14cb82bd30f",
+    "frozen_parameter_max_abs_delta": 0.0,
+    "mean_operator_gradient_norm": 1.58830401315335,
+    "mean_candidate_gradient_norm": 0.08871225890234362
+  }
+}
