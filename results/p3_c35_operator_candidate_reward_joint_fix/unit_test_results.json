@@ -1,0 +1,7 @@
+{
+  "reward_sign_tests": "passed",
+  "rank_loss_finite": true,
+  "operator_gradient_direction": "passed",
+  "operator_gradient": -0.5,
+  "candidate_gradient": -0.5
+}
