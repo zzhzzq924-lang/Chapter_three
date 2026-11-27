@@ -1,0 +1,80 @@
+{
+  "formal_test_accessed": false,
+  "train_manifest": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c16_150_event_full_gr_hm_ppo\\manifests_v2\\p3_c16_train_150_manifest.json",
+  "train_manifest_sha256": "aeb7fa9ae82d992a5b7af561d64d39bf29813de0f01350b959c4d64f4b43179c",
+  "dev_manifest": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c15_formal_composite_actor_training\\manifests\\p3_c15_dev_manifest.json",
+  "dev_manifest_sha256": "89a8f49bce751cba0b4d238face5b9358cf353eaa20261dc4eca5d0c59ac7d83",
+  "start_checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c16_150_event_full_gr_hm_ppo\\actor_training_600\\seed_0\\checkpoints\\policy_update_0.pt",
+  "start_checkpoint_sha256": "0a157df9559c381201adc8c6b790038411d0bbd34d9442077f99039d4ed9e2d5",
+  "updates": 300,
+  "rollout_steps": 6,
+  "episode_cap": 80,
+  "ppo_epochs": 4,
+  "seed": 0,
+  "train_events": 150,
+  "dev_events": 26,
+  "groups": {
+    "A_reset_per_rollout": {
+      "label": "A_reset_per_rollout",
+      "continuous": false,
+      "updates": 300,
+      "total_env_steps": 1713,
+      "episode_count": 300,
+      "elapsed_seconds": 224.36235919999308,
+      "coverage_bins": {
+        "1-6": 1713
+      },
+      "checkpoints": {
+        "0": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c26_long_horizon_training\\A_reset_per_rollout\\policy_update_0.pt",
+        "100": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c26_long_horizon_training\\A_reset_per_rollout\\policy_update_100.pt",
+        "300": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c26_long_horizon_training\\A_reset_per_rollout\\policy_update_300.pt"
+      },
+      "frozen_hashes_before": {
+        "global_encoder": "dad628b665ae5677db80f447f691815c3ab2e055119cf1d7a8ce6a563f36e275",
+        "gate_scorer": "7b58458827c2cbe3834ec8810013f1c5179ef796826c34e9a63a680e7e8f158a",
+        "external_gate_model": "0ae5d0286b79c7b8316761762094e4fe72cbf00ea57ee5fb14147f34daee6794",
+        "gate_reference_policy": "ad7753e5f965cd3009f80127e5c5748691de2f78c559c95f6e377d25eda0bde8"
+      },
+      "frozen_hashes_after": {
+        "global_encoder": "dad628b665ae5677db80f447f691815c3ab2e055119cf1d7a8ce6a563f36e275",
+        "gate_scorer": "7b58458827c2cbe3834ec8810013f1c5179ef796826c34e9a63a680e7e8f158a",
+        "external_gate_model": "0ae5d0286b79c7b8316761762094e4fe72cbf00ea57ee5fb14147f34daee6794",
+        "gate_reference_policy": "ad7753e5f965cd3009f80127e5c5748691de2f78c559c95f6e377d25eda0bde8"
+      },
+      "formal_test_accessed": false
+    },
+    "B_continuous_episode": {
+      "label": "B_continuous_episode",
+      "continuous": true,
+      "updates": 300,
+      "total_env_steps": 1509,
+      "episode_count": 125,
+      "elapsed_seconds": 195.49317410000367,
+      "coverage_bins": {
+        "1-6": 712,
+        "7-20": 655,
+        "21-40": 110,
+        "41-80": 32
+      },
+      "checkpoints": {
+        "0": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c26_long_horizon_training\\B_continuous_episode\\policy_update_0.pt",
+        "100": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c26_long_horizon_training\\B_continuous_episode\\policy_update_100.pt",
+        "300": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c26_long_horizon_training\\B_continuous_episode\\policy_update_300.pt"
+      },
+      "frozen_hashes_before": {
+        "global_encoder": "dad628b665ae5677db80f447f691815c3ab2e055119cf1d7a8ce6a563f36e275",
+        "gate_scorer": "7b58458827c2cbe3834ec8810013f1c5179ef796826c34e9a63a680e7e8f158a",
+        "external_gate_model": "0ae5d0286b79c7b8316761762094e4fe72cbf00ea57ee5fb14147f34daee6794",
+        "gate_reference_policy": "ad7753e5f965cd3009f80127e5c5748691de2f78c559c95f6e377d25eda0bde8"
+      },
+      "frozen_hashes_after": {
+        "global_encoder": "dad628b665ae5677db80f447f691815c3ab2e055119cf1d7a8ce6a563f36e275",
+        "gate_scorer": "7b58458827c2cbe3834ec8810013f1c5179ef796826c34e9a63a680e7e8f158a",
+        "external_gate_model": "0ae5d0286b79c7b8316761762094e4fe72cbf00ea57ee5fb14147f34daee6794",
+        "gate_reference_policy": "ad7753e5f965cd3009f80127e5c5748691de2f78c559c95f6e377d25eda0bde8"
+      },
+      "formal_test_accessed": false
+    }
+  },
+  "dev_result_count": 0
+}
