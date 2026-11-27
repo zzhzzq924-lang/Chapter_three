@@ -39,11 +39,8 @@ def compute_mature_gr_ppo_loss_tensors(
         raw_advantages = list(rollout_buffer.advantages_override)
         gae = {
             "advantages": raw_advantages,
-            "advantages_before_norm": raw_advantages,
-            "advantages_after_norm": raw_advantages,
             "returns": list(rollout_buffer.returns_override),
         }
-        advantages = gae
     else:
         gae = compute_gae_returns(
             rewards,
@@ -53,8 +50,7 @@ def compute_mature_gr_ppo_loss_tensors(
             gae_lambda=gae_lambda,
             bootstrap_value=bootstrap_value,
         )
-    if getattr(rollout_buffer, "advantages_override", None) is None:
-        advantages = _normalize_advantages(gae["advantages"])
+    advantages = _normalize_advantages(gae["advantages"])
 
     objectives = []
     value_errors = []
