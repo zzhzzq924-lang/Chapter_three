@@ -1,0 +1,11 @@
+{
+  "label": "B_global_episode_advantage",
+  "updates": 300,
+  "episodes": 125,
+  "env_steps": 1511,
+  "elapsed_seconds": 189.3970582000038,
+  "global_episode_advantage_scale": true,
+  "terminal_ig_gain": false,
+  "nonzero_terminal_extra": 0,
+  "formal_test_accessed": false
+}
