@@ -1,0 +1,10 @@
+{
+  "train_cases": 8,
+  "dev_cases": 18,
+  "methods": [
+    "C",
+    "D"
+  ],
+  "elapsed_seconds": 524.1739183999889,
+  "formal_test_accessed": false
+}
