@@ -1,0 +1,30 @@
+{
+  "schema": "p3_c23_actual_results_summary_v1",
+  "formal_test_accessed": false,
+  "protocol": "max_repair_steps=80",
+  "mbpt_states_diagnosed": 97,
+  "mbpt_candidates_diagnosed": 326,
+  "completed_scenarios": [
+    "mk07_td467_m2_d2_rho1.25_s20261149_MB_PT",
+    "mk07_td467_m2_d2_rho1.5_s20261150_MB_PT",
+    "mk07_td467_m2_d2_rho2_s20261151_MB_PT",
+    "mk07_td467_m2_d4_rho1.25_s20261152_MB_PT",
+    "mk07_td21_m1_d2_rho1.25_s20269510",
+    "mk08_td2_m2_d2_rho1.25_s20279501"
+  ],
+  "incomplete_scenarios": [
+    "mk08_td47_m1_d2_rho1.25_s20261153_MB_PT",
+    "mk08_td47_m1_d2_rho1.5_s20261154_MB_PT",
+    "mk08_td47_m1_d2_rho2_s20261155_MB_PT",
+    "mk08_td47_m1_d4_rho1.25_s20261156_MB_PT"
+  ],
+  "valid_states": 97,
+  "strictly_better_candidate_states": 3,
+  "actor_better_states": 0,
+  "actor_worse_states": 4,
+  "root_cause": "operator_scorer strongly selects LOCAL_REINSERT and assigns near-zero masked probability to ALT_MACHINE_INSERT in the observed beneficial states",
+  "actor_retrained": false,
+  "matching_80_step_gate_trained": false,
+  "reason_not_completed": "80-step counterfactual branch evaluation on remaining MK08 coupled scenarios is computationally expensive; training data must remain MK01-MK06 and cannot use dev labels"
+}
+
