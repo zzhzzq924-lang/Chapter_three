@@ -1,0 +1,21 @@
+{
+  "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_only",
+  "steps": 4,
+  "elapsed_seconds": 0.4775534000073094,
+  "final_J": 8.406,
+  "feasible": true,
+  "truncated": false,
+  "copy_profile": {
+    "copy_count": 64,
+    "copy_elapsed_seconds": 0.2807052000425756,
+    "scope_log_length_total": 470,
+    "scope_log_copy_seconds": 6.0900027165189385e-05
+  },
+  "actions": [
+    2,
+    1,
+    2,
+    1
+  ],
+  "formal_test_accessed": false
+}

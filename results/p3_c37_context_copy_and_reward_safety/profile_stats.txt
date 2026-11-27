@@ -1,0 +1,24 @@
+         1181629 function calls (962954 primitive calls) in 0.477 seconds
+
+   Ordered by: cumulative time
+   List reduced from 299 to 15 due to restriction <15>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+201464/366    0.204    0.000    0.427    0.001 C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\copy.py:118(deepcopy)
+9745/1958    0.040    0.000    0.416    0.000 C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\copy.py:217(_deepcopy_dict)
+        4    0.000    0.000    0.394    0.098 D:\河海研究生\大论文\第三章\代码\gr_hm_ppo_staged_workspace_20260717\scr\experiments\ppo_slr\local_rescheduling_env.py:315(step)
+        6    0.001    0.000    0.324    0.054 D:\河海研究生\大论文\第三章\代码\gr_hm_ppo_staged_workspace_20260717\scr\experiments\ppo_slr\greedy_candidate_oracle.py:128(complete_remaining_by_right_shift)
+       64    0.001    0.000    0.288    0.004 D:\河海研究生\大论文\第三章\代码\gr_hm_ppo_staged_workspace_20260717\scr\experiments\ppo_slr\candidate_move_generator.py:660(apply_repair_move)
+       64    0.001    0.000    0.281    0.004 D:\河海研究生\大论文\第三章\代码\gr_hm_ppo_staged_workspace_20260717\scr\experiments\ppo_slr\candidate_move_generator.py:140(copy_repair_context)
+        4    0.000    0.000    0.249    0.062 D:\河海研究生\大论文\第三章\代码\gr_hm_ppo_staged_workspace_20260717\scr\experiments\ppo_slr\local_rescheduling_env.py:954(_objective_snapshot)
+2268/1212    0.008    0.000    0.196    0.000 C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\copy.py:191(_deepcopy_list)
+24728/17787    0.039    0.000    0.129    0.000 C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\copy.py:200(_deepcopy_tuple)
+  269/148    0.001    0.000    0.102    0.001 C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\copy.py:247(_reconstruct)
+   407623    0.068    0.000    0.068    0.000 {method 'get' of 'dict' objects}
+        1    0.000    0.000    0.057    0.057 D:\河海研究生\大论文\第三章\代码\gr_hm_ppo_staged_workspace_20260717\scr\experiments\ppo_slr\local_rescheduling_env.py:499(final_result)
+        4    0.000    0.000    0.047    0.012 D:\河海研究生\大论文\第三章\代码\gr_hm_ppo_staged_workspace_20260717\scr\experiments\ppo_slr\local_rescheduling_env.py:927(_build_twin_state)
+        1    0.000    0.000    0.038    0.038 D:\河海研究生\大论文\第三章\代码\gr_hm_ppo_staged_workspace_20260717\scr\experiments\ppo_slr\local_rescheduling_env.py:1026(_is_completed_schedule_feasible)
+        4    0.000    0.000    0.036    0.009 D:\河海研究生\大论文\第三章\代码\gr_hm_ppo_staged_workspace_20260717\scr\experiments\ppo_slr\local_rescheduling_env.py:862(_complete_support_operations_until_next_decision_ready)
+
+
+
