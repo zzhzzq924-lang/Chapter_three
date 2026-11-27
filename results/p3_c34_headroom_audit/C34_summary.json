@@ -1,0 +1,25 @@
+{
+  "solver_available": false,
+  "solver_check": "No CP-SAT/OR-Tools model matching RepairContext was found in the project",
+  "dev_coupled_cases": 8,
+  "dev_independent_cases": 2,
+  "methods": [
+    "C",
+    "D"
+  ],
+  "formal_test_accessed": false,
+  "C": {
+    "mean_J": 3.379625,
+    "mean_steps": 24.0,
+    "mean_evaluations": 51.0,
+    "interventions": 0,
+    "feasible_rate": 1.0
+  },
+  "D": {
+    "mean_J": 3.379625,
+    "mean_steps": 24.0,
+    "mean_evaluations": 40.0,
+    "interventions": 0,
+    "feasible_rate": 1.0
+  }
+}
