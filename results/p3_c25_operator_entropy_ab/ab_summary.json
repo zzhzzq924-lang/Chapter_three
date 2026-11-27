@@ -1,0 +1,26 @@
+{
+  "formal_test_accessed": false,
+  "updates": 100,
+  "start_checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c16_150_event_full_gr_hm_ppo\\actor_training_600\\seed_0\\checkpoints\\policy_update_0.pt",
+  "start_sha256": "0a157df9559c381201adc8c6b790038411d0bbd34d9442077f99039d4ed9e2d5",
+  "A_operator_entropy_coef": 0.0,
+  "B_extra_operator_entropy_coef": 0.05,
+  "seeds": [
+    91000
+  ],
+  "A_original": {
+    "checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c25_operator_entropy_ab\\A_original_policy_update_100.pt",
+    "checkpoint_sha256": "a7ba0926998359e6310db66d2dc5ad9181acbe240bbf4c4f9a4c8a4ca4fd4bfa",
+    "logs": 100,
+    "eval_episodes": 18,
+    "operator_selected_alt": 0
+  },
+  "B_operator_entropy": {
+    "checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c25_operator_entropy_ab\\B_operator_entropy_policy_update_100.pt",
+    "checkpoint_sha256": "c4703dc2bec90adbd08cac4e14fad244b7191f794591472e58123f19cc68a027",
+    "logs": 100,
+    "eval_episodes": 18,
+    "operator_selected_alt": 0
+  },
+  "elapsed_seconds": 288.16339999999036
+}
