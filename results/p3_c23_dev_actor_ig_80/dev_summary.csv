@@ -1,0 +1,10 @@
+category,model,n,mean_J,mean_delta_J_vs_IG,improved,tied,worsened,feasible_rate,truncated,mean_steps
+MB-only,Actor-only,8,4.9135,4.337,0,4,4,1.0,0,23.5
+MB-only,IG,8,0.5765,0.0,0,8,0,1.0,0,23.5
+PT-only,Actor-only,8,3.255125,-2.7593749999999995,4,4,0,1.0,4,40.5
+PT-only,IG,8,6.0145,0.0,0,8,0,1.0,4,40.5
+composite-coupled,Actor-only,8,7.716625,4.337,0,4,4,1.0,0,24
+composite-coupled,IG,8,3.379625,0.0,0,8,0,1.0,0,24
+composite-independent,Actor-only,2,3.6565000000000003,0.0,0,2,0,1.0,0,17.5
+composite-independent,IG,2,3.6565000000000003,0.0,0,2,0,1.0,0,17.5
+
