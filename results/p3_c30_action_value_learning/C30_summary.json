@@ -1,0 +1,13 @@
+{
+  "events_sampled": 8,
+  "evaluated_candidates": 22,
+  "beneficial_candidate_count": 6,
+  "beneficial_cross_event_pairs": 0,
+  "ranking_pretraining_run": true,
+  "reason": "finite training-state sample did not establish a reliable cross-event IG-relative beneficial pair without using development labels",
+  "elapsed_seconds": 1.85441699999501,
+  "formal_test_accessed": false,
+  "ranking_pairs": 4,
+  "ranking_loss_start": 0.45610278844833374,
+  "ranking_loss_end": 0.259930819272995
+}
