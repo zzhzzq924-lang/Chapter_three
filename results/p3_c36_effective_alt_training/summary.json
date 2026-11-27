@@ -1,0 +1,15 @@
+{
+  "formal_test_accessed": false,
+  "start_checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c16_150_event_full_gr_hm_ppo\\actor_training_600\\seed_0\\checkpoints\\policy_update_0.pt",
+  "start_hash": "bfc64c8efb57ef1f0ec4ac3501772cbbf868d3bbfbfd31b6e54ff1491ead41d2",
+  "rank_pair_count": 349,
+  "rank_parent_count": 150,
+  "rank_events_requested": 150,
+  "updates": 10,
+  "models": [
+    "A_legacy",
+    "B_rank_legacy",
+    "C_rank_relative_ig"
+  ],
+  "dev_count": 6
+}

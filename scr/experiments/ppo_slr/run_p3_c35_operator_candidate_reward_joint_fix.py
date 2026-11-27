@@ -4,7 +4,7 @@ The script is intentionally development-only: it reads MK01--MK06 train and
 MK07--MK08 dev manifests and never touches MK09--MK10.
 """
 from __future__ import annotations
-import argparse, copy, json, sys, time
+import argparse, copy, json, os, sys, time
 from pathlib import Path
 import torch
 
@@ -22,7 +22,7 @@ from greedy_candidate_oracle import evaluate_candidate
 TRAIN_MANIFEST=ROOT/'results/p3_c16_150_event_full_gr_hm_ppo/manifests_v2/p3_c16_train_150_manifest.json'
 DEV_MANIFEST=ROOT/'results/p3_c15_formal_composite_actor_training/manifests/p3_c15_dev_manifest.json'
 START=ROOT/'results/p3_c16_150_event_full_gr_hm_ppo/actor_training_600/seed_0/checkpoints/policy_update_0.pt'
-OUT=ROOT/'results/p3_c35_operator_candidate_reward_joint_fix'
+OUT=Path(os.environ.get('P3_TRAINING_OUTPUT_DIR', str(ROOT/'results/p3_c35_operator_candidate_reward_joint_fix')))
 CAP=80; ROLLOUT=6; EPOCHS=4
 
 def make_env(scenario_obj, max_steps=CAP, reward_mode='legacy'):
@@ -53,18 +53,26 @@ def make_policy(seed=735):
 
 def action_pair(obs, env):
     cands=env.get_candidate_actions(); ig=int(obs.greedy_flat_action_index); rows=[]
+    ig_metrics,_,ig_error=evaluate_candidate(env.context,cands[ig],env.objective_weights)
+    if ig_error or ig_metrics is None: return None
+    ig_J=float(ig_metrics.get('J',1e9)); EPS=1e-9
     for flat,move in enumerate(cands):
         if flat==ig or not obs.original_flat_action_mask[flat] or flat>=len(cands): continue
         try:
             op,cid=obs.action_view.original_view.from_flat_index(flat)
             metrics,_,err=evaluate_candidate(env.context,move,env.objective_weights)
             if err or metrics is None: continue
-            j=float(metrics.get('J',1e9)); rows.append((j,op,cid,flat))
+            j=float(metrics.get('J',1e9)); label='beneficial' if j < ig_J-EPS else ('harmful' if j > ig_J+EPS else 'equal'); rows.append((j,op,cid,flat,label))
         except Exception: continue
     if len(rows)<2: return None
-    rows.sort(key=lambda x:x[0]); best,worst=rows[0],rows[-1]
-    if best[0] >= worst[0]-1e-9: return None
-    return (copy.deepcopy(obs),int(best[1]),int(best[2]),int(worst[1]),int(worst[2]),1.0, best[0], worst[0])
+    rows.sort(key=lambda x:x[0]); beneficial=[r for r in rows if r[4]=='beneficial']; harmful_or_equal=[r for r in rows if r[4] in ('harmful','equal')]
+    if beneficial and harmful_or_equal:
+        best=min(beneficial,key=lambda x:x[0]); worst=max(harmful_or_equal,key=lambda x:x[0])
+    else:
+        # Residual-internal ranking is valid even when all candidates are on one side of IG.
+        best,worst=rows[0],rows[-1]
+        if best[0] >= worst[0]-EPS: return None
+    return (copy.deepcopy(obs),int(best[1]),int(best[2]),int(worst[1]),int(worst[2]),1.0, best[0], worst[0], ig_J, best[4], worst[4])
 
 def collect_rank_pairs(scenarios, max_events=16):
     pairs=[]; meta=[]
@@ -74,7 +82,7 @@ def collect_rank_pairs(scenarios, max_events=16):
             obs=build_greedy_residual_observation_from_env(env)
             pair=action_pair(obs,env)
             if pair:
-                pairs.append(pair[:6]); meta.append({'scenario_id':scenario.scenario_id,'phase':phase,'best_J':pair[6],'worst_J':pair[7]})
+                pairs.append(pair[:6]); meta.append({'scenario_id':scenario.scenario_id,'phase':phase,'ig_J':pair[8],'best_J':pair[6],'worst_J':pair[7],'best_label':pair[9],'worst_label':pair[10]})
             if env.done: break
             env.step(obs.greedy_flat_action_index)
     return pairs,meta
@@ -105,15 +113,15 @@ def evaluate(policy,scenarios,label):
     return rows
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--updates',type=int,default=30); ap.add_argument('--rank-epochs',type=int,default=20); ap.add_argument('--dev-limit',type=int,default=None); ap.add_argument('--train-limit',type=int,default=24); args=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument('--updates',type=int,default=30); ap.add_argument('--rank-epochs',type=int,default=20); ap.add_argument('--dev-limit',type=int,default=None); ap.add_argument('--train-limit',type=int,default=24); ap.add_argument('--rank-events',type=int,default=16); args=ap.parse_args()
     OUT.mkdir(parents=True,exist_ok=True); train=load_scenarios(TRAIN_MANIFEST); dev=load_scenarios(DEV_MANIFEST)
-    pairs,meta=collect_rank_pairs(train); common={'formal_test_accessed':False,'start_checkpoint':str(START),'start_hash':parameter_hash(make_policy()),'rank_pair_count':len(pairs),'rank_parent_count':len(set(x['scenario_id'] for x in meta))}
+    pairs,meta=collect_rank_pairs(train, max_events=min(int(args.rank_events),len(train))); common={'formal_test_accessed':False,'start_checkpoint':str(START),'start_hash':parameter_hash(make_policy()),'rank_pair_count':len(pairs),'rank_parent_count':len(set(x['scenario_id'] for x in meta)),'rank_events_requested':int(args.rank_events)}
     all_eval=[]; train_logs={}; pretrain_logs={}
-    for label,reward_mode,do_rank in [('A_legacy','legacy',False),('B_rank_legacy','legacy',True),('C_rank_relative_ig','relative_ig_quality_reward',True)]:
+    for label,reward_mode,do_rank in [('A_legacy','legacy',False),('B_rank_legacy','legacy',True),('C_rank_relative_ig','relative_ig_quality_reward_v2',True)]:
         p=make_policy(seed=735); pre=[]
         frozen_before=frozen_snapshot(p)
         if do_rank: pre=pretrain(p,pairs,args.rank_epochs); pretrain_logs[label]=pre
-        trainer=GreedyResidualPPOTrainer(p,train[:int(args.train_limit)],{'seed':735,'learning_rate':1e-4,'rollout_steps':ROLLOUT,'ppo_epochs':EPOCHS,'clip_range':0.2,'value_coefficient':0.5,'entropy_coefficient':0.01,'gamma':0.99,'gae_lambda':0.95,'max_grad_norm':0.5,'max_episode_steps':CAP,'forced_gate_id':INTERVENE,'reward_mode':reward_mode,'counterfactual_reward_scale':0.25,'environment_factory':make_env})
+        trainer=GreedyResidualPPOTrainer(p,train[:int(args.train_limit)],{'seed':735,'learning_rate':1e-4,'rollout_steps':ROLLOUT,'ppo_epochs':EPOCHS,'clip_range':0.2,'value_coefficient':0.5,'entropy_coefficient':0.01,'gamma':0.99,'gae_lambda':0.95,'max_grad_norm':0.5,'max_episode_steps':CAP,'forced_gate_id':INTERVENE,'reward_mode':reward_mode,'counterfactual_reward_scale':0.25,'environment_factory':make_env,'rank_pairs':pairs if do_rank else [],'rank_loss_coefficient':0.1 if do_rank else 0.0})
         logs=[]; start=time.perf_counter()
         for u in range(1,int(args.updates)+1):
             logs.append(trainer.run_update(u)['update_row'])

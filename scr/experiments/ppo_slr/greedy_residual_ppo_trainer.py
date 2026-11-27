@@ -11,6 +11,7 @@ import torch
 
 from greedy_residual_observation import build_greedy_residual_observation_from_env
 from greedy_residual_ppo_loss import compute_greedy_residual_ppo_loss_tensors
+from greedy_residual_rank_loss import cross_operator_pairwise_rank_loss
 from greedy_residual_rollout_buffer import GreedyResidualRolloutBuffer, step_from_observation_decision
 from gr_p2_smoke_utils import make_immediate_env
 
@@ -38,6 +39,8 @@ class GreedyResidualPPOTrainer:
         self.episodes_completed = 0
         self.episode_rows: List[Dict[str, Any]] = []
         self.step_rows: List[Dict[str, Any]] = []
+        self.rank_pairs = list(self.config.get("rank_pairs", []))
+        self.rank_loss_coefficient = float(self.config.get("rank_loss_coefficient", 0.0))
 
     def run_update(self, update: int) -> Dict[str, Any]:
         rollout = self._collect_rollout(update)
@@ -74,8 +77,15 @@ class GreedyResidualPPOTrainer:
                 gamma=float(self.config["gamma"]),
                 gae_lambda=float(self.config["gae_lambda"]),
             )
+            ppo_loss_tensor = loss["total_loss_tensor"]
+            if self.rank_pairs and self.rank_loss_coefficient > 0.0:
+                rank_payload = cross_operator_pairwise_rank_loss(self.policy, self.rank_pairs)
+                rank_loss_tensor = rank_payload["loss_tensor"]
+            else:
+                rank_loss_tensor = ppo_loss_tensor.new_zeros(())
+            total_update_loss = ppo_loss_tensor + self.rank_loss_coefficient * rank_loss_tensor
             self.optimizer.zero_grad(set_to_none=True)
-            loss["total_loss_tensor"].backward()
+            total_update_loss.backward()
             gradients = {
                 "gate_gradient_norm": _gradient_norm(self.policy, "gate_scorer"),
                 "operator_gradient_norm": _gradient_norm(self.policy, "operator_scorer"),
@@ -95,6 +105,9 @@ class GreedyResidualPPOTrainer:
                 "value_loss": loss["value_loss"],
                 "entropy_loss": loss["entropy_loss"],
                 "total_loss": loss["total_loss"],
+                "rank_loss": float(rank_loss_tensor.detach().item()),
+                "rank_loss_coefficient": self.rank_loss_coefficient,
+                "total_update_loss": float(total_update_loss.detach().item()),
                 "approximate_KL": loss["approx_kl"],
                 "clip_fraction": loss["clip_fraction"],
                 "mean_entropy": loss["mean_entropy"],

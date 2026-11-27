@@ -1,4 +1,5 @@
 import copy
+import math
 import time
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
@@ -248,7 +249,7 @@ class LocalReschedulingEnv:
             self.objective_error = support_error
         self._refresh_candidates()
         self._build_twin_state()
-        if self.reward_mode == "relative_ig_quality_reward":
+        if self.reward_mode in ("relative_ig_quality_reward", "relative_ig_quality_reward_v2"):
             self._ig_reference_J = self._compute_ig_reference_J()
         return self.get_twin_state()
 
@@ -342,7 +343,7 @@ class LocalReschedulingEnv:
             })
 
         selected = self.candidate_actions[action_index]
-        counterfactual_gain = self._counterfactual_gain(action_index)
+        cf_snapshot = self._counterfactual_gain(action_index)
         next_context, apply_error = apply_repair_move(self.context, selected)
         if apply_error:
             self.done = True
@@ -418,7 +419,7 @@ class LocalReschedulingEnv:
             self.stop_reason = "max_steps_reached"
             reward += self.truncated_penalty
 
-        if self.done and terminal_feasible and self.illegal_action_count == 0 and not self.truncated and self.reward_mode != "relative_ig_quality_reward":
+        if self.done and terminal_feasible and self.illegal_action_count == 0 and not self.truncated and self.reward_mode not in ("relative_ig_quality_reward", "relative_ig_quality_reward_v2"):
             reward += self.success_reward
 
         legacy_reward = reward
@@ -428,6 +429,7 @@ class LocalReschedulingEnv:
             current_J=current_J,
             selected=selected,
             action_index=action_index,
+            cf_snapshot=cf_snapshot,
         )
         self.cumulative_reward += reward
         self._build_twin_state()
@@ -440,29 +442,32 @@ class LocalReschedulingEnv:
             "raw_reward": reward,
             "legacy_raw_reward": legacy_reward,
             "objective_error": self.objective_error or "",
-            "counterfactual_gain": counterfactual_gain,
             **reward_mode_extra,
         })
         self._record_environment_transition(transition_start)
         return self.get_twin_state(), reward, self.done, info
 
-    def _counterfactual_gain(self, action_index: int) -> float:
+    def _counterfactual_gain(self, action_index: int) -> Dict[str, Any]:
         """Same-state deterministic continuation gain relative to the IG move."""
-        if self.reward_mode != "relative_ig_quality_reward" or self.context is None:
-            return 0.0
+        if self.reward_mode not in ("relative_ig_quality_reward", "relative_ig_quality_reward_v2") or self.context is None:
+            return {"valid": False, "gain": None, "ig_J": None, "action_J": None, "reason": "reward_mode_disabled"}
         if not (0 <= int(action_index) < len(self.candidate_actions)):
-            return 0.0
+            return {"valid": False, "gain": None, "ig_J": None, "action_J": None, "reason": "action_index_out_of_range"}
         try:
-            ig_index = int(self.hierarchical_observation.greedy_flat_action_index)
+            ig_index = int(select_immediate_greedy_from_env(self, IG_LEXICOGRAPHIC).selected_flat_action)
+            if int(action_index) == ig_index:
+                return {"valid": True, "gain": 0.0, "ig_J": None, "action_J": None, "reason": "same_as_ig"}
             ig_metrics, _, ig_error = evaluate_candidate(self.context, self.candidate_actions[ig_index], self.objective_weights)
             res_metrics, _, res_error = evaluate_candidate(self.context, self.candidate_actions[int(action_index)], self.objective_weights)
             if ig_error or res_error or ig_metrics is None or res_metrics is None:
-                return 0.0
+                return {"valid": False, "gain": None, "ig_J": None, "action_J": None, "reason": f"ig_error={ig_error};action_error={res_error}"}
             ig_j = float(ig_metrics.get("J", objective_value(ig_metrics, self.objective_weights)))
             res_j = float(res_metrics.get("J", objective_value(res_metrics, self.objective_weights)))
-            return max(-1.0, min(1.0, (ig_j - res_j) / (1.0 + abs(ig_j))))
-        except Exception:
-            return 0.0
+            if not (math.isfinite(ig_j) and math.isfinite(res_j)):
+                return {"valid": False, "gain": None, "ig_J": ig_j, "action_J": res_j, "reason": "non_finite_J"}
+            return {"valid": True, "gain": max(-1.0, min(1.0, (ig_j - res_j) / (1.0 + abs(ig_j)))), "ig_J": ig_j, "action_J": res_j, "reason": "evaluated"}
+        except Exception as exc:
+            return {"valid": False, "gain": None, "ig_J": None, "action_J": None, "reason": f"{type(exc).__name__}: {exc}"}
 
     def _compute_ig_reference_J(self) -> Optional[float]:
         """Run deterministic IG from reset on a private copy."""
@@ -1039,6 +1044,7 @@ class LocalReschedulingEnv:
         current_J: float,
         selected: RepairMove,
         action_index: int,
+        cf_snapshot: Optional[Dict[str, Any]] = None,
     ) -> Tuple[float, Dict[str, Any]]:
         base = {
             "reward_mode": self.reward_mode,
@@ -1048,25 +1054,39 @@ class LocalReschedulingEnv:
         }
         if self.reward_mode == "legacy":
             return legacy_reward, base
-        if self.reward_mode == "relative_ig_quality_reward":
+        if self.reward_mode in ("relative_ig_quality_reward", "relative_ig_quality_reward_v2"):
             quality = 0.0
             if self.done and not self.truncated and self.illegal_action_count == 0 and self._ig_reference_J is not None:
                 final_payload = self.final_result()
                 final_j = final_payload.get("final_J", final_payload.get("J"))
                 if final_payload.get("feasible") and final_j is not None:
                     quality = max(-1.0, min(1.0, (self._ig_reference_J - float(final_j)) / (1.0 + abs(self._ig_reference_J))))
-            cf_gain = self._counterfactual_gain(action_index)
+            snapshot = cf_snapshot or {"valid": False, "gain": None, "ig_J": None, "action_J": None, "reason": "missing_snapshot"}
+            cf_valid = bool(snapshot.get("valid"))
+            cf_gain = float(snapshot["gain"]) if cf_valid and snapshot.get("gain") is not None else 0.0
             cf_extra = float(self.counterfactual_reward_scale) * cf_gain
             terminal_extra = quality if self.done and not self.truncated else 0.0
+            if self.reward_mode == "relative_ig_quality_reward_v2":
+                # v2 intentionally removes the dense previous_J-current_J term.
+                base_reward = cf_extra + terminal_extra
+            else:
+                base_reward = legacy_reward + cf_extra + terminal_extra
             base.update({
-                "reward_mode_applied": "relative_ig_quality_reward",
+                "reward_mode_applied": self.reward_mode,
                 "terminal_quality": quality,
                 "terminal_quality_extra": terminal_extra,
                 "counterfactual_gain": cf_gain,
+                "counterfactual_valid": cf_valid,
+                "counterfactual_reason": snapshot.get("reason", ""),
+                "proxy_candidate_gain": cf_gain,
+                "verified_continuation_gain": None,
                 "counterfactual_reward_extra": cf_extra,
                 "ig_reference_J": self._ig_reference_J,
+                "dense_previous_current_J": legacy_reward,
             })
-            return legacy_reward + cf_extra + terminal_extra, base
+            if cf_valid:
+                assert abs(float(base["counterfactual_gain"]) - cf_gain) < 1.0e-9
+            return base_reward, base
         if self.reward_mode != "component_sum_dense":
             raise ValueError(f"unsupported reward_mode: {self.reward_mode}")
         if self.reward_expression_scale is None:

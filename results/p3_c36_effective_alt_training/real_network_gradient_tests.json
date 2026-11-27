@@ -1,0 +1,34 @@
+{
+  "pair_count": 75,
+  "same_operator_pair_count": 9,
+  "cross_operator_pair_count": 66,
+  "logp_diff_before": -0.6833357810974121,
+  "logp_diff_after": -0.6354045867919922,
+  "logp_diff_improved": true,
+  "cross_operator_logp_diff_before": 6.96096134185791,
+  "cross_operator_logp_diff_after": 7.031639099121094,
+  "cross_operator_improved": true,
+  "operator_parameter_delta": 0.0007441341876983643,
+  "candidate_parameter_delta": 0.001677878201007843,
+  "global_encoder_delta": 0.0,
+  "gate_scorer_delta": 0.0,
+  "candidate_gradient_norm": 2.374629669429041,
+  "operator_gradient_norm": 0.011324482843800518,
+  "expected_gain_example": 0.7416466477396811,
+  "expected_reward_example": 0.18541166193492029,
+  "rank_step": {
+    "loss": 1.0920820236206055,
+    "operator_gradient_norm": 0.0,
+    "candidate_gradient_norm": 2.374629669429041,
+    "mean_logp_diff_before": -0.6833357810974121,
+    "mean_logp_diff_after": -0.6354045867919922
+  },
+  "cross_rank_step": {
+    "loss": 0.0009477353887632489,
+    "operator_gradient_norm": 0.011324482843800518,
+    "candidate_gradient_norm": 0.003820726517520783,
+    "mean_logp_diff_before": 6.96096134185791,
+    "mean_logp_diff_after": 7.031639099121094
+  },
+  "formal_test_accessed": false
+}
