@@ -107,4 +107,20 @@ python scr/experiments/ppo_slr/run_p3_c41_composite_diagnostic.py
 python scr/experiments/ppo_slr/run_p3_c41_pt_only_100_trace.py
 ```
 
+## 9. 独立 Relative-IG Residual 接受机制（C41 继续修复）
+
+为避免把与当前 V2 checkpoint 不匹配的历史 Risk Gate 冒用为正式结果，新增
+`scr/experiments/ppo_slr/relative_ig_acceptance_gate.py`。该模块在每个真实决策步接收 IG 默认动作和 V2 强制 INTERVENE 提案，复制当前环境分别执行两条分支，并用相同的确定性 IG 续接和独立约束校验计算
+`ΔJ=J_IG-J_Residual`。只有两条分支均显式完成、可行且 `ΔJ>ε`（本实验固定 `ε=1e-6`）才 ACCEPT，否则执行 IG。相同动作、等价动作、非正收益及任一分支截断均 REJECT；被拒绝分支不会写回真实环境。
+
+执行入口为 `scr/experiments/ppo_slr/run_p3_c41_relative_gate_evaluation.py`，每步实际执行 `IG → Actor forced INTERVENE → Gate → env.step(executed_action)`，并记录 ACCEPT/REJECT 原因、两个参考 J、门控时间及额外分支步数。历史 80/100 步文件未覆盖；本次结果使用当前 V2 checkpoint SHA-256：`9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd`。
+
+### 9.1 80 步真实结果
+
+`results/p3_c41_effective_learning/relative_gate_evaluation_max80.jsonl` 已完成 26 场景 × 3 方法 = 78 条记录，汇总见 `relative_gate_summary_max80.json`。IG 与门控后的完整指标均值为 `J=3.349154`；当前 V2 Actor-only 为 `J=4.177808`。门控共处理 735 次提案，接受 0、拒绝 735（`reject_nonpositive_gain` 415、`reject_branch_not_explicitly_feasible` 320、相同动作 4），因此门控后 J 与 IG 一致；4 个 PT-only 截断场景仍按原协议截断，未被伪装为显式完成。门控版本平均运行约 338 s/场景（额外分支步数和门控耗时均已逐场景记录），证明该机制可执行但当前不具备实时部署成本。
+
+该结果表明，固定续接接受规则确实阻止了当前 V2 在 MB+PT 中的有害 Residual 执行；同时它没有保留 V2 的 PT-only 显式完成优势，因为 PT-only 分支无法满足“两条分支都显式完成”的严格接受前提，最终安全回退 IG。这是设计语义的结果，不是跳过场景或改写 J。
+
+100 步同口径实验已启动并使用独立断点文件 `relative_gate_evaluation_max100.jsonl`；完成后将补充本节及 `relative_gate_summary_max100.json`，不混用 80 步记录。
+
 
