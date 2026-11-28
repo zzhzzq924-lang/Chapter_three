@@ -1,0 +1,49 @@
+{
+  "operator_feature_names": [
+    "operator_id",
+    "is_KEEP_RIGHT_SHIFT",
+    "is_ALT_MACHINE_INSERT",
+    "is_LOCAL_REINSERT",
+    "is_STOP",
+    "candidate_count",
+    "valid_candidate_count",
+    "valid_ratio",
+    "mean_estimated_completion",
+    "mean_start_shift",
+    "mean_machine_change_flag",
+    "mean_downstream_delay"
+  ],
+  "positive_alt_state_count": 62,
+  "negative_alt_state_count": 238,
+  "positive_alt_means": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    1.5806451612903225,
+    1.5806451612903225,
+    1.0,
+    142.1241935483871,
+    3.314516129032258,
+    1.0,
+    5.2370967741935495
+  ],
+  "negative_alt_means": [
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    2.088235294117647,
+    2.088235294117647,
+    1.0,
+    188.74775910364147,
+    1.3109243697478992,
+    1.0,
+    4.907422969187676
+  ],
+  "mean_abs_difference": 4.164334282099938,
+  "feature_source_note": "These are frozen V1 per-operator features; candidate machine features are only passed to the Candidate scorer after Operator selection.",
+  "formal_test_accessed": false
+}

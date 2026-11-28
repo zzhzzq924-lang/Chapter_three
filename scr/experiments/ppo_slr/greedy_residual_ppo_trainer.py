@@ -12,6 +12,7 @@ import torch
 from greedy_residual_observation import build_greedy_residual_observation_from_env
 from greedy_residual_ppo_loss import compute_greedy_residual_ppo_loss_tensors
 from greedy_residual_rank_loss import cross_operator_pairwise_rank_loss, compute_operator_value_rank_loss, compute_candidate_value_rank_loss
+from operator_rank_sampler import CyclicGroupedRankSampler
 from greedy_residual_rollout_buffer import GreedyResidualRolloutBuffer, step_from_observation_decision
 from gr_p2_smoke_utils import make_immediate_env
 
@@ -42,10 +43,13 @@ class GreedyResidualPPOTrainer:
         self.rank_pairs = list(self.config.get("rank_pairs", []))
         self.rank_metadata = list(self.config.get("rank_metadata", []))
         self.rank_loss_coefficient = float(self.config.get("rank_loss_coefficient", 0.0))
+        self.rank_sampler = CyclicGroupedRankSampler(self.rank_pairs, self.rank_metadata, int(config["seed"])+1000003, 32) if self.rank_pairs else None
 
     def sample_balanced_rank_batch(self, batch_size: int = 32):
         """Sample balanced rank tasks without letting one parent dominate."""
-        if not self.rank_pairs: return []
+        if self.rank_sampler is not None:
+            return self.rank_sampler.next_batch(batch_size)
+        if not self.rank_pairs: return ([], {})
         groups = {"beneficial": [], "safe_over_harmful": [], "candidate": []}
         for i, meta in enumerate(self.rank_metadata):
             if int(meta.get("best_operator_id", -1)) == int(meta.get("worst_operator_id", -2)):
@@ -67,7 +71,7 @@ class GreedyResidualPPOTrainer:
             if not progressed: break
         if len(selected)<min(int(batch_size),len(self.rank_pairs)):
             selected.extend(i for i in range(len(self.rank_pairs)) if i not in selected[:batch_size-len(selected)])
-        return [self.rank_pairs[i] for i in selected[:batch_size]]
+        return [self.rank_pairs[i] for i in selected[:batch_size]], {'sample_ids':selected[:batch_size]}
 
     def run_update(self, update: int) -> Dict[str, Any]:
         rollout = self._collect_rollout(update)
@@ -94,6 +98,7 @@ class GreedyResidualPPOTrainer:
         gate_before = _parameter_snapshot(self.policy, "gate_scorer")
         epoch_rows = []
         gradient_rows = []
+        rank_batch, rank_sampling_row = self.sample_balanced_rank_batch(32) if self.rank_pairs and self.rank_loss_coefficient > 0.0 else ([], {})
         for epoch in range(int(self.config["ppo_epochs"])):
             loss = compute_greedy_residual_ppo_loss_tensors(
                 policy=self.policy,
@@ -107,9 +112,8 @@ class GreedyResidualPPOTrainer:
             ppo_loss_tensor = loss["total_loss_tensor"]
             rank_payload = {}
             if self.rank_pairs and self.rank_loss_coefficient > 0.0:
-                sampled_pairs = self.sample_balanced_rank_batch(32)
-                op_rank = compute_operator_value_rank_loss(self.policy, sampled_pairs)
-                cand_rank = compute_candidate_value_rank_loss(self.policy, sampled_pairs)
+                op_rank = compute_operator_value_rank_loss(self.policy, rank_batch)
+                cand_rank = compute_candidate_value_rank_loss(self.policy, rank_batch)
                 rank_loss_tensor = ppo_loss_tensor.new_zeros(())
                 if op_rank["loss_tensor"] is not None: rank_loss_tensor = rank_loss_tensor + op_rank["loss_tensor"]
                 if cand_rank["loss_tensor"] is not None: rank_loss_tensor = rank_loss_tensor + cand_rank["loss_tensor"]
@@ -141,6 +145,7 @@ class GreedyResidualPPOTrainer:
                 "rank_loss": float(rank_loss_tensor.detach().item()),
                 "operator_rank_loss": float(rank_payload["operator"]["loss_tensor"].detach().item()) if rank_payload and rank_payload.get("operator",{}).get("loss_tensor") is not None else 0.0,
                 "candidate_rank_loss": float(rank_payload["candidate"]["loss_tensor"].detach().item()) if rank_payload and rank_payload.get("candidate",{}).get("loss_tensor") is not None else 0.0,
+                "rank_sampling": rank_sampling_row,
                 "rank_loss_coefficient": self.rank_loss_coefficient,
                 "total_update_loss": float(total_update_loss.detach().item()),
                 "approximate_KL": loss["approx_kl"],

@@ -1,0 +1,452 @@
+[
+  {
+    "stage": "operator",
+    "epoch": 1,
+    "loss": 0.46975420249833,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 2.2376031893741044
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.224899567090548
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 2,
+    "loss": 0.46741208102968,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 2.2034852858278686
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.2102176134402935
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 3,
+    "loss": 0.4589783598979314,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 2.171072733266272
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.195087533730727
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 4,
+    "loss": 0.4514131314224667,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 2.138760283872655
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.1791653082920954
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 5,
+    "loss": 0.4518123186296887,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 2.1069039337535322
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.1633352774840136
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 6,
+    "loss": 0.4465821733077367,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 2.0769464543563783
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.1481069326400757
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 7,
+    "loss": 0.448125915394889,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 2.047698622873981
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.1336408761831431
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 8,
+    "loss": 0.44236831698152757,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 2.020746794943574
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.12037862264193
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 9,
+    "loss": 0.436777252289984,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.9928155416771487
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.106311633036687
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 10,
+    "loss": 0.4378306716680527,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.973824385001179
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.0979474141047552
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 11,
+    "loss": 0.43369277980592513,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.9541960814153287
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.0881929580981915
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 12,
+    "loss": 0.4294995798004998,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.9336891663845048
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.0791429006136382
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 13,
+    "loss": 0.42674822277492946,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.9106429937674518
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.0677541769467866
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 14,
+    "loss": 0.42502667009830475,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.8847519526463499
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.054402415569012
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 15,
+    "loss": 0.4213928216033512,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.86297058243262
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.0436609800045307
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 16,
+    "loss": 0.41909128427505493,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.8437718619865155
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.0340439906487098
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 17,
+    "loss": 0.42361370888021255,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.821954110729377
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.0226662296515245
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 18,
+    "loss": 0.4152192092604107,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.8047016147424966
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.013962631042187
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 19,
+    "loss": 0.41487961345248753,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.7890886725581645
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.005901772242326
+    }
+  },
+  {
+    "stage": "operator",
+    "epoch": 20,
+    "loss": 0.41171858211358386,
+    "train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.7694274418254317
+    },
+    "validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 0.9958203297394973
+    }
+  },
+  {
+    "stage": "candidate",
+    "epoch": 1,
+    "loss": 0.9342043730947707,
+    "train": {
+      "count": 24,
+      "accuracy": 0.3333333333333333,
+      "mean_margin": -0.24989057580629984
+    },
+    "validation": {
+      "count": 10,
+      "accuracy": 0.3,
+      "mean_margin": -0.49510798454284666
+    }
+  },
+  {
+    "stage": "candidate",
+    "epoch": 2,
+    "loss": 0.8787097467316521,
+    "train": {
+      "count": 24,
+      "accuracy": 0.3333333333333333,
+      "mean_margin": -0.23996871709823608
+    },
+    "validation": {
+      "count": 10,
+      "accuracy": 0.3,
+      "mean_margin": -0.48500111103057864
+    }
+  },
+  {
+    "stage": "candidate",
+    "epoch": 3,
+    "loss": 0.8856955468654633,
+    "train": {
+      "count": 24,
+      "accuracy": 0.3333333333333333,
+      "mean_margin": -0.23087641596794128
+    },
+    "validation": {
+      "count": 10,
+      "accuracy": 0.3,
+      "mean_margin": -0.4751343965530396
+    }
+  },
+  {
+    "stage": "candidate",
+    "epoch": 4,
+    "loss": 0.8409726719061533,
+    "train": {
+      "count": 24,
+      "accuracy": 0.3333333333333333,
+      "mean_margin": -0.22092095017433167
+    },
+    "validation": {
+      "count": 10,
+      "accuracy": 0.3,
+      "mean_margin": -0.46533777713775637
+    }
+  },
+  {
+    "stage": "candidate",
+    "epoch": 5,
+    "loss": 0.8094991909133064,
+    "train": {
+      "count": 24,
+      "accuracy": 0.3333333333333333,
+      "mean_margin": -0.2110136846701304
+    },
+    "validation": {
+      "count": 10,
+      "accuracy": 0.3,
+      "mean_margin": -0.45729546546936034
+    }
+  },
+  {
+    "stage": "candidate",
+    "epoch": 6,
+    "loss": 0.7704282253980637,
+    "train": {
+      "count": 24,
+      "accuracy": 0.3333333333333333,
+      "mean_margin": -0.20196834206581116
+    },
+    "validation": {
+      "count": 10,
+      "accuracy": 0.3,
+      "mean_margin": -0.4498948812484741
+    }
+  },
+  {
+    "stage": "candidate",
+    "epoch": 7,
+    "loss": 0.8663174957036972,
+    "train": {
+      "count": 24,
+      "accuracy": 0.3333333333333333,
+      "mean_margin": -0.19202227393786112
+    },
+    "validation": {
+      "count": 10,
+      "accuracy": 0.3,
+      "mean_margin": -0.44264118671417235
+    }
+  },
+  {
+    "stage": "candidate",
+    "epoch": 8,
+    "loss": 0.8483739362822639,
+    "train": {
+      "count": 24,
+      "accuracy": 0.3333333333333333,
+      "mean_margin": -0.18013141552607217
+    },
+    "validation": {
+      "count": 10,
+      "accuracy": 0.3,
+      "mean_margin": -0.4343895435333252
+    }
+  },
+  {
+    "stage": "candidate",
+    "epoch": 9,
+    "loss": 0.8125521275732253,
+    "train": {
+      "count": 24,
+      "accuracy": 0.375,
+      "mean_margin": -0.16734526554743448
+    },
+    "validation": {
+      "count": 10,
+      "accuracy": 0.3,
+      "mean_margin": -0.42616729736328124
+    }
+  },
+  {
+    "stage": "candidate",
+    "epoch": 10,
+    "loss": 0.7718890243106418,
+    "train": {
+      "count": 24,
+      "accuracy": 0.375,
+      "mean_margin": -0.15569305419921875
+    },
+    "validation": {
+      "count": 10,
+      "accuracy": 0.3,
+      "mean_margin": -0.41831483840942385
+    }
+  }
+]
