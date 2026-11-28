@@ -1,7 +1,7 @@
 [
   {
     "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_PT_only",
-    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136_PT_only",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.275,
@@ -46,7 +46,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_PT_only",
-    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136_PT_only",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.275,
@@ -73,7 +73,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_PT_only",
-    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136_PT_only",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.275,
@@ -118,7 +118,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_PT_only",
-    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134_PT_only",
+    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.16499999999999998,
@@ -163,7 +163,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_PT_only",
-    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134_PT_only",
+    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.16499999999999998,
@@ -190,7 +190,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_PT_only",
-    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134_PT_only",
+    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.16499999999999998,
@@ -325,7 +325,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
-    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 3.579,
@@ -388,7 +388,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
-    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 3.579,
@@ -442,7 +442,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
-    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 3.579,
@@ -505,7 +505,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -541,7 +541,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -568,7 +568,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -595,7 +595,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho2_s20261147_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho2_s20261147",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -631,7 +631,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho2_s20261147_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho2_s20261147",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -658,7 +658,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho2_s20261147_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho2_s20261147",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -685,7 +685,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT_MB_only",
-    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT_MB_only",
+    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -712,7 +712,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT_MB_only",
-    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT_MB_only",
+    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -739,7 +739,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT_MB_only",
-    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT_MB_only",
+    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -766,7 +766,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -829,7 +829,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -892,7 +892,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -955,7 +955,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_PT_only",
-    "family_id": "mk02_td39_m1_d2_rho2_s20261131_PT_only",
+    "family_id": "mk02_td39_m1_d2_rho2_s20261131",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 4.676,
@@ -1018,7 +1018,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_PT_only",
-    "family_id": "mk02_td39_m1_d2_rho2_s20261131_PT_only",
+    "family_id": "mk02_td39_m1_d2_rho2_s20261131",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 4.676,
@@ -1072,7 +1072,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_PT_only",
-    "family_id": "mk02_td39_m1_d2_rho2_s20261131_PT_only",
+    "family_id": "mk02_td39_m1_d2_rho2_s20261131",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 4.676,
@@ -1135,7 +1135,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.157,
@@ -1171,7 +1171,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.157,
@@ -1189,7 +1189,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.157,
@@ -1279,7 +1279,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT",
-    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.275,
@@ -1324,7 +1324,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT",
-    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.275,
@@ -1378,7 +1378,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT",
-    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.275,
@@ -1432,7 +1432,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_PT_only",
-    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146_PT_only",
+    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.6280000000000001,
@@ -1486,7 +1486,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_PT_only",
-    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146_PT_only",
+    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.6280000000000001,
@@ -1522,7 +1522,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_PT_only",
-    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146_PT_only",
+    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.6280000000000001,
@@ -1549,7 +1549,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_PT_only",
-    "family_id": "mk04_td183_m4_d2_rho2_s20261139_PT_only",
+    "family_id": "mk04_td183_m4_d2_rho2_s20261139",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.16,
@@ -1567,7 +1567,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_PT_only",
-    "family_id": "mk04_td183_m4_d2_rho2_s20261139_PT_only",
+    "family_id": "mk04_td183_m4_d2_rho2_s20261139",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.16,
@@ -1594,7 +1594,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_PT_only",
-    "family_id": "mk04_td183_m4_d2_rho2_s20261139_PT_only",
+    "family_id": "mk04_td183_m4_d2_rho2_s20261139",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.16,
@@ -1621,7 +1621,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho2_s20261139_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho2_s20261139",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -1648,7 +1648,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho2_s20261139_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho2_s20261139",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -1675,7 +1675,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho2_s20261139_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho2_s20261139",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -1702,7 +1702,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.114,
@@ -1738,7 +1738,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.114,
@@ -1756,7 +1756,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.114,
@@ -1882,7 +1882,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho2_s20261147",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -1918,7 +1918,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho2_s20261147",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -1945,7 +1945,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho2_s20261147",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -1972,7 +1972,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT_MB_only",
-    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT_MB_only",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.6119999999999999,
@@ -2008,7 +2008,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT_MB_only",
-    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT_MB_only",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.6119999999999999,
@@ -2035,7 +2035,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT_MB_only",
-    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT_MB_only",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.6119999999999999,
@@ -2062,7 +2062,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_PT_only",
-    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144_PT_only",
+    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.198,
@@ -2089,7 +2089,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_PT_only",
-    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144_PT_only",
+    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.3000000000000003,
@@ -2107,7 +2107,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_PT_only",
-    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144_PT_only",
+    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.398,
@@ -2125,7 +2125,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_PT_only",
-    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148_PT_only",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.625,
@@ -2179,7 +2179,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_PT_only",
-    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148_PT_only",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.625,
@@ -2215,7 +2215,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_PT_only",
-    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148_PT_only",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.625,
@@ -2242,7 +2242,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT_PT_only",
-    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT_PT_only",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.157,
@@ -2278,7 +2278,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT_PT_only",
-    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT_PT_only",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.157,
@@ -2296,7 +2296,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT_PT_only",
-    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT_PT_only",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.157,
@@ -2476,7 +2476,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT",
-    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.625,
@@ -2530,7 +2530,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT",
-    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.625,
@@ -2566,7 +2566,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT",
-    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.625,
@@ -2656,7 +2656,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_PT_only",
-    "family_id": "mk05_td455_m1_d2_rho2_s20261143_PT_only",
+    "family_id": "mk05_td455_m1_d2_rho2_s20261143",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 6.313999999999999,
@@ -2683,7 +2683,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_PT_only",
-    "family_id": "mk05_td455_m1_d2_rho2_s20261143_PT_only",
+    "family_id": "mk05_td455_m1_d2_rho2_s20261143",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 6.407999999999999,
@@ -2701,7 +2701,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_PT_only",
-    "family_id": "mk05_td455_m1_d2_rho2_s20261143_PT_only",
+    "family_id": "mk05_td455_m1_d2_rho2_s20261143",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.41,
@@ -2872,7 +2872,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT",
-    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.275,
@@ -2917,7 +2917,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT",
-    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.275,
@@ -2971,7 +2971,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT",
-    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.275,
@@ -3025,7 +3025,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -3088,7 +3088,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -3151,7 +3151,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -3214,7 +3214,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_PT_only",
-    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141_PT_only",
+    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.198,
@@ -3241,7 +3241,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_PT_only",
-    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141_PT_only",
+    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.3000000000000003,
@@ -3259,7 +3259,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_PT_only",
-    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141_PT_only",
+    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.398,
@@ -3277,7 +3277,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho2_s20261127_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -3313,7 +3313,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho2_s20261127_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -3340,7 +3340,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho2_s20261127_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -3700,7 +3700,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_PT_only",
-    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137_PT_only",
+    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.3659999999999997,
@@ -3718,7 +3718,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_PT_only",
-    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137_PT_only",
+    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.3659999999999997,
@@ -3745,7 +3745,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_PT_only",
-    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137_PT_only",
+    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.3659999999999997,
@@ -3772,7 +3772,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -3817,7 +3817,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -3871,7 +3871,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -3925,7 +3925,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -3952,7 +3952,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -3979,7 +3979,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -4096,7 +4096,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT",
-    "family_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.359,
@@ -4141,7 +4141,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT",
-    "family_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.359,
@@ -4168,7 +4168,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT",
-    "family_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.359,
@@ -4321,7 +4321,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho2_s20261143",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -4348,7 +4348,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho2_s20261143",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -4375,7 +4375,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho2_s20261143",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -4501,7 +4501,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_PT_only",
-    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132_PT_only",
+    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.52,
@@ -4564,7 +4564,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_PT_only",
-    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132_PT_only",
+    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.52,
@@ -4618,7 +4618,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_PT_only",
-    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132_PT_only",
+    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.6170000000000004,
@@ -4672,7 +4672,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -4717,7 +4717,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -4771,7 +4771,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -4915,7 +4915,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT",
-    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.625,
@@ -4969,7 +4969,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT",
-    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.625,
@@ -5005,7 +5005,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT",
-    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.625,
@@ -5032,7 +5032,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho2_s20261131_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho2_s20261131",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -5095,7 +5095,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho2_s20261131_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho2_s20261131",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -5158,7 +5158,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho2_s20261131_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho2_s20261131",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -5221,7 +5221,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -5257,7 +5257,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -5284,7 +5284,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -5311,7 +5311,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -5374,7 +5374,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -5437,7 +5437,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -5500,7 +5500,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT",
-    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.52,
@@ -5563,7 +5563,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT",
-    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.52,
@@ -5617,7 +5617,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT",
-    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.6170000000000004,
@@ -5671,7 +5671,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT",
-    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 3.291,
@@ -5689,7 +5689,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT",
-    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 3.291,
@@ -5716,7 +5716,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT",
-    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 3.291,
@@ -5833,7 +5833,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho2_s20261135_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -5878,7 +5878,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho2_s20261135_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -5932,7 +5932,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho2_s20261135_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -5986,7 +5986,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT",
-    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.157,
@@ -6022,7 +6022,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT",
-    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.157,
@@ -6049,7 +6049,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT",
-    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.157,
@@ -6067,7 +6067,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_PT_only",
-    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133_PT_only",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.275,
@@ -6112,7 +6112,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_PT_only",
-    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133_PT_only",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.275,
@@ -6139,7 +6139,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_PT_only",
-    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133_PT_only",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.275,
@@ -6247,7 +6247,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -6274,7 +6274,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -6301,7 +6301,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -6391,7 +6391,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -6418,7 +6418,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -6445,7 +6445,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -6472,7 +6472,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_PT_only",
-    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140_PT_only",
+    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.3659999999999997,
@@ -6490,7 +6490,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_PT_only",
-    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140_PT_only",
+    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.3659999999999997,
@@ -6517,7 +6517,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_PT_only",
-    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140_PT_only",
+    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.3659999999999997,
@@ -6544,7 +6544,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_PT_only",
-    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138_PT_only",
+    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 3.291,
@@ -6562,7 +6562,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_PT_only",
-    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138_PT_only",
+    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 3.291,
@@ -6589,7 +6589,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_PT_only",
-    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138_PT_only",
+    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 3.291,
@@ -6616,7 +6616,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_PT_only",
-    "family_id": "mk03_td135_m8_d2_rho2_s20261135_PT_only",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.359,
@@ -6661,7 +6661,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_PT_only",
-    "family_id": "mk03_td135_m8_d2_rho2_s20261135_PT_only",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.359,
@@ -6688,7 +6688,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_PT_only",
-    "family_id": "mk03_td135_m8_d2_rho2_s20261135_PT_only",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.359,
@@ -6733,7 +6733,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -6760,7 +6760,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -6787,7 +6787,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -6814,7 +6814,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -6877,7 +6877,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -6940,7 +6940,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -7003,7 +7003,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_PT_only",
-    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128_PT_only",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.157,
@@ -7039,7 +7039,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_PT_only",
-    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128_PT_only",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.157,
@@ -7057,7 +7057,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_PT_only",
-    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128_PT_only",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.157,
@@ -7174,7 +7174,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT",
-    "family_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 4.148,
@@ -7210,7 +7210,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT",
-    "family_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 4.148,
@@ -7228,7 +7228,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT",
-    "family_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 4.148,
@@ -7255,7 +7255,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -7291,7 +7291,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -7318,7 +7318,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -7345,7 +7345,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho2_s20261131",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -7408,7 +7408,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho2_s20261131",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -7471,7 +7471,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT_MB_only",
-    "family_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT_MB_only",
+    "family_id": "mk02_td39_m1_d2_rho2_s20261131",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -7534,7 +7534,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_only",
-    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_only",
+    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.444,
@@ -7597,7 +7597,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_only",
-    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_only",
+    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.5430000000000001,
@@ -7651,7 +7651,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_only",
-    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_only",
+    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.5430000000000001,
@@ -7777,7 +7777,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT",
-    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.198,
@@ -7804,7 +7804,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT",
-    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.198,
@@ -7831,7 +7831,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT",
-    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.198,
@@ -7858,7 +7858,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 4.148,
@@ -7894,7 +7894,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 4.148,
@@ -7912,7 +7912,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 4.148,
@@ -7939,7 +7939,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho2_s20261127_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 4.148,
@@ -7975,7 +7975,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho2_s20261127_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 4.148,
@@ -7993,7 +7993,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho2_s20261127_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 4.148,
@@ -8083,7 +8083,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_only",
-    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_only",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.6119999999999999,
@@ -8119,7 +8119,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_only",
-    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_only",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.6119999999999999,
@@ -8146,7 +8146,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_only",
-    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_only",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.6119999999999999,
@@ -8335,7 +8335,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -8371,7 +8371,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -8398,7 +8398,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT_MB_only",
-    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT_MB_only",
+    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -8425,7 +8425,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT_MB_only",
-    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT_MB_only",
+    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.1559999999999997,
@@ -8452,7 +8452,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT_MB_only",
-    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT_MB_only",
+    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.1559999999999997,
@@ -8479,7 +8479,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT_MB_only",
-    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT_MB_only",
+    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.1559999999999997,
@@ -8596,7 +8596,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT_MB_only",
-    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT_MB_only",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.1819999999999995,
@@ -8632,7 +8632,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT_MB_only",
-    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT_MB_only",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.274,
@@ -8650,7 +8650,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT_MB_only",
-    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT_MB_only",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.274,
@@ -8668,7 +8668,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho2_s20261139",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -8695,7 +8695,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho2_s20261139",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -8722,7 +8722,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho2_s20261139",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -8749,7 +8749,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT",
-    "family_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho2_s20261143",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 6.313999999999999,
@@ -8776,7 +8776,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT",
-    "family_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho2_s20261143",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 6.402999999999999,
@@ -8794,7 +8794,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT",
-    "family_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho2_s20261143",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.4050000000000002,
@@ -8911,7 +8911,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -8938,7 +8938,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -8965,7 +8965,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -8992,7 +8992,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT_MB_only",
-    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT_MB_only",
+    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.444,
@@ -9055,7 +9055,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT_MB_only",
-    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT_MB_only",
+    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.5430000000000001,
@@ -9109,7 +9109,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT_MB_only",
-    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT_MB_only",
+    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.5430000000000001,
@@ -9361,7 +9361,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -9406,7 +9406,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -9460,7 +9460,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -9514,7 +9514,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.114,
@@ -9550,7 +9550,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.114,
@@ -9568,7 +9568,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.114,
@@ -9595,7 +9595,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_PT_only",
-    "family_id": "mk06_td205_m1_d2_rho2_s20261147_PT_only",
+    "family_id": "mk06_td205_m1_d2_rho2_s20261147",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.731,
@@ -9649,7 +9649,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_PT_only",
-    "family_id": "mk06_td205_m1_d2_rho2_s20261147_PT_only",
+    "family_id": "mk06_td205_m1_d2_rho2_s20261147",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.731,
@@ -9685,7 +9685,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_PT_only",
-    "family_id": "mk06_td205_m1_d2_rho2_s20261147_PT_only",
+    "family_id": "mk06_td205_m1_d2_rho2_s20261147",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.731,
@@ -9712,7 +9712,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_only",
-    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_only",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.1819999999999995,
@@ -9748,7 +9748,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_only",
-    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_only",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.274,
@@ -9766,7 +9766,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_only",
-    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_only",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.274,
@@ -10135,7 +10135,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT",
-    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.3659999999999997,
@@ -10153,7 +10153,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT",
-    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.3659999999999997,
@@ -10180,7 +10180,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT",
-    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.3659999999999997,
@@ -10270,7 +10270,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT",
-    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.183,
@@ -10306,7 +10306,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT",
-    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.275,
@@ -10324,7 +10324,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT",
-    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.275,
@@ -10342,7 +10342,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT",
-    "family_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho2_s20261147",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.731,
@@ -10396,7 +10396,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT",
-    "family_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho2_s20261147",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.731,
@@ -10432,7 +10432,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT",
-    "family_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho2_s20261147",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.731,
@@ -10459,7 +10459,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -10495,7 +10495,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -10522,7 +10522,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -10540,7 +10540,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_only",
-    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_only",
+    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.1559999999999997,
@@ -10567,7 +10567,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_only",
-    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_only",
+    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.1559999999999997,
@@ -10594,7 +10594,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_only",
-    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_only",
+    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.1559999999999997,
@@ -10621,7 +10621,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -10666,7 +10666,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -10720,7 +10720,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -10837,7 +10837,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -10873,7 +10873,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -10900,7 +10900,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -10918,7 +10918,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT_MB_only",
-    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT_MB_only",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -10963,7 +10963,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT_MB_only",
-    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT_MB_only",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -11017,7 +11017,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT_MB_only",
-    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT_MB_only",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -11071,7 +11071,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_PT_only",
-    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142_PT_only",
+    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 3.227,
@@ -11098,7 +11098,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_PT_only",
-    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142_PT_only",
+    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 3.327,
@@ -11116,7 +11116,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_PT_only",
-    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142_PT_only",
+    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.4010000000000002,
@@ -11134,7 +11134,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -11161,7 +11161,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -11188,7 +11188,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -11215,7 +11215,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -11242,7 +11242,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -11269,7 +11269,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_only",
-    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_only",
+    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -11422,7 +11422,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT",
-    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT",
+    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.3659999999999997,
@@ -11440,7 +11440,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT",
-    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT",
+    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.3659999999999997,
@@ -11467,7 +11467,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT",
-    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT",
+    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.3659999999999997,
@@ -11494,7 +11494,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT_PT_only",
-    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT_PT_only",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.52,
@@ -11557,7 +11557,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT_PT_only",
-    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT_PT_only",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.52,
@@ -11611,7 +11611,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT_PT_only",
-    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT_PT_only",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.6170000000000004,
@@ -11665,7 +11665,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -11692,7 +11692,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -11719,7 +11719,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -11809,7 +11809,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -11845,7 +11845,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -11872,7 +11872,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -11890,7 +11890,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT",
-    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT",
+    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.198,
@@ -11917,7 +11917,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT",
-    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT",
+    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.198,
@@ -11944,7 +11944,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT",
-    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT",
+    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.198,
@@ -11971,7 +11971,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_only",
-    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_only",
+    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -11998,7 +11998,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_only",
-    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_only",
+    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -12025,7 +12025,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_only",
-    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_only",
+    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -12052,7 +12052,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.157,
@@ -12088,7 +12088,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.157,
@@ -12106,7 +12106,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT_PT_only",
-    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT_PT_only",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.157,
@@ -12133,7 +12133,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT_PT_only",
-    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT_PT_only",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 3.579,
@@ -12196,7 +12196,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT_PT_only",
-    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT_PT_only",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 3.579,
@@ -12250,7 +12250,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT_PT_only",
-    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT_PT_only",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 3.579,
@@ -12376,7 +12376,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_PT_only",
-    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130_PT_only",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 3.579,
@@ -12439,7 +12439,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_PT_only",
-    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130_PT_only",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 3.579,
@@ -12493,7 +12493,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_PT_only",
-    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130_PT_only",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 3.579,
@@ -12709,7 +12709,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT",
-    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 3.227,
@@ -12736,7 +12736,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT",
-    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 3.227,
@@ -12763,7 +12763,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT",
-    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 3.227,
@@ -12790,7 +12790,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT",
-    "family_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho2_s20261139",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.16,
@@ -12808,7 +12808,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT",
-    "family_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho2_s20261139",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.16,
@@ -12835,7 +12835,7 @@
   },
   {
     "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT",
-    "family_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho2_s20261139",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.16,
@@ -12925,7 +12925,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT",
-    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT",
+    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.52,
@@ -12988,7 +12988,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT",
-    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT",
+    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.52,
@@ -13042,7 +13042,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT",
-    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT",
+    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.6170000000000004,
@@ -13096,7 +13096,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -13132,7 +13132,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -13159,7 +13159,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -13240,7 +13240,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT",
-    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.6280000000000001,
@@ -13294,7 +13294,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT",
-    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.6280000000000001,
@@ -13330,7 +13330,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT",
-    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.6280000000000001,
@@ -13573,7 +13573,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_PT",
-    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.16499999999999998,
@@ -13618,7 +13618,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_PT",
-    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.16499999999999998,
@@ -13645,7 +13645,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_PT",
-    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.16499999999999998,
@@ -13699,7 +13699,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_PT_only",
-    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129_PT_only",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.52,
@@ -13762,7 +13762,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_PT_only",
-    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129_PT_only",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.52,
@@ -13816,7 +13816,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_PT_only",
-    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129_PT_only",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.6170000000000004,
@@ -13933,7 +13933,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -13969,7 +13969,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -13996,7 +13996,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_only",
-    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_only",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -14014,7 +14014,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_PT_only",
-    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145_PT_only",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 1.625,
@@ -14068,7 +14068,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_PT_only",
-    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145_PT_only",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 1.625,
@@ -14104,7 +14104,7 @@
   },
   {
     "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_PT_only",
-    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145_PT_only",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 1.625,
@@ -14131,7 +14131,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT",
-    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 2.114,
@@ -14167,7 +14167,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT",
-    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 2.114,
@@ -14185,7 +14185,7 @@
   },
   {
     "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT",
-    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 2.114,
@@ -14212,7 +14212,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho2_s20261143_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho2_s20261143",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -14239,7 +14239,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho2_s20261143_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho2_s20261143",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -14266,7 +14266,7 @@
   },
   {
     "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_MB_only",
-    "family_id": "mk05_td455_m1_d2_rho2_s20261143_MB_only",
+    "family_id": "mk05_td455_m1_d2_rho2_s20261143",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -14293,7 +14293,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_only",
-    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_only",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -14338,7 +14338,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_only",
-    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_only",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -14392,7 +14392,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_only",
-    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_only",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -14608,7 +14608,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_PT_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_PT_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -14653,7 +14653,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_PT_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_PT_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -14707,7 +14707,7 @@
   },
   {
     "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_PT_MB_only",
-    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_PT_MB_only",
+    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 0.0,
@@ -14761,7 +14761,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT",
-    "family_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho2_s20261131",
     "state_step": 0,
     "ig_index": 0,
     "ig_J": 4.676,
@@ -14824,7 +14824,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT",
-    "family_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho2_s20261131",
     "state_step": 1,
     "ig_index": 0,
     "ig_J": 4.676,
@@ -14878,7 +14878,7 @@
   },
   {
     "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT",
-    "family_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho2_s20261131",
     "state_step": 2,
     "ig_index": 0,
     "ig_J": 4.676,
