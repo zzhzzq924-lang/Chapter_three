@@ -30,7 +30,18 @@ def run_one(sc,label,p,ph):
   try: e.step(idx)
   except Exception: errors.append(traceback.format_exc()); break
  final=e.final_result(); row=sc.metadata.get('row',{})
- return {'model':label,'checkpoint_hash':ph,'scenario_id':sc.scenario_id,'event_type':row.get('event_type'),'coupling_label':row.get('coupling_label'),'scenario_mode':row.get('scenario_mode',''),'J':final.get('final_J',final.get('J')),'feasible':bool(final.get('feasible')),'done':bool(e.done),'truncated':bool(final.get('truncated')),'steps':e.step_count,'runtime_seconds':time.perf_counter()-t0,'max_step_seconds':max(step_times or [0]),'candidate_generation_seconds':sum(candidate_times),'alt_selected_steps':sum(1 for x in actions if x['decision'] and x['decision']['operator']=='ALT_MACHINE_INSERT'),'local_selected_steps':sum(1 for x in actions if x['decision'] and x['decision']['operator']=='LOCAL_REINSERT'),'actions':actions,'errors':errors}
+ # Normalize labels from the scenario suffix; the legacy manifest row may carry
+ # composite defaults even for the MB-only/PT-only counterfactual siblings.
+ sid=sc.scenario_id
+ if sid.endswith('_MB_only'):
+  scenario_mode, event_type, coupling_label = 'MB-only', 'MB', 'single-mb'
+ elif sid.endswith('_PT_only'):
+  scenario_mode, event_type, coupling_label = 'PT-only', 'PT', 'single-pt'
+ else:
+  scenario_mode = row.get('scenario_mode','MB+PT')
+  event_type = 'MB+PT'
+  coupling_label = row.get('coupling_label','composite-coupled')
+ return {'model':label,'checkpoint_hash':ph,'scenario_id':sc.scenario_id,'event_type':event_type,'coupling_label':coupling_label,'scenario_mode':scenario_mode,'J':final.get('final_J',final.get('J')),'feasible':bool(final.get('feasible')),'done':bool(e.done),'truncated':bool(final.get('truncated')),'steps':e.step_count,'runtime_seconds':time.perf_counter()-t0,'max_step_seconds':max(step_times or [0]),'candidate_generation_seconds':sum(candidate_times),'alt_selected_steps':sum(1 for x in actions if x['decision'] and x['decision']['operator']=='ALT_MACHINE_INSERT'),'local_selected_steps':sum(1 for x in actions if x['decision'] and x['decision']['operator']=='LOCAL_REINSERT'),'actions':actions,'errors':errors}
 def main():
  ap=argparse.ArgumentParser(); ap.add_argument('--models',default='IG,V1_corrected,V2_corrected'); ap.add_argument('--limit',type=int,default=None); args=ap.parse_args()
  scenarios=pipe.load_scenarios(pipe.DEV_MANIFEST); scenarios=scenarios if args.limit is None else scenarios[:args.limit]
