@@ -15,20 +15,27 @@ def family_of(sc):
     return str(sc.metadata.get('row',{}).get('parent_composite_id') or sc.scenario_id)
 def kind(sc):
     sid=sc.scenario_id
+    row=sc.metadata.get('row',{})
+    if row.get('scenario_mode') in {'PT-only','PT_only'} or row.get('event_type')=='processing_time_extension': return 'PT'
+    if row.get('scenario_mode') in {'MB-only','MB_only'} or row.get('event_type')=='machine_breakdown': return 'MB'
     if sid.endswith('_MB_only'): return 'MB'
     if sid.endswith('_PT_only'): return 'PT'
     return 'COMPOSITE'
 def split_families(scenarios):
-    fam_kind={}
-    for s in scenarios: fam_kind.setdefault(family_of(s),kind(s))
+    fam_kind={}; fam_kinds={}; fam_base={}
+    for s in scenarios:
+        f=family_of(s); fam_kinds.setdefault(f,set()).add(kind(s)); fam_base.setdefault(f,str(s.metadata.get('row',{}).get('base_instance',s.scenario_id.split('_')[0])))
+    for f,ks in fam_kinds.items(): fam_kind[f]=('PT' if 'PT' in ks else ('MB' if 'MB' in ks else 'COMPOSITE'))
     fams=sorted(fam_kind); import random; rng=random.Random(735039); rng.shuffle(fams)
     train=set(fams[:max(1,int(len(fams)*.8))]); val=set(fams)-train
     def strat(pool,n):
-        chosen=[]
+        # deterministic category/base-instance round robin; never fill from MK01 only
+        chosen=[]; used_bases=set()
         for k in ('MB','PT','COMPOSITE'):
-            for f in pool:
-                if fam_kind[f]==k and f not in chosen:
-                    chosen.append(f); break
+            candidates=[f for f in pool if fam_kind[f]==k]
+            for f in candidates:
+                if fam_base[f] not in used_bases:
+                    chosen.append(f); used_bases.add(fam_base[f]); break
         for f in pool:
             if len(chosen)>=n: break
             if f not in chosen: chosen.append(f)
@@ -39,7 +46,12 @@ def representative_scenarios(scenarios,families):
     for s in scenarios:
         f=family_of(s)
         if f in families: by.setdefault(f,[]).append(s)
-    return [sorted(v,key=lambda x:x.scenario_id)[0] for f,v in sorted(by.items())]
+    out=[]
+    for f,v in sorted(by.items()):
+        preferred='PT_only' if any(kind(x)=='PT' for x in v) else ('MB_only' if any(kind(x)=='MB' for x in v) else None)
+        cand=[x for x in v if preferred and preferred in x.scenario_id] or v
+        out.append(sorted(cand,key=lambda x:x.scenario_id)[0])
+    return out
 def actor_proposals(sc,actor,ah,max_states=3):
     env=pipe.make_env(sc,max_steps=100); gate=RelativeIGAcceptanceGate(max_steps=100,mode='G0')
     rows=[]
