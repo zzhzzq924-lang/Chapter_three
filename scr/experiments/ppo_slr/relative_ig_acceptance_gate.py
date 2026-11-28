@@ -4,16 +4,24 @@ This is a causal online acceptance mechanism, not the historical Risk Gate.
 It compares two isolated branches with the same deterministic IG continuation.
 """
 import copy
+import json
+import math
 import time
+from pathlib import Path
 from typing import Any, Dict
 
 from greedy_residual_observation import build_greedy_residual_observation_from_env
 
 
 class RelativeIGAcceptanceGate:
-    def __init__(self, epsilon: float = 1.0e-6, max_steps: int | None = None):
+    def __init__(self, epsilon: float = 1.0e-6, max_steps: int | None = None,
+                 mode: str = "G0", gain_threshold: float | None = None):
         self.epsilon = float(epsilon)
         self.max_steps = max_steps
+        self.mode = str(mode).upper()
+        if self.mode not in {"G0", "G1", "G2", "G3"}:
+            raise ValueError(f"unknown gate mode: {mode}")
+        self.gain_threshold = None if gain_threshold is None else float(gain_threshold)
 
     @staticmethod
     def _valid_explicit_completion(final: Dict[str, Any], env: Any) -> bool:
@@ -79,12 +87,32 @@ class RelativeIGAcceptanceGate:
         gain = None if ig_j is None or residual_j is None else float(ig_j) - float(residual_j)
         reason = "reject_branch_not_explicitly_feasible"
         accept = False
-        if not ig_branch.get("explicit_valid") or not residual_branch.get("explicit_valid"):
-            reason = "reject_branch_not_explicitly_feasible"
+        ig_explicit = bool(ig_branch.get("explicit_valid"))
+        residual_explicit = bool(residual_branch.get("explicit_valid"))
+        ig_truncated = bool(ig_branch.get("truncated"))
+        residual_truncated = bool(residual_branch.get("truncated"))
+        completion_advantage = (
+            self.mode != "G0" and ig_truncated and residual_explicit and not residual_truncated
+        )
+        if completion_advantage:
+            accept, reason = True, "accept_completion_advantage"
+        elif not ig_explicit or not residual_explicit:
+            if ig_truncated and residual_truncated:
+                reason = "reject_both_truncated"
+            elif residual_truncated:
+                reason = "reject_residual_truncated"
+            else:
+                reason = "reject_branch_not_explicitly_feasible"
         elif gain is None:
             reason = "reject_missing_J"
         elif gain <= self.epsilon:
             reason = "reject_nonpositive_gain"
+        elif self.mode in {"G2", "G3"} and self.gain_threshold is not None:
+            gain_normalized = gain / (1.0 + abs(float(ig_j)))
+            if gain_normalized >= self.gain_threshold:
+                accept, reason = True, "accept_positive_gain_above_threshold"
+            else:
+                reason = "reject_below_gain_threshold"
         else:
             accept, reason = True, "accept_positive_gain"
         return {
@@ -94,9 +122,54 @@ class RelativeIGAcceptanceGate:
             "ig_reference_J": ig_j,
             "residual_reference_J": residual_j,
             "predicted_gain": gain,
+            "gain_normalized": None if gain is None or ig_j is None else gain / (1.0 + abs(float(ig_j))),
+            "completion_advantage": completion_advantage,
+            "gate_mode": self.mode,
+            "gain_threshold": self.gain_threshold,
             "evaluation_time": time.perf_counter() - started,
             "ig_branch": ig_branch,
             "residual_branch": residual_branch,
             "extra_branch_steps": int(ig_branch.get("steps", 0)) + int(residual_branch.get("steps", 0)),
         }
+
+
+def calibrate_gain_thresholds(value_table_path: str | Path, train_fraction: float = 0.8) -> Dict[str, Any]:
+    """Calibrate G2/G3 thresholds from MK01--MK06 training value tables only.
+
+    Families, not rows, are split first.  The returned thresholds are frozen
+    normalized gains; no development/test data is read by this function.
+    """
+    rows = json.loads(Path(value_table_path).read_text(encoding="utf-8"))
+    families = sorted({str(r.get("family_id", r.get("scenario_id"))) for r in rows})
+    cut = max(1, min(len(families) - 1, int(math.floor(len(families) * float(train_fraction)))))
+    train_families = set(families[:cut])
+    gains = []
+    for row in rows:
+        if str(row.get("family_id", row.get("scenario_id"))) not in train_families:
+            continue
+        ig_j = row.get("ig_J")
+        if ig_j is None:
+            continue
+        for c in row.get("candidates", []):
+            if not c.get("feasible") or c.get("J") is None:
+                continue
+            gain = float(ig_j) - float(c["J"])
+            normalized = gain / (1.0 + abs(float(ig_j)))
+            if normalized > 1.0e-6:
+                gains.append(normalized)
+    if not gains:
+        raise ValueError("no positive training gains available for percentile calibration")
+    gains.sort()
+    def quantile(q: float) -> float:
+        pos = (len(gains) - 1) * q
+        lo, hi = int(math.floor(pos)), int(math.ceil(pos))
+        if lo == hi:
+            return float(gains[lo])
+        return float(gains[lo] + (gains[hi] - gains[lo]) * (pos - lo))
+    return {
+        "source": str(value_table_path), "train_fraction": train_fraction,
+        "family_count": len(families), "train_family_count": len(train_families),
+        "positive_gain_count": len(gains), "threshold_top10": quantile(0.90),
+        "threshold_top5": quantile(0.95), "max_gain": max(gains),
+    }
 
