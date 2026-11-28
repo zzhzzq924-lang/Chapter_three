@@ -123,4 +123,12 @@ python scr/experiments/ppo_slr/run_p3_c41_pt_only_100_trace.py
 
 100 步同口径实验已使用独立断点文件 `relative_gate_evaluation_max100.jsonl` 启动。IG/Actor-only 已完成，门控阶段因单个场景需要长时间执行两条 100 步分支而在第 19/26 个门控场景前停止；当前文件保留即时断点，不将这 71 条部分门控记录宣称为完整 100 步结果。100 步门控完整汇总仍待在性能优化后重新续跑，不混用 80 步记录。
 
+## 10. 完成状态感知与收益排序门控（G0--G3）
+
+`RelativeIGAcceptanceGate` 已增加四种明确模式：G0 原严格双显式完成门控；G1 增加“IG 截断且 Residual 显式完成”的完成能力优势；G2 在正常完成正收益上采用训练分布 Top 10% 质量阈值；G3 采用 Top 5% 阈值。在线仍逐步执行双分支固定 IG 续接，不改变 Actor 动作、不改 J、不把截断右移 J 当作正常完成收益。
+
+阈值由 MK01--MK06 的 `same_state_value_tables.json` 按真实 `family_id` 57/15 留出原则校准：121 个正归一化收益样本，Top10 阈值 `0.7393939394`，Top5 阈值 `0.7416466477`，已保存至 `relative_gate_threshold_calibration.json`。MK07--MK08 未用于阈值计算，MK09--MK10 未访问。G1/G2/G3 已完成单场景真实环境 smoke（均3条记录、checkpoint hash一致）。
+
+由于 G0 的完整80步门控已经证明单场景双分支成本可达数百秒，G1--G3 的26场景×80步及100步全量门控在当前实现上尚未完成；不能把 smoke 或部分文件冒充完整接受率、J或PT-only结论。下一步必须先做语义保持的分支缓存/环境快照优化，再按独立缓存键完整续跑四组门控。
+
 
