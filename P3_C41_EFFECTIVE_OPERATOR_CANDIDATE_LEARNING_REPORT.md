@@ -121,6 +121,6 @@ python scr/experiments/ppo_slr/run_p3_c41_pt_only_100_trace.py
 
 该结果表明，固定续接接受规则确实阻止了当前 V2 在 MB+PT 中的有害 Residual 执行；同时它没有保留 V2 的 PT-only 显式完成优势，因为 PT-only 分支无法满足“两条分支都显式完成”的严格接受前提，最终安全回退 IG。这是设计语义的结果，不是跳过场景或改写 J。
 
-100 步同口径实验已启动并使用独立断点文件 `relative_gate_evaluation_max100.jsonl`；完成后将补充本节及 `relative_gate_summary_max100.json`，不混用 80 步记录。
+100 步同口径实验已使用独立断点文件 `relative_gate_evaluation_max100.jsonl` 启动。IG/Actor-only 已完成，门控阶段因单个场景需要长时间执行两条 100 步分支而在第 19/26 个门控场景前停止；当前文件保留即时断点，不将这 71 条部分门控记录宣称为完整 100 步结果。100 步门控完整汇总仍待在性能优化后重新续跑，不混用 80 步记录。
 
 
