@@ -23,16 +23,16 @@ Operator 训练优化器现在实际包含 operator_scorer、operator_candidate_
 
 150 个 MK01--MK06 训练事件、每事件最多 3 个 IG 可达状态，共建立 450 条状态表；Operator ALT/LOCAL 比较 349 条，ALT 内目标机器比较 171 条。每条 pair 现在带有 family_id 和 state_id。
 
-事件族切分为 120/30，训练与验证族交集断言通过。balanced 监督不再是空参数：Operator 训练阶段按 ALT 优于 LOCAL、LOCAL 优于 ALT 两类等量采样，训练 pair 287 条，留出验证 pair 62 条。
+事件族字段实际位于 manifest row 的 `parent_composite_id`，已修正脚本读取路径并重新运行。150 个事件归并为 72 个真实父事件族，按族切分为 57/15，训练与验证族交集断言通过。balanced 监督不再是空参数：Operator 训练阶段按 ALT 优于 LOCAL、LOCAL 优于 ALT 两类等量采样，训练 pair 270 条，留出验证 pair 79 条；Candidate 训练/验证 pair 为 124/47。
 
 严格父事件留出结果：
 
 | 组 | Operator 留出准确率 | Operator 留出 margin | Candidate 留出准确率 |
 |---|---:|---:|---:|
-| A V1 原监督 | 0.548387 | 0.836508 | 未训练 |
-| B V1 修正监督 | 0.548387 | 0.419791 | 0.290323 |
-| C V2 原监督 | 0.548387 | 0.798934 | 未训练 |
-| D V2 修正监督 | **0.693548** | 0.434767 | 0.290323 |
+| A V1 原监督 | 0.848101 | 2.235840 | 未训练 |
+| B V1 修正监督 | 0.848101 | 1.665936 | 0.531915 |
+| C V2 原监督 | 0.848101 | 2.049272 | 未训练 |
+| D V2 修正监督 | **0.949367** | 0.989820 | 0.531915 |
 
 D 是唯一提升 Operator 留出识别的方案；Candidate 机器泛化仍较弱。
 
@@ -67,18 +67,44 @@ D 的总体改善主要来自 PT-only；MB+PT 复合场景仍未改善，不能�
 ## 6. 当前结论
 
 1. 已修复 V2 新模块实际被冻结的问题。
-2. 已完成真正的 120/30 事件族留出监督验证，且 balanced 采样实际生效。
+2. 已完成真实父事件族 57/15 留出监督验证，且 balanced 采样实际生效。
 3. D V2 能在 MB-only 已知劣化案例中识别有益 ALT，并在全开发集达到平均 J=2.900615。
 4. 但 D 在 MB+PT 10 场景平均 J=6.917900，高于 IG 的 3.435000；Candidate 留出准确率仍为 0.290323。
 5. 因此本次尚未证明 MB+PT 复合扰动的完整收益学习已经解决；不启动 PPO 长期训练和 Risk Gate。
 
-## 7. 可复现命令
+## 7. 100 步敏感性实验与复合劣化诊断
+
+保留原 80 步 JSONL，新增 `dev_evaluation_max100.jsonl`。100 步评价仍为 MK07--MK08 全部 26 场景、IG/B/D 各 26 条，共 78 条；断点键包含 `max_steps`，没有复用 80 步结果。
+
+100 步文件中的 V1/V2 checkpoint hash 保持 C41 已冻结评价模型（V1=`f8c42c4af1d224acee5375eb07e7efcb56ec8fb39b34eb81e35d519c3594be8d`，V2=`59a8f79fb48775037854ed92ad4ecd87bdf07bf9230598a3e59df156da60f3f8`）；随后进行的真实父事件族审计只更新监督验证资产，不回写或重算这组敏感性结果。
+
+| 场景类别 | 80 步 IG | 80 步 D/V2 | 100 步 IG | 100 步 D/V2 |
+|---|---:|---:|---:|---:|
+| MB-only 8 | 0.576500 | 0.602500 | 0.576500 | 0.602500 |
+| PT-only 8 | 6.014500 | 0.177125 | 4.796000 | 0.177125 |
+| MB+PT coupled 8 | 3.379625 | 7.674875 | 3.379625 | 7.674875 |
+| MB+PT independent 2 | 3.656500 | 3.890000 | 3.656500 | 3.890000 |
+
+100 步未改变 MB-only 或 MB+PT；PT-only 中 V2 的 8 个场景仍约 3.5 步完成，IG 的 4 个 MK08 场景从 80 步继续执行到 100 步仍 `max_steps_reached`，但 J 分别下降 1.171、2.437、4.969、1.171，均为截断后的确定性右移评价，不是显式完成。因而 80 步确实影响 IG 的 PT-only 数值，但不能解释 V2 的 PT-only 优势，也不能解释 MB+PT 的劣化。
+
+四个 MK08 PT-only IG 场景在 75--100 步没有重复同一工序：操作键持续推进，remaining 数量长期为 1 但键值前移，说明是动态链上的逐工序进展，而非完全空转；100 步仍未正常 STOP，继续提高上限前应先修复该长链终止语义。
+
+`composite_action_diagnostics.jsonl` 覆盖 10 个复合场景、227 个 V2 偏离 IG 的真实状态。典型场景 `mk07_td467_m2_d2_rho1.25_s20261149_MB_PT`：第 0 步 IG 为 ALT_MACHINE_INSERT→M5，V2 为 LOCAL_REINSERT→M2；同状态最佳候选为 ALT→M3，固定 IG 续接 J=0.251，固定 V2 续接 J=3.445。V2 后续第 2 步再次偏离，完整滚动最终 J=11.545，而 IG 为 0.251。首要失效点是 Operator 无必要地把 IG/有益 ALT 替换为 LOCAL，不是首步 Candidate 目标机器选错。
+
+另一个耦合场景中 V2 首步正确选 ALT→M3，但固定续接 J=0.303 仍高于 IG 0.251，说明 ALT 合法或局部可行不等于相对 IG 的完整收益。其余 MK08 coupled 场景首步 V2 多为与 KEEP_RIGHT_SHIFT 等价的 LOCAL，差异主要来自随后长链的连续滚动；不能将这些等价动作计为有效干预。
+
+因此，80 步上限是 IG 在 PT-only 四个 MK08 场景数值偏高的部分原因，但不是 V2 优势的主要原因；MB+PT 对 80/100 完全不敏感。下一优先级应恢复独立的相对 IG 收益接受机制，在接受前检查同状态固定续接收益；Actor 提案质量和 Candidate 机器选择继续作为诊断指标，但当前证据不足以启动新的 PPO 或 Risk Gate 训练。
+
+## 8. 可复现命令
 
 ```powershell
 cd D:\河海研究生\大论文\第三章\代码\gr_hm_ppo_staged_workspace_20260717
 python scr/experiments/ppo_slr/run_p3_c41_effective_learning.py
 python scr/experiments/ppo_slr/run_p3_c41_dev_evaluation.py
 python scr/experiments/ppo_slr/run_p3_c41_mb_only_diagnostic.py
+python scr/experiments/ppo_slr/run_p3_c41_dev_evaluation.py --max-steps 100
+python scr/experiments/ppo_slr/run_p3_c41_composite_diagnostic.py
+python scr/experiments/ppo_slr/run_p3_c41_pt_only_100_trace.py
 ```
 
 
