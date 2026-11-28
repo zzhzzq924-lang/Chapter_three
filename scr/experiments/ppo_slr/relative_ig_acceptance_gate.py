@@ -6,6 +6,7 @@ It compares two isolated branches with the same deterministic IG continuation.
 import copy
 import json
 import math
+import hashlib
 import time
 from pathlib import Path
 from typing import Any, Dict
@@ -172,4 +173,28 @@ def calibrate_gain_thresholds(value_table_path: str | Path, train_fraction: floa
         "positive_gain_count": len(gains), "threshold_top10": quantile(0.90),
         "threshold_top5": quantile(0.95), "max_gain": max(gains),
     }
+
+
+def load_frozen_thresholds(path: str | Path, actor_hash: str, mode: str) -> Dict[str, Any]:
+    """Load a calibration artifact and fail closed for G2/G3."""
+    mode = str(mode).upper()
+    if mode not in {"G2", "G3"}:
+        return {"mode": mode, "threshold": None}
+    p = Path(path)
+    if not p.exists():
+        raise FileNotFoundError(f"missing frozen calibration: {p}")
+    raw = p.read_bytes()
+    data = json.loads(raw.decode("utf-8"))
+    if data.get("actor_hash") not in {None, actor_hash}:
+        raise ValueError("calibration Actor hash mismatch")
+    source = data.get("source_path")
+    if data.get("source_sha256") and source and Path(source).exists():
+        actual = hashlib.sha256(Path(source).read_bytes()).hexdigest()
+        if actual != data["source_sha256"]:
+            raise ValueError("calibration source hash mismatch")
+    key = "threshold_top10" if mode == "G2" else "threshold_top5"
+    threshold = data.get(key)
+    if not isinstance(threshold, (int, float)) or not math.isfinite(float(threshold)):
+        raise ValueError(f"invalid frozen threshold for {mode}")
+    return {"mode": mode, "threshold": float(threshold), "calibration_sha256": hashlib.sha256(raw).hexdigest()}
 
