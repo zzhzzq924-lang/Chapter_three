@@ -41,7 +41,9 @@ def collect_value_tables(scenarios,max_events=150):
         # without that field has no recorded derivation family, so its complete
         # scenario_id is the conservative group key (never merge unrelated
         # MB-only events by base instance/source index alone).
-        fam=sc.metadata.get('parent_composite_id') or sc.scenario_id
+        fam=(sc.metadata.get('parent_composite_id')
+             or sc.metadata.get('row',{}).get('parent_composite_id')
+             or sc.scenario_id)
         family_map[sc.scenario_id]=fam
         env=pipe.make_env(sc,max_steps=80)
         for phase in range(3):
