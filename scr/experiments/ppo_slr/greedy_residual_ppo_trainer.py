@@ -11,7 +11,7 @@ import torch
 
 from greedy_residual_observation import build_greedy_residual_observation_from_env
 from greedy_residual_ppo_loss import compute_greedy_residual_ppo_loss_tensors
-from greedy_residual_rank_loss import cross_operator_pairwise_rank_loss
+from greedy_residual_rank_loss import cross_operator_pairwise_rank_loss, compute_operator_value_rank_loss, compute_candidate_value_rank_loss
 from greedy_residual_rollout_buffer import GreedyResidualRolloutBuffer, step_from_observation_decision
 from gr_p2_smoke_utils import make_immediate_env
 
@@ -40,7 +40,34 @@ class GreedyResidualPPOTrainer:
         self.episode_rows: List[Dict[str, Any]] = []
         self.step_rows: List[Dict[str, Any]] = []
         self.rank_pairs = list(self.config.get("rank_pairs", []))
+        self.rank_metadata = list(self.config.get("rank_metadata", []))
         self.rank_loss_coefficient = float(self.config.get("rank_loss_coefficient", 0.0))
+
+    def sample_balanced_rank_batch(self, batch_size: int = 32):
+        """Sample balanced rank tasks without letting one parent dominate."""
+        if not self.rank_pairs: return []
+        groups = {"beneficial": [], "safe_over_harmful": [], "candidate": []}
+        for i, meta in enumerate(self.rank_metadata):
+            if int(meta.get("best_operator_id", -1)) == int(meta.get("worst_operator_id", -2)):
+                groups["candidate"].append(i)
+            elif meta.get("best_label") == "beneficial":
+                groups["beneficial"].append(i)
+            else:
+                groups["safe_over_harmful"].append(i)
+        selected=[]; used_parents=set()
+        while len(selected)<min(int(batch_size),len(self.rank_pairs)):
+            progressed=False
+            for name in ("beneficial","safe_over_harmful","candidate"):
+                pool=groups[name]
+                for idx in pool:
+                    parent=self.rank_metadata[idx].get("scenario_id") if idx<len(self.rank_metadata) else None
+                    if parent not in used_parents or len(selected)>=batch_size-3:
+                        if idx not in selected: selected.append(idx); used_parents.add(parent); progressed=True; break
+                if len(selected)>=batch_size: break
+            if not progressed: break
+        if len(selected)<min(int(batch_size),len(self.rank_pairs)):
+            selected.extend(i for i in range(len(self.rank_pairs)) if i not in selected[:batch_size-len(selected)])
+        return [self.rank_pairs[i] for i in selected[:batch_size]]
 
     def run_update(self, update: int) -> Dict[str, Any]:
         rollout = self._collect_rollout(update)
@@ -78,9 +105,15 @@ class GreedyResidualPPOTrainer:
                 gae_lambda=float(self.config["gae_lambda"]),
             )
             ppo_loss_tensor = loss["total_loss_tensor"]
+            rank_payload = {}
             if self.rank_pairs and self.rank_loss_coefficient > 0.0:
-                rank_payload = cross_operator_pairwise_rank_loss(self.policy, self.rank_pairs)
-                rank_loss_tensor = rank_payload["loss_tensor"]
+                sampled_pairs = self.sample_balanced_rank_batch(32)
+                op_rank = compute_operator_value_rank_loss(self.policy, sampled_pairs)
+                cand_rank = compute_candidate_value_rank_loss(self.policy, sampled_pairs)
+                rank_loss_tensor = ppo_loss_tensor.new_zeros(())
+                if op_rank["loss_tensor"] is not None: rank_loss_tensor = rank_loss_tensor + op_rank["loss_tensor"]
+                if cand_rank["loss_tensor"] is not None: rank_loss_tensor = rank_loss_tensor + cand_rank["loss_tensor"]
+                rank_payload = {"operator": op_rank, "candidate": cand_rank}
             else:
                 rank_loss_tensor = ppo_loss_tensor.new_zeros(())
             total_update_loss = ppo_loss_tensor + self.rank_loss_coefficient * rank_loss_tensor
@@ -106,6 +139,8 @@ class GreedyResidualPPOTrainer:
                 "entropy_loss": loss["entropy_loss"],
                 "total_loss": loss["total_loss"],
                 "rank_loss": float(rank_loss_tensor.detach().item()),
+                "operator_rank_loss": float(rank_payload["operator"]["loss_tensor"].detach().item()) if rank_payload and rank_payload.get("operator",{}).get("loss_tensor") is not None else 0.0,
+                "candidate_rank_loss": float(rank_payload["candidate"]["loss_tensor"].detach().item()) if rank_payload and rank_payload.get("candidate",{}).get("loss_tensor") is not None else 0.0,
                 "rank_loss_coefficient": self.rank_loss_coefficient,
                 "total_update_loss": float(total_update_loss.detach().item()),
                 "approximate_KL": loss["approx_kl"],
