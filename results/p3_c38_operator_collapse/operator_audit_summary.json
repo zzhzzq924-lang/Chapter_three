@@ -1,0 +1,595 @@
+{
+  "models": [
+    {
+      "model": "A_legacy",
+      "decision_steps": 739,
+      "alt_available_states": 187,
+      "alt_available_local_selected": 187,
+      "alt_selected": 0,
+      "mean_alt_local_probability_diff": -0.9665595538303889,
+      "mapping_inconsistent": 0,
+      "legal_count_average": {
+        "alt": 0.3261163734776725,
+        "local": 0.9945872801082544,
+        "keep": 0.9945872801082544
+      }
+    },
+    {
+      "model": "B_rank_legacy",
+      "decision_steps": 739,
+      "alt_available_states": 187,
+      "alt_available_local_selected": 187,
+      "alt_selected": 0,
+      "mean_alt_local_probability_diff": -0.9364093857861776,
+      "mapping_inconsistent": 0,
+      "legal_count_average": {
+        "alt": 0.3261163734776725,
+        "local": 0.9945872801082544,
+        "keep": 0.9945872801082544
+      }
+    },
+    {
+      "model": "C_rank_relative_ig",
+      "decision_steps": 739,
+      "alt_available_states": 187,
+      "alt_available_local_selected": 187,
+      "alt_selected": 0,
+      "mean_alt_local_probability_diff": -0.9380654609412099,
+      "mapping_inconsistent": 0,
+      "legal_count_average": {
+        "alt": 0.3261163734776725,
+        "local": 0.9945872801082544,
+        "keep": 0.9945872801082544
+      }
+    }
+  ],
+  "finals": [
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_only",
+      "J": 8.406,
+      "steps": 4,
+      "runtime_seconds": 0.10606449999613687,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_PT_only",
+      "J": 0.002,
+      "steps": 1,
+      "runtime_seconds": 0.07892619998892769,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_PT",
+      "J": 8.408,
+      "steps": 4,
+      "runtime_seconds": 0.1115804000000935,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_only",
+      "J": 8.406,
+      "steps": 4,
+      "runtime_seconds": 0.10980389997712336,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_PT_only",
+      "J": 0.003,
+      "steps": 1,
+      "runtime_seconds": 0.09450430001015775,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_PT",
+      "J": 8.409,
+      "steps": 4,
+      "runtime_seconds": 0.1152136999880895,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_only",
+      "J": 8.406,
+      "steps": 4,
+      "runtime_seconds": 0.10732920002192259,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_PT_only",
+      "J": 0.006,
+      "steps": 1,
+      "runtime_seconds": 0.08225820001098327,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_PT",
+      "J": 8.412,
+      "steps": 4,
+      "runtime_seconds": 0.1129897000209894,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_only",
+      "J": 10.473999999999998,
+      "steps": 4,
+      "runtime_seconds": 0.10836750001180917,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_PT_only",
+      "J": 0.002,
+      "steps": 1,
+      "runtime_seconds": 0.08064080000622198,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_PT",
+      "J": 10.475999999999999,
+      "steps": 4,
+      "runtime_seconds": 0.11520199998631142,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_only",
+      "J": 0.0,
+      "steps": 43,
+      "runtime_seconds": 7.9915082000079565,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_PT_only",
+      "J": 5.068,
+      "steps": 80,
+      "runtime_seconds": 20.88052159998915,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_PT",
+      "J": 5.068,
+      "steps": 44,
+      "runtime_seconds": 8.62585609999951,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_only",
+      "J": 0.0,
+      "steps": 43,
+      "runtime_seconds": 7.997573699976783,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_PT_only",
+      "J": 6.507,
+      "steps": 80,
+      "runtime_seconds": 20.79925209999783,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_PT",
+      "J": 6.507,
+      "steps": 44,
+      "runtime_seconds": 8.487772299995413,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_only",
+      "J": 0.0,
+      "steps": 43,
+      "runtime_seconds": 8.15888889998314,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_PT_only",
+      "J": 9.385,
+      "steps": 80,
+      "runtime_seconds": 20.972807099984493,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_PT",
+      "J": 9.385,
+      "steps": 44,
+      "runtime_seconds": 8.515523000009125,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_only",
+      "J": 3.616,
+      "steps": 43,
+      "runtime_seconds": 8.250681699981214,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_PT_only",
+      "J": 5.068,
+      "steps": 80,
+      "runtime_seconds": 20.834155899996404,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_PT",
+      "J": 5.068,
+      "steps": 44,
+      "runtime_seconds": 8.517461200011894,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk07_td21_m1_d2_rho1.25_s20269510",
+      "J": 2.1710000000000003,
+      "steps": 21,
+      "runtime_seconds": 0.8848454999970272,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk08_td2_m2_d2_rho1.25_s20279501",
+      "J": 5.142,
+      "steps": 14,
+      "runtime_seconds": 1.529909199976828,
+      "model": "A_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_only",
+      "J": 8.406,
+      "steps": 4,
+      "runtime_seconds": 0.10403020001831464,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_PT_only",
+      "J": 0.002,
+      "steps": 1,
+      "runtime_seconds": 0.07938400001148693,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_PT",
+      "J": 8.408,
+      "steps": 4,
+      "runtime_seconds": 0.11285800000769086,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_only",
+      "J": 8.406,
+      "steps": 4,
+      "runtime_seconds": 0.10618540001451038,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_PT_only",
+      "J": 0.003,
+      "steps": 1,
+      "runtime_seconds": 0.07820170000195503,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_PT",
+      "J": 8.409,
+      "steps": 4,
+      "runtime_seconds": 0.11504710000008345,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_only",
+      "J": 8.406,
+      "steps": 4,
+      "runtime_seconds": 0.10918969998601824,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_PT_only",
+      "J": 0.006,
+      "steps": 1,
+      "runtime_seconds": 0.08604500000365078,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_PT",
+      "J": 8.412,
+      "steps": 4,
+      "runtime_seconds": 0.12913690001005307,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_only",
+      "J": 10.473999999999998,
+      "steps": 4,
+      "runtime_seconds": 0.11090460000559688,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_PT_only",
+      "J": 0.002,
+      "steps": 1,
+      "runtime_seconds": 0.07996110001113266,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_PT",
+      "J": 10.475999999999999,
+      "steps": 4,
+      "runtime_seconds": 0.11388620000798255,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_only",
+      "J": 0.0,
+      "steps": 43,
+      "runtime_seconds": 8.514252300024964,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_PT_only",
+      "J": 5.068,
+      "steps": 80,
+      "runtime_seconds": 21.154723300016485,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_PT",
+      "J": 5.068,
+      "steps": 44,
+      "runtime_seconds": 8.510558400012087,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_only",
+      "J": 0.0,
+      "steps": 43,
+      "runtime_seconds": 8.002111700014211,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_PT_only",
+      "J": 6.507,
+      "steps": 80,
+      "runtime_seconds": 20.832701800012728,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_PT",
+      "J": 6.507,
+      "steps": 44,
+      "runtime_seconds": 8.582793700014008,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_only",
+      "J": 0.0,
+      "steps": 43,
+      "runtime_seconds": 8.202057399990736,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_PT_only",
+      "J": 9.385,
+      "steps": 80,
+      "runtime_seconds": 20.778024700004607,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_PT",
+      "J": 9.385,
+      "steps": 44,
+      "runtime_seconds": 8.545538400008809,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_only",
+      "J": 3.616,
+      "steps": 43,
+      "runtime_seconds": 8.114315799990436,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_PT_only",
+      "J": 5.068,
+      "steps": 80,
+      "runtime_seconds": 20.796174799994333,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_PT",
+      "J": 5.068,
+      "steps": 44,
+      "runtime_seconds": 8.56464739999501,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk07_td21_m1_d2_rho1.25_s20269510",
+      "J": 2.1710000000000003,
+      "steps": 21,
+      "runtime_seconds": 0.8799822000146378,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk08_td2_m2_d2_rho1.25_s20279501",
+      "J": 5.142,
+      "steps": 14,
+      "runtime_seconds": 1.5537865000078455,
+      "model": "B_rank_legacy"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_only",
+      "J": 8.406,
+      "steps": 4,
+      "runtime_seconds": 0.10572670001420192,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_PT_only",
+      "J": 0.002,
+      "steps": 1,
+      "runtime_seconds": 0.0788483000069391,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_PT",
+      "J": 8.408,
+      "steps": 4,
+      "runtime_seconds": 0.11346250001224689,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_only",
+      "J": 8.406,
+      "steps": 4,
+      "runtime_seconds": 0.10854159999871626,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_PT_only",
+      "J": 0.003,
+      "steps": 1,
+      "runtime_seconds": 0.07678240002132952,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_PT",
+      "J": 8.409,
+      "steps": 4,
+      "runtime_seconds": 0.1104013999865856,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_only",
+      "J": 8.406,
+      "steps": 4,
+      "runtime_seconds": 0.1042095999873709,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_PT_only",
+      "J": 0.006,
+      "steps": 1,
+      "runtime_seconds": 0.07982189999893308,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_PT",
+      "J": 8.412,
+      "steps": 4,
+      "runtime_seconds": 0.1153037000040058,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_only",
+      "J": 10.473999999999998,
+      "steps": 4,
+      "runtime_seconds": 0.10554030002094805,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_PT_only",
+      "J": 0.002,
+      "steps": 1,
+      "runtime_seconds": 0.07869829999981448,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_PT",
+      "J": 10.475999999999999,
+      "steps": 4,
+      "runtime_seconds": 0.11223749999771826,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_only",
+      "J": 0.0,
+      "steps": 43,
+      "runtime_seconds": 8.005598099989584,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_PT_only",
+      "J": 5.068,
+      "steps": 80,
+      "runtime_seconds": 20.885966700006975,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_PT",
+      "J": 5.068,
+      "steps": 44,
+      "runtime_seconds": 8.598437000007834,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_only",
+      "J": 0.0,
+      "steps": 43,
+      "runtime_seconds": 8.06467910000356,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_PT_only",
+      "J": 6.507,
+      "steps": 80,
+      "runtime_seconds": 20.956172699981835,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_PT",
+      "J": 6.507,
+      "steps": 44,
+      "runtime_seconds": 8.501487800007453,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_only",
+      "J": 0.0,
+      "steps": 43,
+      "runtime_seconds": 8.009804700006498,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_PT_only",
+      "J": 9.385,
+      "steps": 80,
+      "runtime_seconds": 20.868030000012368,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_PT",
+      "J": 9.385,
+      "steps": 44,
+      "runtime_seconds": 8.53766080000787,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_only",
+      "J": 3.616,
+      "steps": 43,
+      "runtime_seconds": 8.01810139999725,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_PT_only",
+      "J": 5.068,
+      "steps": 80,
+      "runtime_seconds": 21.578895400016336,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_PT",
+      "J": 5.068,
+      "steps": 44,
+      "runtime_seconds": 9.01013179999427,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk07_td21_m1_d2_rho1.25_s20269510",
+      "J": 2.1710000000000003,
+      "steps": 21,
+      "runtime_seconds": 0.958062699995935,
+      "model": "C_rank_relative_ig"
+    },
+    {
+      "scenario_id": "mk08_td2_m2_d2_rho1.25_s20279501",
+      "J": 5.142,
+      "steps": 14,
+      "runtime_seconds": 1.714116599992849,
+      "model": "C_rank_relative_ig"
+    }
+  ],
+  "formal_test_accessed": false
+}
