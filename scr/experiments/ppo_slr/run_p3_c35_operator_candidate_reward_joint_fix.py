@@ -62,7 +62,7 @@ def action_pair(obs, env):
             op,cid=obs.action_view.original_view.from_flat_index(flat)
             metrics,_,err=evaluate_candidate(env.context,move,env.objective_weights)
             if err or metrics is None: continue
-            j=float(metrics.get('J',1e9)); label='beneficial' if j < ig_J-EPS else ('harmful' if j > ig_J+EPS else 'equal'); rows.append((j,op,cid,flat,label))
+            j=float(metrics.get('J',1e9)); label='beneficial' if j < ig_J-EPS else ('harmful' if j > ig_J+EPS else 'equal'); rows.append((j,op,cid,flat,label,move.action_type,int(move.target_machine)))
         except Exception: continue
     if len(rows)<2: return None
     rows.sort(key=lambda x:x[0]); beneficial=[r for r in rows if r[4]=='beneficial']; harmful_or_equal=[r for r in rows if r[4] in ('harmful','equal')]
@@ -72,7 +72,7 @@ def action_pair(obs, env):
         # Residual-internal ranking is valid even when all candidates are on one side of IG.
         best,worst=rows[0],rows[-1]
         if best[0] >= worst[0]-EPS: return None
-    return (copy.deepcopy(obs),int(best[1]),int(best[2]),int(worst[1]),int(worst[2]),1.0, best[0], worst[0], ig_J, best[4], worst[4])
+    return (copy.deepcopy(obs),int(best[1]),int(best[2]),int(worst[1]),int(worst[2]),1.0, best[0], worst[0], ig_J, best[4], worst[4], best[5], best[6], worst[5], worst[6])
 
 def collect_rank_pairs(scenarios, max_events=16):
     pairs=[]; meta=[]
@@ -82,7 +82,7 @@ def collect_rank_pairs(scenarios, max_events=16):
             obs=build_greedy_residual_observation_from_env(env)
             pair=action_pair(obs,env)
             if pair:
-                pairs.append(pair[:6]); meta.append({'scenario_id':scenario.scenario_id,'phase':phase,'ig_J':pair[8],'best_J':pair[6],'worst_J':pair[7],'best_label':pair[9],'worst_label':pair[10]})
+                pairs.append(pair[:6]); meta.append({'scenario_id':scenario.scenario_id,'state_step':phase,'ig_J':pair[8],'best_J':pair[6],'worst_J':pair[7],'best_label':pair[9],'worst_label':pair[10],'best_operator_id':pair[1],'best_candidate_id':pair[2],'best_action_type':pair[11],'best_target_machine':pair[12],'worst_operator_id':pair[3],'worst_candidate_id':pair[4],'worst_action_type':pair[13],'worst_target_machine':pair[14]})
             if env.done: break
             env.step(obs.greedy_flat_action_index)
     return pairs,meta
@@ -121,7 +121,7 @@ def main():
         p=make_policy(seed=735); pre=[]
         frozen_before=frozen_snapshot(p)
         if do_rank: pre=pretrain(p,pairs,args.rank_epochs); pretrain_logs[label]=pre
-        trainer=GreedyResidualPPOTrainer(p,train[:int(args.train_limit)],{'seed':735,'learning_rate':1e-4,'rollout_steps':ROLLOUT,'ppo_epochs':EPOCHS,'clip_range':0.2,'value_coefficient':0.5,'entropy_coefficient':0.01,'gamma':0.99,'gae_lambda':0.95,'max_grad_norm':0.5,'max_episode_steps':CAP,'forced_gate_id':INTERVENE,'reward_mode':reward_mode,'counterfactual_reward_scale':0.25,'environment_factory':make_env,'rank_pairs':pairs if do_rank else [],'rank_loss_coefficient':0.1 if do_rank else 0.0})
+        trainer=GreedyResidualPPOTrainer(p,train[:int(args.train_limit)],{'seed':735,'learning_rate':1e-4,'rollout_steps':ROLLOUT,'ppo_epochs':EPOCHS,'clip_range':0.2,'value_coefficient':0.5,'entropy_coefficient':0.01,'gamma':0.99,'gae_lambda':0.95,'max_grad_norm':0.5,'max_episode_steps':CAP,'forced_gate_id':INTERVENE,'reward_mode':reward_mode,'counterfactual_reward_scale':0.25,'environment_factory':make_env,'rank_pairs':pairs if do_rank else [],'rank_metadata':meta if do_rank else [],'rank_loss_coefficient':0.1 if do_rank else 0.0})
         logs=[]; start=time.perf_counter()
         for u in range(1,int(args.updates)+1):
             logs.append(trainer.run_update(u)['update_row'])
