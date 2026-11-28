@@ -64,13 +64,13 @@ def collect_value_tables(scenarios,max_events=150):
                     # Operator supervision compares the best legal action of each operator.
                     if ba['J']<bl['J']: best,worst=ba,bl
                     else: best,worst=bl,ba
-                    op_pairs.append((copy.deepcopy(obs),best['operator'],best['candidate'],worst['operator'],worst['candidate'],1.0))
+                    op_pairs.append({'pair':(copy.deepcopy(obs),best['operator'],best['candidate'],worst['operator'],worst['candidate'],1.0),'family_id':fam,'state_id':f"{sc.scenario_id}::s{phase}",'better_operator':best['action_type'],'worse_operator':worst['action_type']})
             byop={}
             for r in alts: byop.setdefault(r['operator'],[]).append(r)
             for oid,rs in byop.items():
                 if len(rs)>1:
                     b=min(rs,key=lambda r:r['J']); w=max(rs,key=lambda r:r['J'])
-                    if b['J']<w['J']-1e-9: cand_pairs.append((copy.deepcopy(obs),oid,b['candidate'],oid,w['candidate'],1.0))
+                    if b['J']<w['J']-1e-9: cand_pairs.append({'pair':(copy.deepcopy(obs),oid,b['candidate'],oid,w['candidate'],1.0),'family_id':fam,'state_id':f"{sc.scenario_id}::s{phase}",'best_machine':b['target_machine'],'worst_machine':w['target_machine']})
             env.step(ig)
     return op_pairs,cand_pairs,tables,family_map
 
@@ -81,12 +81,19 @@ def split_groups(pairs,tables,family_map):
     # for the fixed training audit, so use a deterministic group split over event families.
     return trf,set(fams[cut:])
 
-def train_pair(p,pairs,kind,epochs=20,balanced=False):
+def train_pair(p,records,kind,epochs=20,balanced=False):
+    pairs=[r['pair'] for r in records]
     trainable_prefix=('operator_scorer','operator_candidate_encoder','operator_residual_head') if kind=='op' else ('candidate_scorer',)
     for n,x in p.named_parameters(): x.requires_grad=n.startswith(trainable_prefix)
     opt=torch.optim.Adam([x for x in p.parameters() if x.requires_grad],lr=1e-4); logs=[]
     for ep in range(epochs):
-        order=list(range(len(pairs))); random.Random(735+ep).shuffle(order); losses=[]
+        if balanced and kind=='op':
+            pos=[i for i,r in enumerate(records) if r.get('better_operator')=='ALT_MACHINE_INSERT']
+            neg=[i for i,r in enumerate(records) if r.get('better_operator')=='LOCAL_REINSERT']
+            n=max(len(pos),len(neg)); rr=random.Random(735+ep); order=[rr.choice(pos) for _ in range(n)]+[rr.choice(neg) for _ in range(n)] if pos and neg else list(range(len(pairs))); rr.shuffle(order)
+        else:
+            order=list(range(len(pairs))); random.Random(735+ep).shuffle(order)
+        losses=[]
         for j in range(0,len(order),32):
             batch=[pairs[i] for i in order[j:j+32]]; q=compute_operator_value_rank_loss(p,batch) if kind=='op' else compute_candidate_value_rank_loss(p,batch)
             if q['loss_tensor'] is None: continue
@@ -105,17 +112,22 @@ def main():
     # value tables are retained as the split audit; training pairs are sampled from all training families,
     # while a strict family-held-out diagnostic is reported separately in the manifest.
     results={}; module_deltas={}
-    arms=[('A_V1_original','v1',old_pairs,'op'),('B_V1_corrected','v1',op,'op'),('C_V2_original','v2',old_pairs,'op'),('D_V2_corrected','v2',op,'op')]
-    for label,kind,pairs,pkind in arms:
+    old_records=[{'pair':p,'family_id':fams.get(m['scenario_id'],m['scenario_id']),'state_id':f"{m['scenario_id']}::s{m.get('state_step',0)}",'better_operator':('ALT_MACHINE_INSERT' if m.get('best_action_type')=='ALT_MACHINE_INSERT' else 'LOCAL_REINSERT')} for p,m in zip(old_pairs,old_meta)]
+    op_train=[r for r in op if r['family_id'] in trf]; op_val=[r for r in op if r['family_id'] in set(family_ids)-trf]
+    old_train=[r for r in old_records if r['family_id'] in trf]; old_val=[r for r in old_records if r['family_id'] in set(family_ids)-trf]
+    cand_train=[r for r in cand if r['family_id'] in trf]; cand_val=[r for r in cand if r['family_id'] in set(family_ids)-trf]
+    assert not ({r['family_id'] for r in op_train}&{r['family_id'] for r in op_val})
+    arms=[('A_V1_original','v1',old_train,old_val,False),('B_V1_corrected','v1',op_train,op_val,True),('C_V2_original','v2',old_train,old_val,False),('D_V2_corrected','v2',op_train,op_val,True)]
+    for label,kind,train_records,val_records,balanced in arms:
         p=pipe.make_policy(735) if kind=='v1' else make_v2(735)
         before={n:v.detach().clone() for n,v in p.named_parameters()}
-        logs=train_pair(p,pairs,'op',20)
+        logs=train_pair(p,train_records,'op',20,balanced=balanced)
         # Candidate stage uses corrected same-state ALT-machine pairs for corrected arms.
-        cand_pairs=cand if 'corrected' in label else []
-        if cand_pairs: logs+=train_pair(p,cand_pairs,'candidate',10)
+        cand_records=cand_train if 'corrected' in label else []
+        if cand_records: logs+=train_pair(p,cand_records,'candidate',10)
         delta={n:float((v.detach()-before[n]).abs().max()) for n,v in p.named_parameters() if n in before and ('operator' in n or n.startswith('candidate_scorer'))}
         module_deltas[label]=delta
-        results[label]={'operator_train':metrics(p,pairs,'op'),'operator_pairs':len(pairs),'candidate_pairs':len(cand_pairs),'logs':logs,'parameter_deltas':delta}
+        results[label]={'operator_train':metrics(p,[r['pair'] for r in train_records],'op'),'operator_validation':metrics(p,[r['pair'] for r in val_records],'op'),'operator_pairs_train':len(train_records),'operator_pairs_validation':len(val_records),'candidate_pairs_train':len(cand_records),'candidate_validation':metrics(p,[r['pair'] for r in cand_val],'candidate') if cand_records else None,'logs':logs,'parameter_deltas':delta,'balanced':balanced}
         torch.save({'policy_state_dict':p.state_dict(),'label':label},OUT/f'{label}.pt')
     summary={'formal_test_accessed':False,'train_event_count':len(train[:150]),'state_tables':len(tables),'corrected_operator_pairs':len(op),'corrected_candidate_pairs':len(cand),'family_count':len(family_ids),'train_family_count':len(trf),'validation_family_count':len(family_ids)-len(trf),'elapsed_seconds':time.perf_counter()-t0,'arms':results,'module_deltas':module_deltas}
     (OUT/'supervised_summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2),encoding='utf-8'); print(json.dumps(summary,ensure_ascii=False))
