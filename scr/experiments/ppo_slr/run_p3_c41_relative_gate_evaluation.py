@@ -44,7 +44,8 @@ def run_one(sc, mode, actor, actor_hash, max_steps, epsilon, gate_mode='G0', gai
         actions.append({'step':env.step_count,'ig_action':ig,'proposal_action':proposal,'executed_action':int(decision['executed_action']),
                         'proposal_differs_from_ig':proposal!=ig,'accepted':bool(decision.get('accept',False)),
                         'reason':decision.get('reason'),'predicted_gain':decision.get('predicted_gain'),
-                        'evaluation_time':decision.get('evaluation_time',0.0),'extra_branch_steps':decision.get('extra_branch_steps',0)})
+                        'evaluation_time':decision.get('evaluation_time',0.0),'extra_branch_steps':decision.get('extra_branch_steps',0),
+                        'cache_hits':decision.get('cache_hits',0),'equivalence_shortcuts':decision.get('equivalence_shortcuts',0)})
         if mode=='gated': gate_logs.append(decision)
         env.step(int(decision['executed_action']))
     final=env.final_result(); sm,et,cl=normalize_labels(sc)
@@ -58,6 +59,8 @@ def run_one(sc, mode, actor, actor_hash, max_steps, epsilon, gate_mode='G0', gai
             'proposal_count':sum(x['proposal_differs_from_ig'] for x in actions),'accepted_count':sum(x['accepted'] for x in actions),
             'rejected_count':sum(x['proposal_differs_from_ig'] and not x['accepted'] for x in actions),
             'gate_time_seconds':sum(x['evaluation_time'] for x in actions),'extra_branch_steps':sum(x['extra_branch_steps'] for x in actions),
+            'equivalence_shortcut_count':sum(x.get('reason')=='reject_equivalent_next_state' for x in actions),
+            'branch_cache_hit_count':sum(int(x.get('cache_hits',0) or 0) for x in gate_logs),
             'runtime_seconds':time.perf_counter()-t0,'actions':actions,'gate_logs':gate_logs,'gate_mode':gate_mode,'gain_threshold':gain_threshold}
 
 def main():
