@@ -27,8 +27,8 @@ def normalize_labels(sc):
     if sid.endswith('_PT_only'): return 'PT-only','PT','single-pt'
     return 'MB+PT','MB+PT',row.get('coupling_label','composite-coupled')
 
-def run_one(sc, mode, actor, actor_hash, max_steps, epsilon):
-    env=pipe.make_env(sc,max_steps=max_steps); gate=RelativeIGAcceptanceGate(epsilon=epsilon,max_steps=max_steps)
+def run_one(sc, mode, actor, actor_hash, max_steps, epsilon, gate_mode='G0', gain_threshold=None):
+    env=pipe.make_env(sc,max_steps=max_steps); gate=RelativeIGAcceptanceGate(epsilon=epsilon,max_steps=max_steps,mode=gate_mode,gain_threshold=gain_threshold)
     actions=[]; gate_logs=[]; t0=time.perf_counter()
     while not env.done and env.step_count<max_steps:
         obs=build_greedy_residual_observation_from_env(env); ig=int(obs.greedy_flat_action_index)
@@ -58,26 +58,26 @@ def run_one(sc, mode, actor, actor_hash, max_steps, epsilon):
             'proposal_count':sum(x['proposal_differs_from_ig'] for x in actions),'accepted_count':sum(x['accepted'] for x in actions),
             'rejected_count':sum(x['proposal_differs_from_ig'] and not x['accepted'] for x in actions),
             'gate_time_seconds':sum(x['evaluation_time'] for x in actions),'extra_branch_steps':sum(x['extra_branch_steps'] for x in actions),
-            'runtime_seconds':time.perf_counter()-t0,'actions':actions,'gate_logs':gate_logs}
+            'runtime_seconds':time.perf_counter()-t0,'actions':actions,'gate_logs':gate_logs,'gate_mode':gate_mode,'gain_threshold':gain_threshold}
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--max-steps',type=int,default=80); ap.add_argument('--epsilon',type=float,default=1e-6); ap.add_argument('--limit',type=int,default=None); args=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument('--max-steps',type=int,default=80); ap.add_argument('--epsilon',type=float,default=1e-6); ap.add_argument('--limit',type=int,default=None); ap.add_argument('--gate-mode',choices=['G0','G1','G2','G3'],default='G0'); ap.add_argument('--gain-threshold',type=float,default=None); args=ap.parse_args()
     scenarios=pipe.load_scenarios(pipe.DEV_MANIFEST); scenarios=scenarios if args.limit is None else scenarios[:args.limit]
-    actor,ah=load_v2(); out=OUT/f'relative_gate_evaluation_max{args.max_steps}.jsonl'; existing={}
+    actor,ah=load_v2(); out=OUT/f'relative_gate_evaluation_{args.gate_mode}_max{args.max_steps}.jsonl'; existing={}
     if out.exists():
         for line in out.read_text(encoding='utf-8').splitlines():
             try:
-                x=json.loads(line); existing[(x['model'],x['scenario_id'],x.get('checkpoint_hash'),x.get('max_steps'),x.get('epsilon'))]=x
+                x=json.loads(line); existing[(x['model'],x['scenario_id'],x.get('checkpoint_hash'),x.get('max_steps'),x.get('epsilon'),x.get('gate_mode'),x.get('gain_threshold'))]=x
             except Exception: pass
     for mode in ('IG','actor_only','gated'):
         for i,sc in enumerate(scenarios,1):
-            key=(mode,sc.scenario_id,ah if mode!='IG' else 'ig',args.max_steps,args.epsilon)
+            key=(mode,sc.scenario_id,ah if mode!='IG' else 'ig',args.max_steps,args.epsilon,args.gate_mode,args.gain_threshold)
             if key in existing: continue
-            try: row=run_one(sc,mode,actor,ah,args.max_steps,args.epsilon)
+            try: row=run_one(sc,mode,actor,ah,args.max_steps,args.epsilon,args.gate_mode,args.gain_threshold)
             except Exception: row={'model':mode,'scenario_id':sc.scenario_id,'checkpoint_hash':ah if mode!='IG' else 'ig','max_steps':args.max_steps,'epsilon':args.epsilon,'error':traceback.format_exc()}
             with out.open('a',encoding='utf-8') as f: f.write(json.dumps(row,ensure_ascii=False)+'\n'); f.flush()
-            (OUT/f'relative_gate_heartbeat_max{args.max_steps}.json').write_text(json.dumps({'model':mode,'scenario_index':i,'scenario_count':len(scenarios),'last_scenario':sc.scenario_id,'checkpoint_hash':ah},ensure_ascii=False),encoding='utf-8')
-    print(json.dumps({'formal_test_accessed':False,'max_steps':args.max_steps,'epsilon':args.epsilon,'scenario_count':len(scenarios),'records':sum(1 for _ in out.open(encoding='utf-8')),'checkpoint_hash':ah},ensure_ascii=False))
+            (OUT/f'relative_gate_heartbeat_{args.gate_mode}_max{args.max_steps}.json').write_text(json.dumps({'model':mode,'scenario_index':i,'scenario_count':len(scenarios),'last_scenario':sc.scenario_id,'checkpoint_hash':ah,'gate_mode':args.gate_mode},ensure_ascii=False),encoding='utf-8')
+    print(json.dumps({'formal_test_accessed':False,'max_steps':args.max_steps,'epsilon':args.epsilon,'gate_mode':args.gate_mode,'scenario_count':len(scenarios),'records':sum(1 for _ in out.open(encoding='utf-8')),'checkpoint_hash':ah},ensure_ascii=False))
 
 if __name__=='__main__': main()
 
