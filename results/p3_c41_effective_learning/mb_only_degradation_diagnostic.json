@@ -1,0 +1,320 @@
+[
+  {
+    "model": "V1",
+    "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_only",
+    "final_J": 8.406,
+    "feasible": true,
+    "steps": 4,
+    "rows": [
+      {
+        "step": 0,
+        "ig_flat": 0,
+        "chosen_flat": 2,
+        "chosen_operator": "LOCAL_REINSERT",
+        "chosen_candidate": 0,
+        "operator_probs": [
+          0.33216574788093567,
+          0.19267447292804718,
+          0.47515973448753357,
+          0.0
+        ],
+        "candidate_probs": [
+          1.0
+        ],
+        "candidate_rows": [
+          {
+            "flat": 1,
+            "action_type": "KEEP_RIGHT_SHIFT",
+            "target_machine": 2,
+            "J": 8.406,
+            "error": null
+          },
+          {
+            "flat": 2,
+            "action_type": "LOCAL_REINSERT",
+            "target_machine": 2,
+            "J": 8.406,
+            "error": null
+          },
+          {
+            "flat": 3,
+            "action_type": "ALT_MACHINE_INSERT",
+            "target_machine": 4,
+            "J": 3.374,
+            "error": null
+          },
+          {
+            "flat": 4,
+            "action_type": "ALT_MACHINE_INSERT",
+            "target_machine": 3,
+            "J": 0.30100000000000005,
+            "error": null
+          }
+        ]
+      },
+      {
+        "step": 1,
+        "ig_flat": 0,
+        "chosen_flat": 1,
+        "chosen_operator": "LOCAL_REINSERT",
+        "chosen_candidate": 0,
+        "operator_probs": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "candidate_probs": [
+          1.0
+        ],
+        "candidate_rows": [
+          {
+            "flat": 1,
+            "action_type": "LOCAL_REINSERT",
+            "target_machine": 2,
+            "J": 8.406,
+            "error": null
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "ig_flat": 0,
+        "chosen_flat": 2,
+        "chosen_operator": "LOCAL_REINSERT",
+        "chosen_candidate": 0,
+        "operator_probs": [
+          0.34313446283340454,
+          0.1660226732492447,
+          0.49084287881851196,
+          0.0
+        ],
+        "candidate_probs": [
+          1.0
+        ],
+        "candidate_rows": [
+          {
+            "flat": 1,
+            "action_type": "KEEP_RIGHT_SHIFT",
+            "target_machine": 2,
+            "J": 8.406,
+            "error": null
+          },
+          {
+            "flat": 2,
+            "action_type": "LOCAL_REINSERT",
+            "target_machine": 2,
+            "J": 8.406,
+            "error": null
+          },
+          {
+            "flat": 3,
+            "action_type": "ALT_MACHINE_INSERT",
+            "target_machine": 3,
+            "J": 11.543,
+            "error": null
+          },
+          {
+            "flat": 4,
+            "action_type": "ALT_MACHINE_INSERT",
+            "target_machine": 5,
+            "J": 16.710000000000004,
+            "error": null
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "ig_flat": 0,
+        "chosen_flat": 1,
+        "chosen_operator": "LOCAL_REINSERT",
+        "chosen_candidate": 0,
+        "operator_probs": [
+          0.0,
+          0.014424840919673443,
+          0.9855751991271973,
+          0.0
+        ],
+        "candidate_probs": [
+          1.0
+        ],
+        "candidate_rows": [
+          {
+            "flat": 1,
+            "action_type": "LOCAL_REINSERT",
+            "target_machine": 2,
+            "J": 8.406,
+            "error": null
+          },
+          {
+            "flat": 2,
+            "action_type": "ALT_MACHINE_INSERT",
+            "target_machine": 1,
+            "J": 19.583000000000002,
+            "error": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "V2",
+    "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_only",
+    "final_J": 0.30100000000000005,
+    "feasible": true,
+    "steps": 4,
+    "rows": [
+      {
+        "step": 0,
+        "ig_flat": 0,
+        "chosen_flat": 4,
+        "chosen_operator": "ALT_MACHINE_INSERT",
+        "chosen_candidate": 2,
+        "operator_probs": [
+          0.3001086711883545,
+          0.35705190896987915,
+          0.34283944964408875,
+          0.0
+        ],
+        "candidate_probs": [
+          0.0,
+          0.3497847318649292,
+          0.6502152681350708
+        ],
+        "candidate_rows": [
+          {
+            "flat": 1,
+            "action_type": "KEEP_RIGHT_SHIFT",
+            "target_machine": 2,
+            "J": 8.406,
+            "error": null
+          },
+          {
+            "flat": 2,
+            "action_type": "LOCAL_REINSERT",
+            "target_machine": 2,
+            "J": 8.406,
+            "error": null
+          },
+          {
+            "flat": 3,
+            "action_type": "ALT_MACHINE_INSERT",
+            "target_machine": 4,
+            "J": 3.374,
+            "error": null
+          },
+          {
+            "flat": 4,
+            "action_type": "ALT_MACHINE_INSERT",
+            "target_machine": 3,
+            "J": 0.30100000000000005,
+            "error": null
+          }
+        ]
+      },
+      {
+        "step": 1,
+        "ig_flat": 0,
+        "chosen_flat": 1,
+        "chosen_operator": "LOCAL_REINSERT",
+        "chosen_candidate": 0,
+        "operator_probs": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "candidate_probs": [
+          1.0
+        ],
+        "candidate_rows": [
+          {
+            "flat": 1,
+            "action_type": "LOCAL_REINSERT",
+            "target_machine": 2,
+            "J": 0.30100000000000005,
+            "error": null
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "ig_flat": 0,
+        "chosen_flat": 1,
+        "chosen_operator": "LOCAL_REINSERT",
+        "chosen_candidate": 0,
+        "operator_probs": [
+          0.0,
+          0.058660171926021576,
+          0.9413398504257202,
+          0.0
+        ],
+        "candidate_probs": [
+          1.0
+        ],
+        "candidate_rows": [
+          {
+            "flat": 1,
+            "action_type": "LOCAL_REINSERT",
+            "target_machine": 2,
+            "J": 0.30100000000000005,
+            "error": null
+          },
+          {
+            "flat": 2,
+            "action_type": "ALT_MACHINE_INSERT",
+            "target_machine": 1,
+            "J": 3.5100000000000002,
+            "error": null
+          },
+          {
+            "flat": 3,
+            "action_type": "ALT_MACHINE_INSERT",
+            "target_machine": 5,
+            "J": 16.796999999999997,
+            "error": null
+          },
+          {
+            "flat": 4,
+            "action_type": "ALT_MACHINE_INSERT",
+            "target_machine": 3,
+            "J": 18.728,
+            "error": null
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "ig_flat": 0,
+        "chosen_flat": 1,
+        "chosen_operator": "LOCAL_REINSERT",
+        "chosen_candidate": 0,
+        "operator_probs": [
+          0.0,
+          0.02148294448852539,
+          0.9785171151161194,
+          0.0
+        ],
+        "candidate_probs": [
+          1.0
+        ],
+        "candidate_rows": [
+          {
+            "flat": 1,
+            "action_type": "LOCAL_REINSERT",
+            "target_machine": 2,
+            "J": 0.30100000000000005,
+            "error": null
+          },
+          {
+            "flat": 2,
+            "action_type": "ALT_MACHINE_INSERT",
+            "target_machine": 1,
+            "J": 16.587999999999997,
+            "error": null
+          }
+        ]
+      }
+    ]
+  }
+]
