@@ -9,7 +9,7 @@ import run_p3_c35_operator_candidate_reward_joint_fix as pipe
 from greedy_residual_hierarchical_policy_network_v2 import GreedyResidualHierarchicalPolicyNetworkV2
 from greedy_residual_observation import build_greedy_residual_observation_from_env
 from greedy_residual_action_space import INTERVENE
-from relative_ig_acceptance_gate import RelativeIGAcceptanceGate
+from relative_ig_acceptance_gate import RelativeIGAcceptanceGate, load_frozen_thresholds
 
 OUT=ROOT/'results/p3_c41_effective_learning'; OUT.mkdir(parents=True,exist_ok=True)
 
@@ -61,9 +61,17 @@ def run_one(sc, mode, actor, actor_hash, max_steps, epsilon, gate_mode='G0', gai
             'runtime_seconds':time.perf_counter()-t0,'actions':actions,'gate_logs':gate_logs,'gate_mode':gate_mode,'gain_threshold':gain_threshold}
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--max-steps',type=int,default=80); ap.add_argument('--epsilon',type=float,default=1e-6); ap.add_argument('--limit',type=int,default=None); ap.add_argument('--gate-mode',choices=['G0','G1','G2','G3'],default='G0'); ap.add_argument('--gain-threshold',type=float,default=None); args=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument('--max-steps',type=int,default=80); ap.add_argument('--epsilon',type=float,default=1e-6); ap.add_argument('--limit',type=int,default=None); ap.add_argument('--gate-mode',choices=['G0','G1','G2','G3'],default='G0'); ap.add_argument('--gain-threshold',type=float,default=None); ap.add_argument('--calibration-file',type=str,default=None); args=ap.parse_args()
     scenarios=pipe.load_scenarios(pipe.DEV_MANIFEST); scenarios=scenarios if args.limit is None else scenarios[:args.limit]
-    actor,ah=load_v2(); out=OUT/f'relative_gate_evaluation_{args.gate_mode}_max{args.max_steps}.jsonl'; existing={}
+    actor,ah=load_v2()
+    if args.gate_mode in {'G2','G3'}:
+        if not args.calibration_file:
+            raise ValueError('--calibration-file is required for G2/G3')
+        frozen=load_frozen_thresholds(args.calibration_file, ah, args.gate_mode)
+        if args.gain_threshold is not None and abs(float(args.gain_threshold)-frozen['threshold'])>1e-12:
+            raise ValueError('explicit gain threshold does not match frozen calibration')
+        args.gain_threshold=frozen['threshold']
+    out=OUT/f'relative_gate_evaluation_{args.gate_mode}_max{args.max_steps}.jsonl'; existing={}
     if out.exists():
         for line in out.read_text(encoding='utf-8').splitlines():
             try:
