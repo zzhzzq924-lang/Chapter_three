@@ -48,6 +48,33 @@ def cross_operator_pairwise_rank_loss(
     total = torch.stack(losses).mean()
     return {"loss_tensor": total, "pair_rows": rows, "pair_count": len(rows)}
 
+def _masked_operator_logprob(policy, observation, operator_id, candidate_id):
+    payload = policy.evaluate_action_logprob_tensor(observation=observation, gate_id=INTERVENE, operator_id=int(operator_id), candidate_id=int(candidate_id))
+    return payload["new_operator_logprob"]
+
+def _masked_candidate_logprob(policy, observation, operator_id, candidate_id):
+    payload = policy.evaluate_action_logprob_tensor(observation=observation, gate_id=INTERVENE, operator_id=int(operator_id), candidate_id=int(candidate_id))
+    return payload["new_candidate_logprob"]
+
+def compute_operator_value_rank_loss(policy: Any, pairs: Sequence[Tuple[Any, int, int, int, int, float]]) -> Dict[str, Any]:
+    """Rank only the Operator probabilities; Candidate log-prob is excluded."""
+    if not pairs: return {"loss_tensor": None, "pair_count": 0, "pair_rows": []}
+    losses=[]; rows=[]
+    for obs,bop,bcan,hop,hcan,weight in pairs:
+        better=_masked_operator_logprob(policy,obs,bop,bcan); worse=_masked_operator_logprob(policy,obs,hop,hcan)
+        diff=better-worse; losses.append(-F.logsigmoid(diff)*float(weight)); rows.append({"operator_logp_diff":diff})
+    return {"loss_tensor":torch.stack(losses).mean(),"pair_count":len(losses),"pair_rows":rows}
+
+def compute_candidate_value_rank_loss(policy: Any, pairs: Sequence[Tuple[Any, int, int, int, int, float]]) -> Dict[str, Any]:
+    """Rank Candidate probabilities only for pairs sharing the same Operator."""
+    rows=[]; losses=[]
+    for obs,bop,bcan,hop,hcan,weight in pairs:
+        if int(bop)!=int(hop): continue
+        better=_masked_candidate_logprob(policy,obs,bop,bcan); worse=_masked_candidate_logprob(policy,obs,hop,hcan)
+        diff=better-worse; losses.append(-F.logsigmoid(diff)*float(weight)); rows.append({"candidate_logp_diff":diff})
+    if not losses: return {"loss_tensor":None,"pair_count":0,"pair_rows":rows}
+    return {"loss_tensor":torch.stack(losses).mean(),"pair_count":len(losses),"pair_rows":rows}
+
 
 def rank_pretrain_step(policy: Any, optimizer: torch.optim.Optimizer, pairs: Sequence[Tuple[Any, int, int, int, int, float]]) -> Dict[str, float]:
     """One supervised ranking update; useful for the P3-C35 ability test."""

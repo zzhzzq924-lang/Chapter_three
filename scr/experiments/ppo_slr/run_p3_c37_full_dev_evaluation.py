@@ -1,6 +1,6 @@
 """Resumable, JSONL-backed complete C36 development evaluation."""
 from __future__ import annotations
-import argparse, json, sys, time, traceback
+import argparse, json, os, sys, time, traceback
 from pathlib import Path
 import torch
 ROOT=Path(__file__).resolve().parents[3]; HERE=ROOT/'scr/experiments/ppo_slr'; sys.path[:0]=[str(ROOT/'scr'),str(HERE)]
@@ -8,8 +8,9 @@ import run_p3_c35_operator_candidate_reward_joint_fix as pipe
 from greedy_residual_observation import build_greedy_residual_observation_from_env
 from greedy_residual_action_space import INTERVENE
 
-OUT=ROOT/'results/p3_c37_context_copy_and_reward_safety'; OUT.mkdir(parents=True,exist_ok=True)
-CK_ROOT=ROOT/'results/p3_c36_effective_alt_training'
+OUT=Path(os.environ.get('P3_C37_EVAL_OUTPUT',str(ROOT/'results/p3_c37_context_copy_and_reward_safety'))); OUT.mkdir(parents=True,exist_ok=True)
+CK_ROOT=Path(os.environ.get('P3_C37_EVAL_CHECKPOINT_ROOT',str(ROOT/'results/p3_c36_effective_alt_training')))
+CK_SUFFIX=os.environ.get('P3_C37_EVAL_CHECKPOINT_SUFFIX','update_10')
 MODELS=('A_legacy','B_rank_legacy','C_rank_relative_ig')
 
 def load_done(path):
@@ -44,7 +45,7 @@ def main():
         jsonl.unlink(missing_ok=True); errors.unlink(missing_ok=True)
     summary=[]
     for label in MODELS:
-        ck=CK_ROOT/f'{label}_update_10.pt'; payload=torch.load(ck,map_location='cpu',weights_only=False); p=pipe.make_policy(seed=735); p.load_state_dict(payload['policy_state_dict'],strict=True); ck_sha=pipe.parameter_hash(p)
+        ck=CK_ROOT/f'{label}_{CK_SUFFIX}.pt'; payload=torch.load(ck,map_location='cpu',weights_only=False); p=pipe.make_policy(seed=735); p.load_state_dict(payload['policy_state_dict'],strict=True); ck_sha=pipe.parameter_hash(p)
         for scenario in scenarios:
             if (ck_sha,scenario.scenario_id) in done: continue
             row=run_one(p,scenario,label,ck_sha,args.episode_budget)

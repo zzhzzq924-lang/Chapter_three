@@ -1,0 +1,35 @@
+{
+  "manifest": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c15_formal_composite_actor_training\\manifests\\p3_c15_dev_manifest.json",
+  "scenario_count": 26,
+  "rows": 78,
+  "models": [
+    {
+      "model": "A_legacy",
+      "count": 26,
+      "completed": 26,
+      "feasible_rate": 1.0,
+      "truncated_count": 4,
+      "timeout_count": 0,
+      "mean_J": 5.169038461538462
+    },
+    {
+      "model": "B_rank_legacy",
+      "count": 26,
+      "completed": 26,
+      "feasible_rate": 1.0,
+      "truncated_count": 4,
+      "timeout_count": 0,
+      "mean_J": 5.169038461538462
+    },
+    {
+      "model": "C_rank_relative_ig",
+      "count": 26,
+      "completed": 26,
+      "feasible_rate": 1.0,
+      "truncated_count": 4,
+      "timeout_count": 0,
+      "mean_J": 5.169038461538462
+    }
+  ],
+  "formal_test_accessed": false
+}
