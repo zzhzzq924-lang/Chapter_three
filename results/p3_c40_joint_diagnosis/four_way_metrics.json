@@ -1,0 +1,110 @@
+{
+  "A_V1_unbalanced": {
+    "operator_train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.7728587420721018
+    },
+    "operator_validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 0.9973746263063871
+    },
+    "candidate_train": {
+      "count": 24,
+      "accuracy": 0.375,
+      "mean_margin": -0.14617995421091715
+    },
+    "candidate_validation": {
+      "count": 10,
+      "accuracy": 0.3,
+      "mean_margin": -0.4167616367340088
+    },
+    "operator_validation_before": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.242624383706313
+    }
+  },
+  "B_V1_balanced": {
+    "operator_train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.5242265041336813
+    },
+    "operator_validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 0.8529199361801147
+    },
+    "candidate_train": {
+      "count": 24,
+      "accuracy": 0.375,
+      "mean_margin": -0.14617995421091715
+    },
+    "candidate_validation": {
+      "count": 10,
+      "accuracy": 0.3,
+      "mean_margin": -0.4167616367340088
+    },
+    "operator_validation_before": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.242624383706313
+    }
+  },
+  "C_V2_unbalanced": {
+    "operator_train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.7728587420721018
+    },
+    "operator_validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 0.9973746263063871
+    },
+    "candidate_train": {
+      "count": 24,
+      "accuracy": 0.375,
+      "mean_margin": -0.14617995421091715
+    },
+    "candidate_validation": {
+      "count": 10,
+      "accuracy": 0.3,
+      "mean_margin": -0.4167616367340088
+    },
+    "operator_validation_before": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.242624383706313
+    }
+  },
+  "D_V2_balanced": {
+    "operator_train": {
+      "count": 263,
+      "accuracy": 0.8136882129277566,
+      "mean_margin": 1.5242265041336813
+    },
+    "operator_validation": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 0.8529199361801147
+    },
+    "candidate_train": {
+      "count": 24,
+      "accuracy": 0.375,
+      "mean_margin": -0.14617995421091715
+    },
+    "candidate_validation": {
+      "count": 10,
+      "accuracy": 0.3,
+      "mean_margin": -0.4167616367340088
+    },
+    "operator_validation_before": {
+      "count": 52,
+      "accuracy": 0.6538461538461539,
+      "mean_margin": 1.242624383706313
+    }
+  }
+}
