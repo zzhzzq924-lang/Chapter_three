@@ -54,6 +54,8 @@ D 是唯一提升 Operator 留出识别的方案；Candidate 机器泛化仍较�
 - PT-only 8：IG 6.014500，B 3.255125，D 0.177125；
 - MB+PT 全部 10：IG 3.435000，B 6.904600，D 6.917900。
 
+复合场景拆分：MB+PT coupled 8：IG 3.379625，B 7.716625，D 7.674875；MB+PT independent 2：IG 3.656500，B 3.656500，D 3.890000。评价记录已按场景 ID 后缀规范化：MB-only/PT-only 不再继承复合事件标签，`event_type`、`coupling_label` 与 `scenario_mode` 一致。
+
 D 的总体改善主要来自 PT-only；MB+PT 复合场景仍未改善，不能把总体平均 J 改善宣称为复合扰动算法成功。
 
 ## 5. MB-only 严重劣化根因
