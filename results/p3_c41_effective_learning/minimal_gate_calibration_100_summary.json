@@ -3,7 +3,7 @@
   "family_seed": 735039,
   "train_families": [
     "mk01_td67_m2_d2_rho1.25_s20261601_MB_only",
-    "mk01_td88_m1_d2_rho1.5_s20261126",
+    "mk02_td39_m1_d2_rho1.25_s20261129",
     "mk01_td10_m1_d2_rho1.25_s20261625",
     "mk01_td10_m1_d2_rho1.5_s20261626",
     "mk01_td10_m1_d2_rho2_s20261627",
@@ -25,11 +25,13 @@
   "positive_normal_train_count": 2,
   "counts_by_group_kind": {
     "train": {
-      "COMPOSITE": 33,
-      "MB": 3
+      "COMPOSITE": 30,
+      "MB": 3,
+      "PT": 3
     },
     "validation": {
-      "COMPOSITE": 12
+      "COMPOSITE": 9,
+      "PT": 3
     }
   },
   "threshold_status": "insufficient",
