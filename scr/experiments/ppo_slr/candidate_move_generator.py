@@ -497,10 +497,34 @@ def generate_candidate_moves(
     local_reinsert_top_k_per_operation: int = DEFAULT_LOCAL_REINSERT_EXPANSION_CONFIG.top_k_per_operation,
     local_reinsert_candidate_cap_per_step: int = DEFAULT_LOCAL_REINSERT_EXPANSION_CONFIG.candidate_cap_per_step,
     local_reinsert_candidate_cap_per_operator: int = DEFAULT_LOCAL_REINSERT_EXPANSION_CONFIG.candidate_cap_per_operator,
+    operation_keys: Optional[List[Tuple[int, int]]] = None,
 ) -> List[RepairMove]:
     _ = schedule, disturbance_event
+    # Opt-in multi-operation mode.  The mature path remains byte-for-byte
+    # equivalent when operation_keys is None.  Each key is regenerated from
+    # the same context, so all primitive moves still use the original
+    # machine/gap feasibility code and masks.
+    if operation_keys is not None and len(operation_keys) > 1:
+        merged: List[RepairMove] = []
+        for key in operation_keys:
+            merged.extend(generate_candidate_moves(
+                schedule=schedule, disturbance_event=disturbance_event,
+                repair_context=repair_context, top_k=top_k, include_stop=False,
+                rng_seed=None, enable_local_reinsert_expansion=enable_local_reinsert_expansion,
+                local_reinsert_expansion_mode=local_reinsert_expansion_mode,
+                local_reinsert_top_k_per_operation=local_reinsert_top_k_per_operation,
+                local_reinsert_candidate_cap_per_step=local_reinsert_candidate_cap_per_step,
+                local_reinsert_candidate_cap_per_operator=local_reinsert_candidate_cap_per_operator,
+                operation_keys=[tuple(key)],
+            ))
+        dedup = {expanded_dedup_key(m) if enable_local_reinsert_expansion else legacy_dedup_key(m): m for m in merged}
+        result = sorted(dedup.values(), key=move_sort_key)[:top_k]
+        if include_stop and not result:
+            return generate_candidate_moves(schedule, disturbance_event, repair_context, top_k,
+                                            include_stop=True, operation_keys=None)
+        return result
     candidates: List[RepairMove] = []
-    current_key = next_repair_key(repair_context)
+    current_key = tuple(operation_keys[0]) if operation_keys else next_repair_key(repair_context)
 
     if current_key is None:
         if include_stop:
@@ -671,7 +695,9 @@ def apply_repair_move(context: RepairContext, move: RepairMove) -> Tuple[RepairC
     if proposed_key in new_context.locked_keys:
         return new_context, "locked operation cannot be repaired"
 
-    current_key = next_repair_key(new_context)
+    # C45-RP1 may submit a legal ready operation that is not the queue head.
+    # The default path retains queue-head semantics.
+    current_key = proposed_key if proposed_key in set(new_context.remaining_keys) else next_repair_key(new_context)
     if current_key is None:
         current_key = next_completion_key(new_context)
     if current_key is None:
