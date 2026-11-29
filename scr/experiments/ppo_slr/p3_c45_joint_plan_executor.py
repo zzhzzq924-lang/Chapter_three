@@ -25,6 +25,12 @@ def execute_plan(env,plan):
 def rollout_plan_then_ig(env,plan,max_steps=100):
  branch=copy.deepcopy(env);ex=execute_plan(branch,plan)
  if not ex['ok']:return {'explicit_valid':False,'truncated':False,'error':ex['reason'],'actions':ex['actions']}
+ # The continuation anchor is the original IG path, not the expanded
+ # multi-operation candidate pool.  Preserve context and rebuild masks in
+ # place; do not reset the episode.
+ if getattr(branch,'multi_operation_candidate_mode',False):
+  branch.multi_operation_candidate_mode=False
+  branch._refresh_candidates(); branch._build_twin_state()
  while not branch.done and branch.step_count<max_steps:
   o=build_greedy_residual_observation_from_env(branch);branch.step(int(o.greedy_flat_action_index))
  f=branch.final_result(); remaining=int(getattr(branch.context,'remaining_keys',[]) and sum(k not in branch.context.completed_keys for k in branch.context.remaining_keys) or 0)
