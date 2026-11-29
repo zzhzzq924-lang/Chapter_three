@@ -1,0 +1,27 @@
+{
+  "planned": 81,
+  "attempted": 81,
+  "comparable": 81,
+  "positive": 4,
+  "equal": 0,
+  "negative": 77,
+  "remaining": 0,
+  "by_coupling": {
+    "composite-coupled": {
+      "planned": 36,
+      "comparable": 36,
+      "positive": 0,
+      "equal": 0,
+      "negative": 36
+    },
+    "composite-independent": {
+      "planned": 45,
+      "comparable": 45,
+      "positive": 4,
+      "equal": 0,
+      "negative": 41
+    }
+  },
+  "plan_sha256": "ee60d711a0b36748a4d87ea3f7506cfa569e55c5af5c79605daf610d78154bc1",
+  "formal_test_accessed": false
+}
