@@ -8,6 +8,7 @@ from candidate_move_generator import (
     RepairContext,
     RepairMove,
     apply_repair_move,
+    build_move_at_start,
     build_initial_repair_context,
     context_schedule,
     context_key_consistency_errors,
@@ -157,6 +158,11 @@ class LocalReschedulingEnv:
         self.enable_cost_instrumentation = bool(enable_cost_instrumentation)
         self.dynamic_scope_enabled = bool(dynamic_scope_enabled)
         self.multi_operation_candidate_mode = bool(multi_operation_candidate_mode)
+        # Opt-in C47-RP2 exact plan execution.  None keeps the mature path
+        # byte-for-byte compatible with historical IG/PPO calls.
+        self.solver_plan_mode = False
+        self.solver_plan = None
+        self.solver_plan_placement_log = []
         self.reset_state()
 
     def reset_state(self) -> None:
@@ -175,6 +181,7 @@ class LocalReschedulingEnv:
         self.legacy_adjustable_operations: List[Dict] = []
         self.operation_classification: Dict[str, Any] = {}
         self.scope_expansion_log: List[Dict[str, Any]] = []
+        self.solver_plan_placement_log = []
         self.current_metrics: Optional[Dict] = None
         self.current_J: Optional[float] = None
         self.objective_error: Optional[str] = None
@@ -186,29 +193,159 @@ class LocalReschedulingEnv:
         self.no_candidate_failure = False
         self.cumulative_reward = 0.0
         self.cost_metrics: Dict[str, Any] = {
-            "time_unit": "seconds",
-            "generated_candidate_count": 0,
-            "legal_candidate_count": 0,
-            "candidate_generation_time": 0.0,
-            "last_candidate_generation_time": 0.0,
-            "mask_build_time": 0.0,
-            "last_mask_build_time": 0.0,
-            "immediate_score_evaluation_count": 0,
-            "immediate_score_time": 0.0,
-            "rollout_candidate_evaluation_count": 0,
+            "time_unit": "seconds", "generated_candidate_count": 0,
+            "legal_candidate_count": 0, "candidate_generation_time": 0.0,
+            "last_candidate_generation_time": 0.0, "mask_build_time": 0.0,
+            "last_mask_build_time": 0.0, "immediate_score_evaluation_count": 0,
+            "immediate_score_time": 0.0, "rollout_candidate_evaluation_count": 0,
             "rollout_candidate_score_time": 0.0,
             "right_shift_completion_count_for_candidate_ranking": 0,
-            "right_shift_completion_move_count": 0,
-            "candidate_apply_count": 0,
+            "right_shift_completion_move_count": 0, "candidate_apply_count": 0,
             "candidate_evaluation_error_count": 0,
             "state_objective_snapshot_completion_count": 0,
-            "objective_snapshot_time": 0.0,
-            "last_objective_snapshot_time": 0.0,
+            "objective_snapshot_time": 0.0, "last_objective_snapshot_time": 0.0,
             "candidate_annotation_rollout_count": 0,
             "candidate_annotation_duplicate_count": 0,
-            "environment_transition_time": 0.0,
-            "last_environment_transition_time": 0.0,
+            "environment_transition_time": 0.0, "last_environment_transition_time": 0.0,
         }
+
+    def enable_solver_plan(self, plan: Dict[str, Any]) -> None:
+        """Enable the opt-in C47-RP2 reservation-aware execution mode."""
+        self.solver_plan_mode = True
+        self.solver_plan = copy.deepcopy(plan)
+        self.solver_plan_placement_log = []
+        if self.context is not None and not self.done:
+            self._refresh_candidates()
+            self._build_twin_state()
+
+    def _solver_plan_placements(self) -> Dict[Tuple[int, int], Dict[str, Any]]:
+        if not self.solver_plan:
+            return {}
+        return {
+            (int(x["job_id"]), int(x["op_id"])): x
+            for x in self.solver_plan.get("placements", [])
+        }
+
+    def _apply_solver_plan_placement(self, key: Tuple[int, int]) -> Optional[str]:
+        """Apply one exact placement through the normal RepairContext path."""
+        if self.context is None:
+            return "missing_context"
+        if key in self.context.completed_keys:
+            return None
+        placements = self._solver_plan_placements()
+        target = placements.get(tuple(key))
+        if target is None:
+            return f"plan_missing_key:{key}"
+        old = next((x for x in self.original_schedule if (int(x["job_id"]), int(x["op_id"])) == tuple(key)), None)
+        if old is None:
+            return f"original_missing_key:{key}"
+        machine = int(target["machine_id"])
+        start = int(target["start_time"])
+        end = int(target["end_time"])
+        proc = end - start
+        if proc <= 0:
+            return f"non_positive_plan_duration:{key}"
+        prev = self.context.repaired_map.get((int(key[0]), int(key[1]) - 1))
+        earliest = int(prev["end_time"]) if prev is not None else 0
+        if start < earliest:
+            return f"plan_precedence_violation:{key}"
+        action_type = "ALT_MACHINE_INSERT" if machine != int(old["machine_id"]) else (
+            "KEEP_RIGHT_SHIFT" if start >= int(old["start_time"]) else "LOCAL_REINSERT"
+        )
+        move = build_move_at_start(self.context, old, machine, proc, start, earliest, action_type)
+        if int(move.target_machine) != machine or int(move.insertion_start) != start or int(move.insertion_end) != end:
+            return f"plan_exact_move_mismatch:{key}"
+        original_remaining = list(self.context.remaining_keys)
+        if tuple(key) not in self.context.remaining_keys:
+            self.context.remaining_keys.append(tuple(key))
+            if tuple(key) not in self.context.scope_keys:
+                self.context.scope_keys.add(tuple(key))
+        next_context, error = apply_repair_move(self.context, move)
+        if error:
+            self.context.remaining_keys = original_remaining
+            return f"plan_apply_error:{key}:{error}"
+        self.context = next_context
+        self.scope_expansion_log = self.context.scope_expansion_log
+        self.solver_plan_placement_log.append({"key": list(key), "machine": machine, "start": start, "end": end, "action_type": action_type})
+        return None
+
+    def _complete_solver_plan_until_decision_ready(self) -> Optional[str]:
+        if self.context is None:
+            return None
+        placements = self._solver_plan_placements()
+        guard = len(placements) + 1
+        for _ in range(guard):
+            decision_key = next_repair_key(self.context)
+            if decision_key is None:
+                return None
+            if not self._predecessor_ready(decision_key):
+                pred = (int(decision_key[0]), int(decision_key[1]) - 1)
+                support = pred if pred in placements and pred not in self.context.completed_keys else None
+                if support is None:
+                    return f"plan_no_ready_support:{decision_key}"
+                error = self._ensure_solver_plan_ready(support, set())
+                if error:
+                    return error
+                continue
+            target = placements.get(tuple(decision_key))
+            if target is None:
+                return f"plan_missing_decision:{decision_key}"
+            # Preserve plan reservations that must precede this decision on
+            # its target machine.  They are support placements, not policy
+            # actions, and are applied only when their own predecessor is ready.
+            same_machine = [
+                (k, p) for k, p in placements.items()
+                if k != tuple(decision_key) and k not in self.context.completed_keys
+                and int(p["machine_id"]) == int(target["machine_id"])
+                and int(p["start_time"]) < int(target["start_time"])
+            ]
+            if same_machine:
+                if same_machine:
+                    support = min(same_machine, key=lambda x: (int(x[1]["start_time"]), x[0][0], x[0][1]))[0]
+                    error = self._ensure_solver_plan_ready(support, set())
+                    if error:
+                        return error
+                    continue
+            return None
+        return "plan_support_guard_exceeded"
+
+    def _ensure_solver_plan_ready(self, key: Tuple[int, int], visiting: set) -> Optional[str]:
+        if self.context is None or key in self.context.completed_keys:
+            return None
+        if tuple(key) in visiting:
+            return f"plan_precedence_cycle:{key}"
+        visiting.add(tuple(key))
+        pred = (int(key[0]), int(key[1]) - 1)
+        if int(key[1]) > 1 and pred not in self.context.completed_keys:
+            placements = self._solver_plan_placements()
+            if pred not in placements:
+                return f"plan_missing_predecessor:{key}"
+            error = self._ensure_solver_plan_ready(pred, visiting)
+            if error:
+                return error
+        return self._apply_solver_plan_placement(tuple(key))
+
+    def _complete_solver_plan_all(self) -> Tuple[RepairContext, Optional[str]]:
+        if self.context is None:
+            return self.context, "missing_context"
+        placements = self._solver_plan_placements()
+        guard = len(placements) + 1
+        for _ in range(guard):
+            pending = [k for k in placements if k not in self.context.completed_keys]
+            if not pending:
+                return self.context, None
+            ready = []
+            for key in pending:
+                pred = (int(key[0]), int(key[1]) - 1)
+                if int(key[1]) <= 1 or pred in self.context.completed_keys:
+                    ready.append(key)
+            if not ready:
+                return self.context, "plan_no_topological_ready_key"
+            key = min(ready, key=lambda k: (int(placements[k]["start_time"]), k[0], k[1]))
+            error = self._apply_solver_plan_placement(key)
+            if error:
+                return self.context, error
+        return self.context, "plan_completion_guard_exceeded"
 
     def reset(
         self,
@@ -245,7 +382,11 @@ class LocalReschedulingEnv:
             dynamic_scope_enabled=self.dynamic_scope_enabled,
         )
         self.scope_expansion_log = self.context.scope_expansion_log
-        support_error = self._complete_support_operations_until_next_decision_ready()
+        support_error = (
+            self._complete_solver_plan_until_decision_ready()
+            if self.solver_plan_mode
+            else self._complete_support_operations_until_next_decision_ready()
+        )
         self.current_metrics, self.current_J, self.objective_error = self._objective_snapshot(self.context)
         if support_error:
             self.objective_error = support_error
@@ -377,7 +518,11 @@ class LocalReschedulingEnv:
             self.stop_reason = "context_key_inconsistency:" + ";".join(consistency_errors)
             self.no_candidate_failure = True
         self.step_count += 1
-        support_error = self._complete_support_operations_until_next_decision_ready()
+        support_error = (
+            self._complete_solver_plan_until_decision_ready()
+            if self.solver_plan_mode
+            else self._complete_support_operations_until_next_decision_ready()
+        )
         self.current_metrics, self.current_J, self.objective_error = self._objective_snapshot(self.context)
         if consistency_errors:
             self.objective_error = self.stop_reason
@@ -510,7 +655,12 @@ class LocalReschedulingEnv:
             disturbance_event=self.disturbance_event,
             instance=self.instance,
         )
-        completed_context, complete_error = complete_remaining_by_right_shift(self.context)
+        if self.solver_plan_mode:
+            completed_context, complete_error = self._complete_solver_plan_all()
+            finalization_mode = "solver_plan_reservation_exact"
+        else:
+            completed_context, complete_error = complete_remaining_by_right_shift(self.context)
+            finalization_mode = "deterministic_right_shift_copy"
         repaired_schedule = context_schedule(completed_context)
         context_mutated_by_finalization = (
             context_schedule(self.context) != context_schedule(context_before_finalization)
@@ -566,7 +716,7 @@ class LocalReschedulingEnv:
             "max_steps_reached": max_steps_reached,
             "done": self.done,
             "explicit_episode_done": bool(self.done),
-            "finalization_mode": "deterministic_right_shift_copy",
+            "finalization_mode": finalization_mode,
             "finalization_mutated_context": bool(context_mutated_by_finalization),
             "finalization_is_not_a_policy_step": True,
             "termination_semantics": (
@@ -628,7 +778,7 @@ class LocalReschedulingEnv:
             "valid_action_count": self.valid_action_count(),
             "done": self.done,
             "explicit_episode_done": bool(self.done),
-            "finalization_mode": "deterministic_right_shift_copy",
+            "finalization_mode": finalization_mode,
             "finalization_mutated_context": bool(context_mutated_by_finalization),
             "finalization_is_not_a_policy_step": True,
             "termination_semantics": (
