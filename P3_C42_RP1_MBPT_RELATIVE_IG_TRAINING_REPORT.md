@@ -17,6 +17,7 @@
 - gold原始记录：`gold_records.json`、`gold_audit.json`
 - 家族划分：`family_split.json`
 - 训练日志：`training_log.json`
+- GitHub归档：`results/p3_c42_rp1_mbpt/c42_rp1_selector.pt.b64`（由原始`.pt`编码上传）；校验记录：`checkpoint_validation.json`。
 
 训练使用60条gold记录，全部真实可核验；具体正负符号和proxy/gold差异均保存在审计文件中。
 
@@ -39,4 +40,9 @@ python scr/experiments/ppo_slr/test_p3_c42_rp1.py
 ```
 
 本轮未训练PPO或Risk Gate，未访问MK09--MK10，未修改成熟2.99模型、原J、物理约束或历史结果。结果未达到“MB+PT平均J优于IG且耦合/独立均泛化”的门槛，因此不建议进入下一阶段PPO训练。
+
+## 5. 归档与复现校验
+
+原始checkpoint与base64归档的SHA-256均为
+`813ED7A56C1093430DA9BF2368D10C9E2B164A24122F949E45404144112D5F83`；已实际执行`torch.load`、state-dict载入和base64往返校验。独立测试通过，且`formal_test_accessed=false`。
 
