@@ -1,0 +1,178 @@
+{
+  "schema": "forced_acceptance_plan_v1",
+  "actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd",
+  "max_steps": 100,
+  "scenario_ids": [
+    "mk07_td467_m2_d2_rho1.25_s20261149_MB_PT",
+    "mk07_td467_m2_d2_rho1.5_s20261150_MB_PT",
+    "mk07_td467_m2_d2_rho2_s20261151_MB_PT",
+    "mk07_td467_m2_d4_rho1.25_s20261152_MB_PT",
+    "mk08_td47_m1_d2_rho1.25_s20261153_MB_PT",
+    "mk08_td47_m1_d2_rho1.5_s20261154_MB_PT",
+    "mk08_td47_m1_d2_rho2_s20261155_MB_PT",
+    "mk08_td47_m1_d4_rho1.25_s20261156_MB_PT",
+    "mk07_td21_m1_d2_rho1.25_s20269510",
+    "mk08_td2_m2_d2_rho1.25_s20279501"
+  ],
+  "score_rule": "single_step_right_shift_proxy_normalized_gain; final_episode_J_never_used",
+  "eligible_count": 9,
+  "K0": 0,
+  "K5": 1,
+  "K10": 1,
+  "rows": [
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_PT",
+      "reference_step": 1,
+      "proposal_action": 2,
+      "ig_action": 0,
+      "score": -0.009918151179585917,
+      "action": {
+        "operation_id": "J2-O2",
+        "action_type": "ALT_MACHINE_INSERT",
+        "target_machine": 7,
+        "original_machine": 4,
+        "insertion_start": 47,
+        "insertion_end": 65
+      },
+      "proposal_legal": true,
+      "non_equivalent": true
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_PT",
+      "reference_step": 1,
+      "proposal_action": 2,
+      "ig_action": 0,
+      "score": -0.014253363527374361,
+      "action": {
+        "operation_id": "J2-O2",
+        "action_type": "ALT_MACHINE_INSERT",
+        "target_machine": 7,
+        "original_machine": 4,
+        "insertion_start": 47,
+        "insertion_end": 65
+      },
+      "proposal_legal": true,
+      "non_equivalent": true
+    },
+    {
+      "scenario_id": "mk08_td2_m2_d2_rho1.25_s20279501",
+      "reference_step": 1,
+      "proposal_action": 2,
+      "ig_action": 0,
+      "score": -0.016281341582546488,
+      "action": {
+        "operation_id": "J1-O2",
+        "action_type": "ALT_MACHINE_INSERT",
+        "target_machine": 7,
+        "original_machine": 5,
+        "insertion_start": 7,
+        "insertion_end": 14
+      },
+      "proposal_legal": true,
+      "non_equivalent": true
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_PT",
+      "reference_step": 1,
+      "proposal_action": 2,
+      "ig_action": 0,
+      "score": -0.017963085036255766,
+      "action": {
+        "operation_id": "J2-O2",
+        "action_type": "ALT_MACHINE_INSERT",
+        "target_machine": 7,
+        "original_machine": 4,
+        "insertion_start": 47,
+        "insertion_end": 65
+      },
+      "proposal_legal": true,
+      "non_equivalent": true
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_PT",
+      "reference_step": 1,
+      "proposal_action": 2,
+      "ig_action": 0,
+      "score": -0.017963085036255766,
+      "action": {
+        "operation_id": "J2-O2",
+        "action_type": "ALT_MACHINE_INSERT",
+        "target_machine": 7,
+        "original_machine": 4,
+        "insertion_start": 47,
+        "insertion_end": 65
+      },
+      "proposal_legal": true,
+      "non_equivalent": true
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_PT",
+      "reference_step": 0,
+      "proposal_action": 3,
+      "ig_action": 0,
+      "score": -0.04156674660271786,
+      "action": {
+        "operation_id": "J17-O2",
+        "action_type": "ALT_MACHINE_INSERT",
+        "target_machine": 3,
+        "original_machine": 2,
+        "insertion_start": 467,
+        "insertion_end": 486
+      },
+      "proposal_legal": true,
+      "non_equivalent": true
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_PT",
+      "reference_step": 0,
+      "proposal_action": 2,
+      "ig_action": 0,
+      "score": -6.499601593625498,
+      "action": {
+        "operation_id": "J17-O2",
+        "action_type": "LOCAL_REINSERT",
+        "target_machine": 2,
+        "original_machine": 2,
+        "insertion_start": 469,
+        "insertion_end": 483
+      },
+      "proposal_legal": true,
+      "non_equivalent": true
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_PT",
+      "reference_step": 0,
+      "proposal_action": 2,
+      "ig_action": 0,
+      "score": -6.51517571884984,
+      "action": {
+        "operation_id": "J17-O2",
+        "action_type": "LOCAL_REINSERT",
+        "target_machine": 2,
+        "original_machine": 2,
+        "insertion_start": 469,
+        "insertion_end": 483
+      },
+      "proposal_legal": true,
+      "non_equivalent": true
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_PT",
+      "reference_step": 0,
+      "proposal_action": 2,
+      "ig_action": 0,
+      "score": -6.520383693045564,
+      "action": {
+        "operation_id": "J17-O2",
+        "action_type": "LOCAL_REINSERT",
+        "target_machine": 2,
+        "original_machine": 2,
+        "insertion_start": 469,
+        "insertion_end": 483
+      },
+      "proposal_legal": true,
+      "non_equivalent": true
+    }
+  ],
+  "plan_sha256": "1e223cc98d0811e2224e2023bec3b5fa6fc2bf076de0dbea621e8f8e4ab8c41c"
+}
