@@ -192,4 +192,10 @@ python scr/experiments/ppo_slr/run_p3_c41_pt_only_100_trace.py
 
 F20/F30/F50分别实际接受2/3/5次，均10/10可行、无截断；改善/持平/恶化场景数分别为0/8/2、0/7/3、0/5/5。接受比例增加没有产生任何正收益场景，且恶化场景数随比例增加。完整结果见 `P3_C41_COMPOSITE_FORCED_ACCEPTANCE_20_30_50_REPORT.md` 和 `forced_acceptance_composite_20_30_50_results.jsonl`。
 
+## 16. P3-C42 MB+PT Operator/Candidate专项监督训练
+
+本轮仅从MK01--MK06的MB+PT状态表构建监督样本，得到210个状态、19条跨Operator比较和65条Candidate比较，按父事件族留出。训练冻结Global Encoder、原Gate和Value head，只更新Operator/Candidate相关模块；训练损失由0.873090降至0.838855，但Operator留出准确率0.5000、Candidate留出准确率0.4286，未形成可靠跨族泛化。
+
+固定10个MB+PT开发场景100步真实评价：IG平均J=3.435000，原V2=6.881200，C42监督Actor=5.907600；Coupled分别为3.379625/7.674875/6.457875，Independent分别为3.656500/3.706500/3.706500。C42相对原V2有所降低，但仍明显劣于IG，因此未启动长期PPO或Risk Gate训练。详细报告为 `P3_C42_MBPT_OPERATOR_CANDIDATE_SUPERVISED_TRAINING_REPORT.md`。
+
 
