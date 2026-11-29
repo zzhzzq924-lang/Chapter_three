@@ -1,0 +1,106 @@
+{
+  "count": 10,
+  "formal_test_accessed": false,
+  "rows": [
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 0.251,
+      "solver_status": "INFEASIBLE",
+      "solver_J": null,
+      "solver_feasible": null,
+      "solver_bound": 0.0,
+      "solver_elapsed": 0.005304099999193568
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 0.252,
+      "solver_status": "INFEASIBLE",
+      "solver_J": null,
+      "solver_feasible": null,
+      "solver_bound": 0.0,
+      "solver_elapsed": 0.0038758000009693205
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 0.255,
+      "solver_status": "INFEASIBLE",
+      "solver_J": null,
+      "solver_feasible": null,
+      "solver_bound": 0.0,
+      "solver_elapsed": 0.004068300004291814
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 0.251,
+      "solver_status": "INFEASIBLE",
+      "solver_J": null,
+      "solver_feasible": null,
+      "solver_bound": 0.0,
+      "solver_elapsed": 0.0037767000030726194
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 5.068,
+      "solver_status": "INFEASIBLE",
+      "solver_J": null,
+      "solver_feasible": null,
+      "solver_bound": 0.0,
+      "solver_elapsed": 0.009379600000102073
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 6.507,
+      "solver_status": "INFEASIBLE",
+      "solver_J": null,
+      "solver_feasible": null,
+      "solver_bound": 0.0,
+      "solver_elapsed": 0.009994200001528952
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 9.385,
+      "solver_status": "INFEASIBLE",
+      "solver_J": null,
+      "solver_feasible": null,
+      "solver_bound": 0.0,
+      "solver_elapsed": 0.00929829999950016
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 5.068,
+      "solver_status": "INFEASIBLE",
+      "solver_J": null,
+      "solver_feasible": null,
+      "solver_bound": 0.0,
+      "solver_elapsed": 0.008636000005935784
+    },
+    {
+      "scenario_id": "mk07_td21_m1_d2_rho1.25_s20269510",
+      "coupling_label": "composite-independent",
+      "ig_J": 2.1710000000000003,
+      "solver_status": "INFEASIBLE",
+      "solver_J": null,
+      "solver_feasible": null,
+      "solver_bound": 0.0,
+      "solver_elapsed": 0.006043200002750382
+    },
+    {
+      "scenario_id": "mk08_td2_m2_d2_rho1.25_s20279501",
+      "coupling_label": "composite-independent",
+      "ig_J": 5.142,
+      "solver_status": "INFEASIBLE",
+      "solver_J": null,
+      "solver_feasible": null,
+      "solver_bound": 0.0,
+      "solver_elapsed": 0.00909739999769954
+    }
+  ]
+}
