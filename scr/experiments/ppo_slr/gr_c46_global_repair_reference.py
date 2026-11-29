@@ -34,7 +34,29 @@ def solve_full_schedule(env, time_limit=30.0):
             lit=lits_by[key][fm];before=model.NewBoolVar(f'b_{key}_{fm}');after=model.NewBoolVar(f'a_{key}_{fm}');model.Add(ends[key]<=a).OnlyEnforceIf([lit,before]);model.Add(starts[key]>=b).OnlyEnforceIf([lit,after]);model.AddBoolOr([lit.Not(),before,after])
     makespan=model.NewIntVar(0,horizon,'makespan');model.AddMaxEquality(makespan,list(ends.values()));old_ms=max(int(o['end_time']) for o in original);delays=[];shifts=[];mchanges=[];changed=[]
     for key,op in om.items():
-        j,o=key;d=model.NewIntVar(0,horizon,f'd_{j}_{o}');model.AddMaxEquality(d,[ends[key]-int(op['end_time']),0]);delays.append(d);sp=model.NewIntVar(0,horizon,f'sp_{j}_{o}');sn=model.NewIntVar(0,horizon,f'sn_{j}_{o}');model.Add(starts[key]-int(op['start_time'])==sp-sn);shifts.append(sp+sn);mc=model.NewBoolVar(f'mc_{j}_{o}');mchanges.append(mc);mc_lit=lits_by[key].get(int(op['machine_id']));model.Add(mc==1-mc_lit if mc_lit is not None else mc==1);ch=model.NewBoolVar(f'ch_{j}_{o}');changed.append(ch);model.Add(ch>=mc);model.Add(ch>=sp);model.Add(ch>=sn)
+        j,o=key
+        d=model.NewIntVar(0,horizon,f'd_{j}_{o}')
+        model.AddMaxEquality(d,[ends[key]-int(op['end_time']),0])
+        delays.append(d)
+
+        # The shift magnitude is an integer time difference, not a Boolean.
+        # A changed-operation indicator must never cap the magnitude at one.
+        shift=model.NewIntVar(0,horizon,f'shift_{j}_{o}')
+        model.AddAbsEquality(shift,starts[key]-int(op['start_time']))
+        shifts.append(shift)
+        shifted=model.NewBoolVar(f'shifted_{j}_{o}')
+        model.Add(shift>=1).OnlyEnforceIf(shifted)
+        model.Add(shift==0).OnlyEnforceIf(shifted.Not())
+
+        mc=model.NewBoolVar(f'mc_{j}_{o}')
+        mchanges.append(mc)
+        mc_lit=lits_by[key].get(int(op['machine_id']))
+        model.Add(mc==1-mc_lit if mc_lit is not None else mc==1)
+
+        # ch is true iff the start time or assigned machine changed.
+        ch=model.NewBoolVar(f'ch_{j}_{o}')
+        model.AddMaxEquality(ch,[mc,shifted])
+        changed.append(ch)
     model.Minimize(1000*(makespan-old_ms)+sum(delays)+sum(shifts)+100*sum(mchanges)+10*sum(changed));solver=cp_model.CpSolver();solver.parameters.max_time_in_seconds=float(time_limit);solver.parameters.num_search_workers=8;t=time.perf_counter();status=solver.Solve(model);elapsed=time.perf_counter()-t
     out={'status':solver.StatusName(status),'elapsed_seconds':elapsed,'objective_raw':solver.ObjectiveValue(),'best_bound':solver.BestObjectiveBound()}
     if status not in (cp_model.OPTIMAL,cp_model.FEASIBLE):return out
