@@ -1,0 +1,23 @@
+{
+  "count": 10,
+  "IG_mean_J": 3.435,
+  "C48_mean_J": 0.2149,
+  "selected_plan_count": 6,
+  "groups": {
+    "coupled": {
+      "count": 8,
+      "IG_mean_J": 3.379625,
+      "C48_mean_J": 0.217,
+      "feasible": 8,
+      "truncated": 0
+    },
+    "independent": {
+      "count": 2,
+      "IG_mean_J": 3.6565000000000003,
+      "C48_mean_J": 0.20650000000000002,
+      "feasible": 2,
+      "truncated": 0
+    }
+  },
+  "formal_test_accessed": false
+}
