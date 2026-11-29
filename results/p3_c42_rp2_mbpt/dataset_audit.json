@@ -1,0 +1,20 @@
+{
+  "raw_table_states": 210,
+  "state_manifest_count": 210,
+  "candidate_count": 506,
+  "reason_counts": {
+    "filtered_equivalent": 191,
+    "unlabeled": 19
+  },
+  "proxy_positive_states": 62,
+  "proxy_no_positive_states": 148,
+  "states_by_mk": {
+    "mk01": 150,
+    "mk02": 12,
+    "mk03": 12,
+    "mk04": 12,
+    "mk05": 12,
+    "mk06": 12
+  },
+  "formal_test_accessed": false
+}
