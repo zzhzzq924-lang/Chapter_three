@@ -102,6 +102,7 @@ class LocalReschedulingEnv:
         enable_cost_instrumentation: bool = True,
         dynamic_scope_enabled: bool = False,
         max_repair_steps: Optional[int] = None,
+        multi_operation_candidate_mode: bool = False,
     ):
         self.instance = copy.deepcopy(instance)
         self.original_schedule = copy.deepcopy(list(original_schedule))
@@ -155,6 +156,7 @@ class LocalReschedulingEnv:
             )
         self.enable_cost_instrumentation = bool(enable_cost_instrumentation)
         self.dynamic_scope_enabled = bool(dynamic_scope_enabled)
+        self.multi_operation_candidate_mode = bool(multi_operation_candidate_mode)
         self.reset_state()
 
     def reset_state(self) -> None:
@@ -751,6 +753,18 @@ class LocalReschedulingEnv:
             self.action_mask = []
             return
         generation_start = time.perf_counter()
+        operation_keys = None
+        if self.multi_operation_candidate_mode:
+            # Only genuinely ready, unfinished, non-frozen operations enter
+            # the expanded pool.  Future/not-ready operations remain graph
+            # nodes for planning but cannot become primitive actions.
+            ready = []
+            for key in list(self.context.remaining_keys):
+                if key in self.context.completed_keys or key in self.context.locked_keys:
+                    continue
+                if self._predecessor_ready(key):
+                    ready.append(tuple(key))
+            operation_keys = ready or None
         self.candidate_actions = generate_candidate_moves(
             schedule=context_schedule(self.context),
             disturbance_event=self.disturbance_event,
@@ -762,6 +776,7 @@ class LocalReschedulingEnv:
             local_reinsert_top_k_per_operation=self.local_reinsert_top_k_per_operation,
             local_reinsert_candidate_cap_per_step=self.local_reinsert_candidate_cap_per_step,
             local_reinsert_candidate_cap_per_operator=self.local_reinsert_candidate_cap_per_operator,
+            operation_keys=operation_keys,
         )
         if self.enable_cost_instrumentation:
             generation_elapsed = time.perf_counter() - generation_start
