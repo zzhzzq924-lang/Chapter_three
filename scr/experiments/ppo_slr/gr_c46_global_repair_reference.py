@@ -3,10 +3,15 @@ import copy, time
 from ortools.sat.python import cp_model
 from greedy_candidate_oracle import evaluate_repair_metrics, objective_value, schedule_feasibility_errors
 
-def solve_full_schedule(env, time_limit=30.0, witness=None, optimize=True):
+def solve_full_schedule(env, time_limit=30.0, witness=None, optimize=True,
+                        free_keys=None, fixed_schedule=None, hint_schedule=None,
+                        objective_upper_bound=None):
     ctx=env.context; inst=env.instance; original=copy.deepcopy(env.original_schedule); om={(int(o['job_id']),int(o['op_id'])):o for o in original}
     model=cp_model.CpModel(); horizon=max(1000,sum(int(o.get('proc_time',0)) for o in original)*3+100); starts={};ends={};lits_by={};ints_by={};opts_by={}
     frozen=set(ctx.frozen_keys)|set(ctx.locked_keys); ev=env.disturbance_event; pte=ev.get('pt_event',{}) if isinstance(ev.get('pt_event'),dict) else {}; pt_source=tuple(pte.get('source_operation_key',[])); actual_pt=pte.get('actual_proc_time')
+    free_set=None if free_keys is None else {tuple(map(int,k)) for k in free_keys}
+    fixed_map={} if fixed_schedule is None else {(int(x['job_id']),int(x['op_id'])):x for x in fixed_schedule}
+    hint_map={} if hint_schedule is None else {(int(x['job_id']),int(x['op_id'])):x for x in hint_schedule}
     for key,op in om.items():
         j,o=key; options=[(int(x[0]),int(x[1])) for x in inst['jobs'][j-1][o-1]]
         if key==pt_source and actual_pt is not None: options=[(int(op['machine_id']),int(actual_pt))]
@@ -14,8 +19,13 @@ def solve_full_schedule(env, time_limit=30.0, witness=None, optimize=True):
         for mi,p in options:
             lit=model.NewBoolVar(f'x_{j}_{o}_{mi}');lits[mi]=lit;ints[mi]=model.NewOptionalIntervalVar(s,p,e,lit,f'i_{j}_{o}_{mi}')
         model.Add(sum(lits.values())==1);lits_by[key]=lits;ints_by[key]=ints;opts_by[key]=options
-        if witness is not None:
-            w=next((x for x in witness if (int(x['job_id']),int(x['op_id']))==key),None)
+        # A witness is a full fixed schedule used for validation.  In local
+        # mode, fixed_schedule fixes block-outside operations while free keys
+        # remain genuine CP-SAT variables.
+        local_fixed = free_set is not None and key not in free_set
+        if witness is not None or local_fixed:
+            source = witness if witness is not None else fixed_schedule
+            w=next((x for x in source if (int(x['job_id']),int(x['op_id']))==key),None)
             if w is None: raise ValueError(f'missing witness operation {key}')
             wm=int(w['machine_id']); ws=int(w['start_time']); we=int(w['end_time'])
             if wm not in lits: raise ValueError(f'witness machine not eligible for {key}: {wm}')
@@ -29,6 +39,10 @@ def solve_full_schedule(env, time_limit=30.0, witness=None, optimize=True):
         if key in frozen or key==pt_source:
             fixed=ctx.repaired_map.get(key,op);model.Add(s==int(fixed['start_time']));fixed_m=int(fixed['machine_id']);fixed_p=int(fixed.get('proc_time',options[0][1]));model.Add(e==int(fixed['start_time'])+fixed_p)
             if fixed_m in lits:model.Add(lits[fixed_m]==1)
+        if key in hint_map:
+            h=hint_map[key]; hm=int(h['machine_id']); hs=int(h['start_time']); he=int(h['end_time'])
+            if hm in lits: model.AddHint(lits[hm],1)
+            model.AddHint(starts[key],hs); model.AddHint(ends[key],he)
     byjob={}
     for key in om:byjob.setdefault(key[0],[]).append(key)
     for keys in byjob.values():
@@ -45,7 +59,15 @@ def solve_full_schedule(env, time_limit=30.0, witness=None, optimize=True):
     for key,op in om.items():
         j,o=key;d=model.NewIntVar(0,horizon,f'd_{j}_{o}');model.AddMaxEquality(d,[ends[key]-int(op['end_time']),0]);delays.append(d);sp=model.NewIntVar(0,horizon,f'sp_{j}_{o}');sn=model.NewIntVar(0,horizon,f'sn_{j}_{o}');model.Add(starts[key]-int(op['start_time'])==sp-sn);shifts.append(sp+sn);shifted=model.NewBoolVar(f'shifted_{j}_{o}');model.Add(sp+sn>=1).OnlyEnforceIf(shifted);model.Add(sp+sn==0).OnlyEnforceIf(shifted.Not());mc=model.NewBoolVar(f'mc_{j}_{o}');mchanges.append(mc);mc_lit=lits_by[key].get(int(op['machine_id']));model.Add(mc==1-mc_lit if mc_lit is not None else mc==1);ch=model.NewBoolVar(f'ch_{j}_{o}');changed.append(ch);model.AddMaxEquality(ch,[mc,shifted])
     w=env.objective_weights; scale=1000
-    objective=scale*float(w.get('alpha',1.0))*(makespan-old_ms)+scale*float(w.get('beta',.001))*sum(delays)+scale*float(w.get('gamma',.001))*sum(shifts)+scale*float(w.get('eta',.1))*sum(mchanges)+scale*float(w.get('mu',.01))*sum(changed)
+    # The paper objective uses decimal weights with three decimal places.
+    # Convert them once to integer coefficients so the same expression can be
+    # used both as the CP-SAT objective and as an exact IG upper bound.
+    ca=int(round(scale*float(w.get('alpha',1.0)))); cb=int(round(scale*float(w.get('beta',.001))))
+    cg=int(round(scale*float(w.get('gamma',.001)))); ce=int(round(scale*float(w.get('eta',.1))))
+    cm=int(round(scale*float(w.get('mu',.01))))
+    objective=ca*(makespan-old_ms)+cb*sum(delays)+cg*sum(shifts)+ce*sum(mchanges)+cm*sum(changed)
+    if objective_upper_bound is not None:
+        model.Add(objective <= int(objective_upper_bound))
     if optimize: model.Minimize(objective)
     solver=cp_model.CpSolver();solver.parameters.max_time_in_seconds=float(time_limit);solver.parameters.num_search_workers=8;t=time.perf_counter();status=solver.Solve(model);elapsed=time.perf_counter()-t
     out={'status':solver.StatusName(status),'elapsed_seconds':elapsed,'objective_raw':solver.ObjectiveValue(),'best_bound':solver.BestObjectiveBound()}
