@@ -1,0 +1,9 @@
+{
+  "budget": "max_2_executed_residuals_per_scenario",
+  "records": 14,
+  "positive": 0,
+  "negative": 14,
+  "equal": 0,
+  "unknown": 0,
+  "formal_test_accessed": false
+}
