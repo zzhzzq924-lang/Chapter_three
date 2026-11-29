@@ -1,0 +1,142 @@
+[
+  {
+    "stage": "gain",
+    "epoch": 1,
+    "loss": 0.44926920533180237
+  },
+  {
+    "stage": "gain",
+    "epoch": 2,
+    "loss": 0.4452272951602936
+  },
+  {
+    "stage": "gain",
+    "epoch": 3,
+    "loss": 0.4413059651851654
+  },
+  {
+    "stage": "gain",
+    "epoch": 4,
+    "loss": 0.43749865889549255
+  },
+  {
+    "stage": "gain",
+    "epoch": 5,
+    "loss": 0.4337928593158722
+  },
+  {
+    "stage": "gain",
+    "epoch": 6,
+    "loss": 0.4301714599132538
+  },
+  {
+    "stage": "gain",
+    "epoch": 7,
+    "loss": 0.4266137182712555
+  },
+  {
+    "stage": "gain",
+    "epoch": 8,
+    "loss": 0.4230962097644806
+  },
+  {
+    "stage": "gain",
+    "epoch": 9,
+    "loss": 0.419592946767807
+  },
+  {
+    "stage": "gain",
+    "epoch": 10,
+    "loss": 0.41607674956321716
+  },
+  {
+    "stage": "joint",
+    "epoch": 1,
+    "loss": 1.3333055973052979,
+    "pairs": 5
+  },
+  {
+    "stage": "joint",
+    "epoch": 2,
+    "loss": 1.3268924951553345,
+    "pairs": 5
+  },
+  {
+    "stage": "joint",
+    "epoch": 3,
+    "loss": 1.3204045295715332,
+    "pairs": 5
+  },
+  {
+    "stage": "joint",
+    "epoch": 4,
+    "loss": 1.314117431640625,
+    "pairs": 5
+  },
+  {
+    "stage": "joint",
+    "epoch": 5,
+    "loss": 1.3077869415283203,
+    "pairs": 5
+  },
+  {
+    "stage": "joint",
+    "epoch": 6,
+    "loss": 1.3020684719085693,
+    "pairs": 5
+  },
+  {
+    "stage": "joint",
+    "epoch": 7,
+    "loss": 1.2962243556976318,
+    "pairs": 5
+  },
+  {
+    "stage": "joint",
+    "epoch": 8,
+    "loss": 1.290241003036499,
+    "pairs": 5
+  },
+  {
+    "stage": "joint",
+    "epoch": 9,
+    "loss": 1.284152865409851,
+    "pairs": 5
+  },
+  {
+    "stage": "joint",
+    "epoch": 10,
+    "loss": 1.2779966592788696,
+    "pairs": 5
+  },
+  {
+    "stage": "joint",
+    "epoch": 11,
+    "loss": 1.2718110084533691,
+    "pairs": 5
+  },
+  {
+    "stage": "joint",
+    "epoch": 12,
+    "loss": 1.2656283378601074,
+    "pairs": 5
+  },
+  {
+    "stage": "joint",
+    "epoch": 13,
+    "loss": 1.2594749927520752,
+    "pairs": 5
+  },
+  {
+    "stage": "joint",
+    "epoch": 14,
+    "loss": 1.253362774848938,
+    "pairs": 5
+  },
+  {
+    "stage": "joint",
+    "epoch": 15,
+    "loss": 1.2472918033599854,
+    "pairs": 5
+  }
+]
