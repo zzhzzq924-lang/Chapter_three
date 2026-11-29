@@ -92,7 +92,7 @@ def run_episode(sc,actor,ah,mode,plan_rows):
         obs,ig,proposal=actor_move(env,actor); eligible=proposal!=ig and proposal>=0 and proposal<len(env.candidate_actions) and bool(env.action_mask[proposal])
         score=proxy_score(env,ig,proposal,gate) if eligible else None
         execute=ig; forced=False; chosen=None
-        if mode in ('F5','F10') and eligible:
+        if mode != 'F0' and mode.startswith('F') and eligible:
             key=action_key(env.candidate_actions[proposal])
             for i,r in enumerate(selected):
                 if i in used: continue
@@ -112,18 +112,24 @@ def run_episode(sc,actor,ah,mode,plan_rows):
         'actions':actions,'formal_test_accessed':False}
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--build-plan',action='store_true'); args=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument('--build-plan',action='store_true'); ap.add_argument('--strategies',default='F0,F5,F10'); args=ap.parse_args()
     actor,ah=load_v2()
     if ah!=ACTOR_HASH_EXPECTED: raise RuntimeError(f'actor hash mismatch: {ah}')
     scenes=scenario_map(); plan=build_plan(actor,scenes,ah) if args.build_plan or not PLAN.exists() else json.loads(PLAN.read_text(encoding='utf-8'))
-    rows_by={'F0':[], 'F5':plan['rows'][:plan['K5']], 'F10':plan['rows'][:plan['K10']]}
+    modes=[m.strip().upper() for m in args.strategies.split(',') if m.strip()]
+    rows_by={'F0':[]}
+    for mode in modes:
+        if mode=='F0': continue
+        if not (mode.startswith('F') and mode[1:].isdigit()): raise ValueError(f'bad strategy {mode}')
+        quota=math.ceil(float(mode[1:])/100.0*plan['eligible_count']) if plan['eligible_count'] else 0
+        rows_by[mode]=plan['rows'][:quota]
     existing={}
     if RESULTS.exists():
         for line in RESULTS.read_text(encoding='utf-8').splitlines():
             try:
                 x=json.loads(line); existing[(x['strategy'],x['scenario_id'],x['checkpoint_hash'],x['max_steps'],plan['plan_sha256'])]=x
             except Exception: pass
-    for mode in ('F0','F5','F10'):
+    for mode in modes:
         selected=rows_by[mode]
         for i,sc in enumerate(scenes,1):
             key=(mode,sc.scenario_id,ah,100,plan['plan_sha256'])
