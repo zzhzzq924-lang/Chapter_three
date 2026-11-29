@@ -1,0 +1,14 @@
+{
+  "true_composite": true,
+  "formal_test_accessed": false,
+  "scenario_count": 24,
+  "parent_family_count": 24,
+  "coupled_count": 13,
+  "independent_count": 11,
+  "status_counts": {
+    "NO_CAUSAL_BLOCK": 2,
+    "POSITIVE": 14,
+    "NO_STRICT_IMPROVEMENT": 2,
+    "INTERFACE_BLOCKED": 6
+  }
+}
