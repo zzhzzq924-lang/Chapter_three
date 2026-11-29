@@ -1,0 +1,13 @@
+{
+  "protocol_hash": "C45-RP1|joint-plan-search|100|IG-continuation-v2",
+  "max_steps": 100,
+  "max_first_moves": 6,
+  "depth": 3,
+  "max_plans": 60,
+  "multi_operation_candidate_mode": true,
+  "methods": ["IG", "C45_RP1"],
+  "formal_test_accessed": false,
+  "training": false,
+  "risk_gate_training": false
+}
+
