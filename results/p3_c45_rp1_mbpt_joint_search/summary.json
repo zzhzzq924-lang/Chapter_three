@@ -6,27 +6,29 @@
       "mean_J": 3.435,
       "feasible": 10,
       "truncated": 0,
-      "mean_runtime": 3.7570150999999896,
+      "mean_runtime": 3.7213170000002718,
       "coupled_mean_J": 3.379625,
       "independent_mean_J": 3.6565000000000003
     },
     "C45_RP1": {
       "count": 10,
-      "mean_J": 3.2632,
+      "mean_J": 3.435,
       "feasible": 10,
       "truncated": 0,
-      "mean_runtime": 92.02411008000199,
+      "mean_runtime": 11.897848370001885,
       "coupled_mean_J": 3.379625,
-      "independent_mean_J": 2.7975000000000003
+      "independent_mean_J": 3.6565000000000003
     }
   },
   "config": {
-    "max_first_moves": 6,
-    "max_plans": 60,
+    "max_first_moves": 3,
+    "max_plans": 2,
     "max_ops": 6,
     "depth": 3,
+    "planning_states_per_episode": 1,
+    "check_equivalence": false,
     "feature_flag": "C45_RP1_JOINT_MBPT"
   },
-  "protocol_hash": "C45-RP1|joint-plan-search|100|IG-continuation-v2",
+  "protocol_hash": "C45-RP1|joint-plan-search|100|IG-continuation-v7",
   "formal_test_accessed": false
 }
