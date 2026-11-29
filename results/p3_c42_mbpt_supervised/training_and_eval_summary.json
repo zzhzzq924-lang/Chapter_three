@@ -1,0 +1,19 @@
+{
+  "formal_test_accessed": false,
+  "source_actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd",
+  "training_scope": "MK01-MK06 MB+PT only",
+  "state_table_count": 210,
+  "operator_pairs": 19,
+  "candidate_pairs": 65,
+  "operator_train_families": 9,
+  "operator_validation_families": 3,
+  "operator_validation_accuracy": 0.5,
+  "candidate_validation_accuracy": 0.42857142857142855,
+  "dev_scene_count": 10,
+  "dev_results": {
+    "IG": {"mean_J": 3.435, "coupled_mean_J": 3.379625, "independent_mean_J": 3.6565, "feasible": 10, "truncated": 0},
+    "V2_original": {"mean_J": 6.8812, "coupled_mean_J": 7.674875, "independent_mean_J": 3.7065, "feasible": 10, "truncated": 0},
+    "C42_supervised": {"mean_J": 5.9076, "coupled_mean_J": 6.457875, "independent_mean_J": 3.7065, "feasible": 10, "truncated": 0}
+  }
+}
+
