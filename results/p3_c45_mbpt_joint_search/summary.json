@@ -1,0 +1,31 @@
+{
+  "records": 20,
+  "methods": {
+    "IG": {
+      "count": 10,
+      "mean_J": 3.435,
+      "feasible": 10,
+      "truncated": 0,
+      "mean_runtime": 3.7607593999997335,
+      "coupled_mean_J": 3.379625,
+      "independent_mean_J": 3.6565000000000003
+    },
+    "C45_JOINT": {
+      "count": 10,
+      "mean_J": 3.2510999999999997,
+      "feasible": 10,
+      "truncated": 0,
+      "mean_runtime": 81.70318951000009,
+      "coupled_mean_J": 3.379625,
+      "independent_mean_J": 2.737
+    }
+  },
+  "config": {
+    "max_first_moves": 6,
+    "max_plans": 20,
+    "max_ops": 6,
+    "feature_flag": "C45_JOINT_MBPT"
+  },
+  "protocol_hash": "C45|joint-plan-search|100|IG-continuation-v1",
+  "formal_test_accessed": false
+}
