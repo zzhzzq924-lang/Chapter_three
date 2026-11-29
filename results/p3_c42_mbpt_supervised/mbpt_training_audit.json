@@ -1,0 +1,1682 @@
+[
+  {
+    "scenario_id": "mk01_td10_m1_d2_rho2_s20261627",
+    "family_id": "mk01_td10_m1_d2_rho2_s20261627",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d2_rho2_s20261627",
+    "family_id": "mk01_td10_m1_d2_rho2_s20261627",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d2_rho2_s20261627",
+    "family_id": "mk01_td10_m1_d2_rho2_s20261627",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
+    "state_step": 0,
+    "candidate_count": 6,
+    "positive_count": 3,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
+    "state_step": 1,
+    "candidate_count": 5,
+    "positive_count": 3,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
+    "state_step": 2,
+    "candidate_count": 6,
+    "positive_count": 1,
+    "negative_count": 4
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d2_rho1.5_s20261638",
+    "family_id": "mk01_td10_m2_d2_rho1.5_s20261638",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d2_rho1.5_s20261638",
+    "family_id": "mk01_td10_m2_d2_rho1.5_s20261638",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d2_rho1.5_s20261638",
+    "family_id": "mk01_td10_m2_d2_rho1.5_s20261638",
+    "state_step": 2,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
+    "state_step": 0,
+    "candidate_count": 4,
+    "positive_count": 0,
+    "negative_count": 3
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
+    "state_step": 1,
+    "candidate_count": 5,
+    "positive_count": 0,
+    "negative_count": 4
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
+    "state_step": 2,
+    "candidate_count": 5,
+    "positive_count": 0,
+    "negative_count": 4
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho2_s20261624",
+    "family_id": "mk01_td58_m3_d8_rho2_s20261624",
+    "state_step": 0,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho2_s20261624",
+    "family_id": "mk01_td58_m3_d8_rho2_s20261624",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho2_s20261624",
+    "family_id": "mk01_td58_m3_d8_rho2_s20261624",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d8_rho1.25_s20261634",
+    "family_id": "mk01_td10_m1_d8_rho1.25_s20261634",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d8_rho1.25_s20261634",
+    "family_id": "mk01_td10_m1_d8_rho1.25_s20261634",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d8_rho1.25_s20261634",
+    "family_id": "mk01_td10_m1_d8_rho1.25_s20261634",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 1,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
+    "state_step": 0,
+    "candidate_count": 5,
+    "positive_count": 3,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 2,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d6_rho1.25_s20261607",
+    "family_id": "mk01_td67_m2_d6_rho1.25_s20261607",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d6_rho1.25_s20261607",
+    "family_id": "mk01_td67_m2_d6_rho1.25_s20261607",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d6_rho1.25_s20261607",
+    "family_id": "mk01_td67_m2_d6_rho1.25_s20261607",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d2_rho2_s20261639",
+    "family_id": "mk01_td10_m2_d2_rho2_s20261639",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d2_rho2_s20261639",
+    "family_id": "mk01_td10_m2_d2_rho2_s20261639",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d2_rho2_s20261639",
+    "family_id": "mk01_td10_m2_d2_rho2_s20261639",
+    "state_step": 2,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d6_rho1.25_s20261631",
+    "family_id": "mk01_td10_m1_d6_rho1.25_s20261631",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d6_rho1.25_s20261631",
+    "family_id": "mk01_td10_m1_d6_rho1.25_s20261631",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d6_rho1.25_s20261631",
+    "family_id": "mk01_td10_m1_d6_rho1.25_s20261631",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
+    "state_step": 0,
+    "candidate_count": 4,
+    "positive_count": 0,
+    "negative_count": 3
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
+    "state_step": 1,
+    "candidate_count": 5,
+    "positive_count": 0,
+    "negative_count": 4
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
+    "state_step": 2,
+    "candidate_count": 5,
+    "positive_count": 0,
+    "negative_count": 4
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d4_rho1.5_s20261629",
+    "family_id": "mk01_td10_m1_d4_rho1.5_s20261629",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d4_rho1.5_s20261629",
+    "family_id": "mk01_td10_m1_d4_rho1.5_s20261629",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d4_rho1.5_s20261629",
+    "family_id": "mk01_td10_m1_d4_rho1.5_s20261629",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d6_rho1.5_s20261620",
+    "family_id": "mk01_td58_m3_d6_rho1.5_s20261620",
+    "state_step": 0,
+    "candidate_count": 3,
+    "positive_count": 2,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d6_rho1.5_s20261620",
+    "family_id": "mk01_td58_m3_d6_rho1.5_s20261620",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d6_rho1.5_s20261620",
+    "family_id": "mk01_td58_m3_d6_rho1.5_s20261620",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d6_rho1.25_s20261643",
+    "family_id": "mk01_td10_m2_d6_rho1.25_s20261643",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d6_rho1.25_s20261643",
+    "family_id": "mk01_td10_m2_d6_rho1.25_s20261643",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d6_rho1.25_s20261643",
+    "family_id": "mk01_td10_m2_d6_rho1.25_s20261643",
+    "state_step": 2,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d4_rho1.25_s20261628",
+    "family_id": "mk01_td10_m1_d4_rho1.25_s20261628",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d4_rho1.25_s20261628",
+    "family_id": "mk01_td10_m1_d4_rho1.25_s20261628",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d4_rho1.25_s20261628",
+    "family_id": "mk01_td10_m1_d4_rho1.25_s20261628",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d6_rho2_s20261633",
+    "family_id": "mk01_td10_m1_d6_rho2_s20261633",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d6_rho2_s20261633",
+    "family_id": "mk01_td10_m1_d6_rho2_s20261633",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d6_rho2_s20261633",
+    "family_id": "mk01_td10_m1_d6_rho2_s20261633",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
+    "state_step": 0,
+    "candidate_count": 4,
+    "positive_count": 0,
+    "negative_count": 3
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
+    "state_step": 2,
+    "candidate_count": 5,
+    "positive_count": 0,
+    "negative_count": 4
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d4_rho1.5_s20261617",
+    "family_id": "mk01_td58_m3_d4_rho1.5_s20261617",
+    "state_step": 0,
+    "candidate_count": 3,
+    "positive_count": 2,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d4_rho1.5_s20261617",
+    "family_id": "mk01_td58_m3_d4_rho1.5_s20261617",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d4_rho1.5_s20261617",
+    "family_id": "mk01_td58_m3_d4_rho1.5_s20261617",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d2_rho2_s20261615",
+    "family_id": "mk01_td58_m3_d2_rho2_s20261615",
+    "state_step": 0,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d2_rho2_s20261615",
+    "family_id": "mk01_td58_m3_d2_rho2_s20261615",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 2,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d2_rho2_s20261615",
+    "family_id": "mk01_td58_m3_d2_rho2_s20261615",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho1.5_s20261623",
+    "family_id": "mk01_td58_m3_d8_rho1.5_s20261623",
+    "state_step": 0,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho1.5_s20261623",
+    "family_id": "mk01_td58_m3_d8_rho1.5_s20261623",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 2,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho1.5_s20261623",
+    "family_id": "mk01_td58_m3_d8_rho1.5_s20261623",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
+    "state_step": 0,
+    "candidate_count": 5,
+    "positive_count": 3,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 2,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
+    "state_step": 0,
+    "candidate_count": 6,
+    "positive_count": 3,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
+    "state_step": 1,
+    "candidate_count": 5,
+    "positive_count": 2,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
+    "state_step": 2,
+    "candidate_count": 5,
+    "positive_count": 1,
+    "negative_count": 4
+  },
+  {
+    "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk04_td183_m4_d2_rho1.5_s20261138_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho1.5_s20261138",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d2_rho1.25_s20261625",
+    "family_id": "mk01_td10_m1_d2_rho1.25_s20261625",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d2_rho1.25_s20261625",
+    "family_id": "mk01_td10_m1_d2_rho1.25_s20261625",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d2_rho1.25_s20261625",
+    "family_id": "mk01_td10_m1_d2_rho1.25_s20261625",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
+    "state_step": 0,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho1.25_s20261125",
+    "state_step": 2,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d4_rho1.5_s20261605",
+    "family_id": "mk01_td67_m2_d4_rho1.5_s20261605",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d4_rho1.5_s20261605",
+    "family_id": "mk01_td67_m2_d4_rho1.5_s20261605",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d4_rho1.5_s20261605",
+    "family_id": "mk01_td67_m2_d4_rho1.5_s20261605",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d2_rho1.5_s20261602",
+    "family_id": "mk01_td67_m2_d2_rho1.5_s20261602",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d2_rho1.5_s20261602",
+    "family_id": "mk01_td67_m2_d2_rho1.5_s20261602",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d2_rho1.5_s20261602",
+    "family_id": "mk01_td67_m2_d2_rho1.5_s20261602",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho1.25_s20261622",
+    "family_id": "mk01_td58_m3_d8_rho1.25_s20261622",
+    "state_step": 0,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho1.25_s20261622",
+    "family_id": "mk01_td58_m3_d8_rho1.25_s20261622",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho1.25_s20261622",
+    "family_id": "mk01_td58_m3_d8_rho1.25_s20261622",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
+    "state_step": 0,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho2_s20261127",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d8_rho1.25_s20261610",
+    "family_id": "mk01_td67_m2_d8_rho1.25_s20261610",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d8_rho1.25_s20261610",
+    "family_id": "mk01_td67_m2_d8_rho1.25_s20261610",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d8_rho1.25_s20261610",
+    "family_id": "mk01_td67_m2_d8_rho1.25_s20261610",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141",
+    "state_step": 0,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho1.25_s20261141",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d2_rho2_s20261603",
+    "family_id": "mk01_td67_m2_d2_rho2_s20261603",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d2_rho2_s20261603",
+    "family_id": "mk01_td67_m2_d2_rho2_s20261603",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d2_rho2_s20261603",
+    "family_id": "mk01_td67_m2_d2_rho2_s20261603",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d2_rho1.25_s20261613",
+    "family_id": "mk01_td58_m3_d2_rho1.25_s20261613",
+    "state_step": 0,
+    "candidate_count": 3,
+    "positive_count": 2,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d2_rho1.25_s20261613",
+    "family_id": "mk01_td58_m3_d2_rho1.25_s20261613",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d2_rho1.25_s20261613",
+    "family_id": "mk01_td58_m3_d2_rho1.25_s20261613",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d8_rho2_s20261612",
+    "family_id": "mk01_td67_m2_d8_rho2_s20261612",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d8_rho2_s20261612",
+    "family_id": "mk01_td67_m2_d8_rho2_s20261612",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d8_rho2_s20261612",
+    "family_id": "mk01_td67_m2_d8_rho2_s20261612",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d8_rho2_s20261636",
+    "family_id": "mk01_td10_m1_d8_rho2_s20261636",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d8_rho2_s20261636",
+    "family_id": "mk01_td10_m1_d8_rho2_s20261636",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d8_rho2_s20261636",
+    "family_id": "mk01_td10_m1_d8_rho2_s20261636",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 1,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho2_s20261143",
+    "state_step": 0,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho2_s20261143",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho2_s20261143",
+    "state_step": 2,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d4_rho2_s20261618",
+    "family_id": "mk01_td58_m3_d4_rho2_s20261618",
+    "state_step": 0,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d4_rho2_s20261618",
+    "family_id": "mk01_td58_m3_d4_rho2_s20261618",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 2,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d4_rho2_s20261618",
+    "family_id": "mk01_td58_m3_d4_rho2_s20261618",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d8_rho1.5_s20261635",
+    "family_id": "mk01_td10_m1_d8_rho1.5_s20261635",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d8_rho1.5_s20261635",
+    "family_id": "mk01_td10_m1_d8_rho1.5_s20261635",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d8_rho1.5_s20261635",
+    "family_id": "mk01_td10_m1_d8_rho1.5_s20261635",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 1,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d4_rho1.25_s20261616",
+    "family_id": "mk01_td58_m3_d4_rho1.25_s20261616",
+    "state_step": 0,
+    "candidate_count": 3,
+    "positive_count": 2,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d4_rho1.25_s20261616",
+    "family_id": "mk01_td58_m3_d4_rho1.25_s20261616",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d4_rho1.25_s20261616",
+    "family_id": "mk01_td58_m3_d4_rho1.25_s20261616",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d6_rho1.25_s20261619",
+    "family_id": "mk01_td58_m3_d6_rho1.25_s20261619",
+    "state_step": 0,
+    "candidate_count": 3,
+    "positive_count": 2,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d6_rho1.25_s20261619",
+    "family_id": "mk01_td58_m3_d6_rho1.25_s20261619",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d6_rho1.25_s20261619",
+    "family_id": "mk01_td58_m3_d6_rho1.25_s20261619",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d6_rho2_s20261621",
+    "family_id": "mk01_td58_m3_d6_rho2_s20261621",
+    "state_step": 0,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d6_rho2_s20261621",
+    "family_id": "mk01_td58_m3_d6_rho2_s20261621",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 2,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d6_rho2_s20261621",
+    "family_id": "mk01_td58_m3_d6_rho2_s20261621",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d6_rho2_s20261645",
+    "family_id": "mk01_td10_m2_d6_rho2_s20261645",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d6_rho2_s20261645",
+    "family_id": "mk01_td10_m2_d6_rho2_s20261645",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d6_rho2_s20261645",
+    "family_id": "mk01_td10_m2_d6_rho2_s20261645",
+    "state_step": 2,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d6_rho1.5_s20261632",
+    "family_id": "mk01_td10_m1_d6_rho1.5_s20261632",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d6_rho1.5_s20261632",
+    "family_id": "mk01_td10_m1_d6_rho1.5_s20261632",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d6_rho1.5_s20261632",
+    "family_id": "mk01_td10_m1_d6_rho1.5_s20261632",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk04_td183_m4_d2_rho1.25_s20261137_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho1.25_s20261137",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d8_rho1.25_s20261646",
+    "family_id": "mk01_td10_m2_d8_rho1.25_s20261646",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d8_rho1.25_s20261646",
+    "family_id": "mk01_td10_m2_d8_rho1.25_s20261646",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d8_rho1.25_s20261646",
+    "family_id": "mk01_td10_m2_d8_rho1.25_s20261646",
+    "state_step": 2,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
+    "state_step": 0,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td88_m1_d4_rho1.25_s20261128_MB_PT",
+    "family_id": "mk01_td88_m1_d4_rho1.25_s20261128",
+    "state_step": 2,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho2_s20261147",
+    "state_step": 0,
+    "candidate_count": 5,
+    "positive_count": 4,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho2_s20261147",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 1,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho2_s20261147",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d8_rho1.5_s20261611",
+    "family_id": "mk01_td67_m2_d8_rho1.5_s20261611",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d8_rho1.5_s20261611",
+    "family_id": "mk01_td67_m2_d8_rho1.5_s20261611",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d8_rho1.5_s20261611",
+    "family_id": "mk01_td67_m2_d8_rho1.5_s20261611",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d6_rho2_s20261609",
+    "family_id": "mk01_td67_m2_d6_rho2_s20261609",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d6_rho2_s20261609",
+    "family_id": "mk01_td67_m2_d6_rho2_s20261609",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d6_rho2_s20261609",
+    "family_id": "mk01_td67_m2_d6_rho2_s20261609",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d6_rho1.5_s20261644",
+    "family_id": "mk01_td10_m2_d6_rho1.5_s20261644",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d6_rho1.5_s20261644",
+    "family_id": "mk01_td10_m2_d6_rho1.5_s20261644",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d6_rho1.5_s20261644",
+    "family_id": "mk01_td10_m2_d6_rho1.5_s20261644",
+    "state_step": 2,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT",
+    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT",
+    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk04_td183_m4_d4_rho1.25_s20261140_MB_PT",
+    "family_id": "mk04_td183_m4_d4_rho1.25_s20261140",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d4_rho2_s20261642",
+    "family_id": "mk01_td10_m2_d4_rho2_s20261642",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d4_rho2_s20261642",
+    "family_id": "mk01_td10_m2_d4_rho2_s20261642",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d4_rho2_s20261642",
+    "family_id": "mk01_td10_m2_d4_rho2_s20261642",
+    "state_step": 2,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT",
+    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144",
+    "state_step": 0,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT",
+    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_MB_PT",
+    "family_id": "mk05_td455_m1_d4_rho1.25_s20261144",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d4_rho1.25_s20261640",
+    "family_id": "mk01_td10_m2_d4_rho1.25_s20261640",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d4_rho1.25_s20261640",
+    "family_id": "mk01_td10_m2_d4_rho1.25_s20261640",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d4_rho1.25_s20261640",
+    "family_id": "mk01_td10_m2_d4_rho1.25_s20261640",
+    "state_step": 2,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d2_rho1.5_s20261626",
+    "family_id": "mk01_td10_m1_d2_rho1.5_s20261626",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d2_rho1.5_s20261626",
+    "family_id": "mk01_td10_m1_d2_rho1.5_s20261626",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d2_rho1.5_s20261626",
+    "family_id": "mk01_td10_m1_d2_rho1.5_s20261626",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d4_rho1.5_s20261641",
+    "family_id": "mk01_td10_m2_d4_rho1.5_s20261641",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d4_rho1.5_s20261641",
+    "family_id": "mk01_td10_m2_d4_rho1.5_s20261641",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d4_rho1.5_s20261641",
+    "family_id": "mk01_td10_m2_d4_rho1.5_s20261641",
+    "state_step": 2,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142",
+    "state_step": 0,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk05_td455_m1_d2_rho1.5_s20261142_MB_PT",
+    "family_id": "mk05_td455_m1_d2_rho1.5_s20261142",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho2_s20261139",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho2_s20261139",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_MB_PT",
+    "family_id": "mk04_td183_m4_d2_rho2_s20261139",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d2_rho1.25_s20261601",
+    "family_id": "mk01_td67_m2_d2_rho1.25_s20261601",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d2_rho1.25_s20261601",
+    "family_id": "mk01_td67_m2_d2_rho1.25_s20261601",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d2_rho1.25_s20261601",
+    "family_id": "mk01_td67_m2_d2_rho1.25_s20261601",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT",
+    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132",
+    "state_step": 0,
+    "candidate_count": 6,
+    "positive_count": 3,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT",
+    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132",
+    "state_step": 1,
+    "candidate_count": 5,
+    "positive_count": 2,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d4_rho1.25_s20261132_MB_PT",
+    "family_id": "mk02_td39_m1_d4_rho1.25_s20261132",
+    "state_step": 2,
+    "candidate_count": 5,
+    "positive_count": 1,
+    "negative_count": 4
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d2_rho1.25_s20261637",
+    "family_id": "mk01_td10_m2_d2_rho1.25_s20261637",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d2_rho1.25_s20261637",
+    "family_id": "mk01_td10_m2_d2_rho1.25_s20261637",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d2_rho1.25_s20261637",
+    "family_id": "mk01_td10_m2_d2_rho1.25_s20261637",
+    "state_step": 2,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146",
+    "state_step": 0,
+    "candidate_count": 5,
+    "positive_count": 4,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 1,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.5_s20261146",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d4_rho2_s20261630",
+    "family_id": "mk01_td10_m1_d4_rho2_s20261630",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d4_rho2_s20261630",
+    "family_id": "mk01_td10_m1_d4_rho2_s20261630",
+    "state_step": 1,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d4_rho2_s20261630",
+    "family_id": "mk01_td10_m1_d4_rho2_s20261630",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d4_rho2_s20261606",
+    "family_id": "mk01_td67_m2_d4_rho2_s20261606",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d4_rho2_s20261606",
+    "family_id": "mk01_td67_m2_d4_rho2_s20261606",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d4_rho2_s20261606",
+    "family_id": "mk01_td67_m2_d4_rho2_s20261606",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134",
+    "state_step": 0,
+    "candidate_count": 4,
+    "positive_count": 0,
+    "negative_count": 3
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho1.5_s20261134",
+    "state_step": 2,
+    "candidate_count": 5,
+    "positive_count": 0,
+    "negative_count": 4
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d6_rho1.5_s20261608",
+    "family_id": "mk01_td67_m2_d6_rho1.5_s20261608",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d6_rho1.5_s20261608",
+    "family_id": "mk01_td67_m2_d6_rho1.5_s20261608",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d6_rho1.5_s20261608",
+    "family_id": "mk01_td67_m2_d6_rho1.5_s20261608",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
+    "state_step": 0,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_MB_PT",
+    "family_id": "mk01_td88_m1_d2_rho1.5_s20261126",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d4_rho1.25_s20261604",
+    "family_id": "mk01_td67_m2_d4_rho1.25_s20261604",
+    "state_step": 0,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d4_rho1.25_s20261604",
+    "family_id": "mk01_td67_m2_d4_rho1.25_s20261604",
+    "state_step": 1,
+    "candidate_count": 1,
+    "positive_count": 0,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d4_rho1.25_s20261604",
+    "family_id": "mk01_td67_m2_d4_rho1.25_s20261604",
+    "state_step": 2,
+    "candidate_count": 2,
+    "positive_count": 1,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d2_rho1.5_s20261614",
+    "family_id": "mk01_td58_m3_d2_rho1.5_s20261614",
+    "state_step": 0,
+    "candidate_count": 3,
+    "positive_count": 2,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d2_rho1.5_s20261614",
+    "family_id": "mk01_td58_m3_d2_rho1.5_s20261614",
+    "state_step": 1,
+    "candidate_count": 2,
+    "positive_count": 0,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d2_rho1.5_s20261614",
+    "family_id": "mk01_td58_m3_d2_rho1.5_s20261614",
+    "state_step": 2,
+    "candidate_count": 3,
+    "positive_count": 0,
+    "negative_count": 2
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho2_s20261131",
+    "state_step": 0,
+    "candidate_count": 6,
+    "positive_count": 5,
+    "negative_count": 0
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho2_s20261131",
+    "state_step": 1,
+    "candidate_count": 5,
+    "positive_count": 3,
+    "negative_count": 1
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho2_s20261131",
+    "state_step": 2,
+    "candidate_count": 6,
+    "positive_count": 1,
+    "negative_count": 4
+  }
+]
