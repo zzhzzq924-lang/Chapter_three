@@ -1,0 +1,27 @@
+{
+  "formal_test_accessed": false,
+  "max_steps": 100,
+  "count": 10,
+  "executed_plan_count": 6,
+  "fallback_ig_count": 4,
+  "IG_mean_J": 3.435,
+  "C47_RP2_mean_J": 0.2149,
+  "groups": {
+    "coupled": {
+      "count": 8,
+      "IG_mean_J": 3.379625,
+      "C47_RP2_mean_J": 0.217,
+      "strict_improvement_count": 4,
+      "feasible_count": 8,
+      "truncated_count": 0
+    },
+    "independent": {
+      "count": 2,
+      "IG_mean_J": 3.6565000000000003,
+      "C47_RP2_mean_J": 0.20650000000000002,
+      "strict_improvement_count": 2,
+      "feasible_count": 2,
+      "truncated_count": 0
+    }
+  }
+}
