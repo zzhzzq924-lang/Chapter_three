@@ -178,4 +178,12 @@ python scr/experiments/ppo_slr/run_p3_c41_pt_only_100_trace.py
 
 原6场景F0/F5/F10平均J分别为2.856667/1.322333/1.322333；新增6场景分别为4.731500/3.105000/3.105000。该结论仅适用于12个定向且相关的开发场景，不代表独立泛化；详细逐场景记录、计划和摘要已保存到 `results/p3_c41_effective_learning/`。
 
+## 14. MB+PT复合扰动专项F0/F5/F10
+
+依据最新审查要求，另行建立只包含MB+PT的实验，不把MB-only/PT-only纳入排名、配额或主要结果。当前固定开发manifest实际包含8个coupled和2个independent复合场景；没有第11、12个已通过同一物理校验的现成复合场景，因此没有按J临时生成或挑选新增场景。
+
+在10个复合场景上，合格非等价提案总数N=9，K5=1、K10=1。30条真实100步Episode结果显示：F0平均J=3.435000，F5=3.445300，F10=3.445300；coupled平均J由3.379625增加到3.392500，independent保持3.656500。F5/F10各实际接受1次，唯一接受动作使一个coupled场景J从9.385恶化到9.488；其余场景持平。三组均10/10可行、无截断，说明强制接受5%/10%在本MB+PT专项目标下未产生改善。
+
+完整记录、冻结排名和摘要见 `P3_C41_COMPOSITE_ONLY_FORCED_ACCEPTANCE_REPORT.md` 及 `results/p3_c41_effective_learning/forced_acceptance_composite_10_*`。
+
 
