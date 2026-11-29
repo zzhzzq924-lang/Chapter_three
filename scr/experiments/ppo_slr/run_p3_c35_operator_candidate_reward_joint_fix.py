@@ -25,7 +25,7 @@ START=ROOT/'results/p3_c16_150_event_full_gr_hm_ppo/actor_training_600/seed_0/ch
 OUT=Path(os.environ.get('P3_TRAINING_OUTPUT_DIR', str(ROOT/'results/p3_c35_operator_candidate_reward_joint_fix')))
 CAP=80; ROLLOUT=6; EPOCHS=4
 
-def make_env(scenario_obj, max_steps=CAP, reward_mode='legacy'):
+def make_env(scenario_obj, max_steps=CAP, reward_mode='legacy', multi_operation_candidate_mode=False):
     if reward_mode == 'legacy':
         return mature_env(scenario_obj, max_repair_steps=max_steps)
     from local_rescheduling_env import LocalReschedulingEnv
@@ -36,7 +36,7 @@ def make_env(scenario_obj, max_steps=CAP, reward_mode='legacy'):
     if ev.get('type')=='machine_breakdown': c=classify_operations_for_breakdown_rescheduling(org,ev,float(ev['start_time']))
     elif ev.get('type')=='processing_time_extension': c=classify_processing_time_extension(org,ev)
     else: c=classify_composite_event(org,ev)
-    e=LocalReschedulingEnv(instance=m['instance'],original_schedule=org,disturbance_event=ev,affected_operations=c.get('affected_operations',[]),frozen_operations=c.get('frozen_operations',[]),adjustable_operations=c.get('adjustable_operations',[]),max_repair_steps=max_steps,scenario_id=scenario_obj.scenario_id,candidate_evaluation_mode='immediate_only',candidate_feature_mode='lightweight_v1',dynamic_scope_enabled=True,reward_mode=reward_mode,counterfactual_reward_scale=.25); e.reset(); return e
+    e=LocalReschedulingEnv(instance=m['instance'],original_schedule=org,disturbance_event=ev,affected_operations=c.get('affected_operations',[]),frozen_operations=c.get('frozen_operations',[]),adjustable_operations=c.get('adjustable_operations',[]),max_repair_steps=max_steps,scenario_id=scenario_obj.scenario_id,candidate_evaluation_mode='immediate_only',candidate_feature_mode='lightweight_v1',dynamic_scope_enabled=True,reward_mode=reward_mode,counterfactual_reward_scale=.25,multi_operation_candidate_mode=multi_operation_candidate_mode); e.reset(); return e
 
 def load_scenarios(path):
     payload=json.loads(path.read_text(encoding='utf-8'))
