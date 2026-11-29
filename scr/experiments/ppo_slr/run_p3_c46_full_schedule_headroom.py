@@ -21,11 +21,14 @@ def main():
     scs=pipe.load_scenarios(pipe.DEV_MANIFEST); chosen=[s for sid in DEV_IDS for s in scs if s.scenario_id==sid]; rows=[]
     (OUT/'records.jsonl').write_text('',encoding='utf8')
     for sc in chosen:
-        ig=run_ig(sc); env=pipe.make_env(sc,max_steps=MAX); t=time.perf_counter(); sol=solve_full_schedule(env,time_limit=10); sol['scenario_id']=sc.scenario_id; sol['runtime_total_seconds']=time.perf_counter()-t
-        row={'scenario_id':sc.scenario_id,'coupling_label':sc.metadata.get('row',{}).get('coupling_label'),'ig':ig,'solver':sol}; rows.append(row)
+        ig=run_ig(sc); env=pipe.make_env(sc,max_steps=MAX); t=time.perf_counter()
+        witness=solve_full_schedule(env,time_limit=10,witness=ig['final_schedule'],optimize=False)
+        sol=solve_full_schedule(env,time_limit=30,optimize=True) if witness.get('status') in ('FEASIBLE','OPTIMAL') else {'status':'SKIPPED_WITNESS_INFEASIBLE'}
+        sol['scenario_id']=sc.scenario_id; sol['runtime_total_seconds']=time.perf_counter()-t
+        row={'scenario_id':sc.scenario_id,'coupling_label':sc.metadata.get('row',{}).get('coupling_label'),'ig':ig,'fixed_ig_witness':witness,'solver':sol}; rows.append(row)
         with (OUT/'records.jsonl').open('a',encoding='utf8') as fh: fh.write(json.dumps(row,ensure_ascii=False,default=str)+'\n')
         (OUT/'heartbeat.json').write_text(json.dumps({'scenario_id':sc.scenario_id,'count':len(rows)}),encoding='utf8')
-    summ={'count':len(rows),'formal_test_accessed':False,'rows':[{'scenario_id':r['scenario_id'],'coupling_label':r['coupling_label'],'ig_J':r['ig']['J'],'solver_status':r['solver'].get('status'),'solver_J':r['solver'].get('J'),'solver_feasible':r['solver'].get('feasible'),'solver_bound':r['solver'].get('best_bound'),'solver_elapsed':r['solver'].get('elapsed_seconds')} for r in rows]}
+    summ={'count':len(rows),'formal_test_accessed':False,'rows':[{'scenario_id':r['scenario_id'],'coupling_label':r['coupling_label'],'ig_J':r['ig']['J'],'ig_witness_status':r['fixed_ig_witness'].get('status'),'ig_witness_feasible':r['fixed_ig_witness'].get('feasible'),'ig_witness_J':r['fixed_ig_witness'].get('J'),'solver_status':r['solver'].get('status'),'solver_J':r['solver'].get('J'),'solver_feasible':r['solver'].get('feasible'),'solver_bound':r['solver'].get('best_bound'),'solver_elapsed':r['solver'].get('elapsed_seconds')} for r in rows]}
     (OUT/'summary.json').write_text(json.dumps(summ,ensure_ascii=False,indent=2),encoding='utf8'); print(json.dumps(summ,ensure_ascii=False))
 
 if __name__=='__main__': main()
