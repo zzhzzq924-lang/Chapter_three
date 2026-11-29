@@ -1,0 +1,13 @@
+{
+  "planned": 720,
+  "by_mk": {
+    "mk01": 120,
+    "mk02": 120,
+    "mk03": 120,
+    "mk04": 120,
+    "mk05": 120,
+    "mk06": 120
+  },
+  "plan_sha256": "a85d8f10742e3e2ec3ed25e675e3504304a9d6a3afac0cc3aa966ea6ac36fe3c",
+  "formal_test_accessed": false
+}
