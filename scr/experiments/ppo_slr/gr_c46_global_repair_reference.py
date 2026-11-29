@@ -3,7 +3,7 @@ import copy, time
 from ortools.sat.python import cp_model
 from greedy_candidate_oracle import evaluate_repair_metrics, objective_value, schedule_feasibility_errors
 
-def solve_full_schedule(env, time_limit=30.0):
+def solve_full_schedule(env, time_limit=30.0, witness=None, optimize=True):
     ctx=env.context; inst=env.instance; original=copy.deepcopy(env.original_schedule); om={(int(o['job_id']),int(o['op_id'])):o for o in original}
     model=cp_model.CpModel(); horizon=max(1000,sum(int(o.get('proc_time',0)) for o in original)*3+100); starts={};ends={};lits_by={};ints_by={};opts_by={}
     frozen=set(ctx.frozen_keys)|set(ctx.locked_keys); ev=env.disturbance_event; pte=ev.get('pt_event',{}) if isinstance(ev.get('pt_event'),dict) else {}; pt_source=tuple(pte.get('source_operation_key',[])); actual_pt=pte.get('actual_proc_time')
@@ -14,9 +14,18 @@ def solve_full_schedule(env, time_limit=30.0):
         for mi,p in options:
             lit=model.NewBoolVar(f'x_{j}_{o}_{mi}');lits[mi]=lit;ints[mi]=model.NewOptionalIntervalVar(s,p,e,lit,f'i_{j}_{o}_{mi}')
         model.Add(sum(lits.values())==1);lits_by[key]=lits;ints_by[key]=ints;opts_by[key]=options
-        if key not in frozen and key!=pt_source and key in set(ctx.direct_affected_keys):
-            mb=ev.get('mb_event') if isinstance(ev.get('mb_event'),dict) else (ev if ev.get('type')=='machine_breakdown' else None)
-            if mb: model.Add(s>=int(mb.get('start_time',0)))
+        if witness is not None:
+            w=next((x for x in witness if (int(x['job_id']),int(x['op_id']))==key),None)
+            if w is None: raise ValueError(f'missing witness operation {key}')
+            wm=int(w['machine_id']); ws=int(w['start_time']); we=int(w['end_time'])
+            if wm not in lits: raise ValueError(f'witness machine not eligible for {key}: {wm}')
+            model.Add(s==ws); model.Add(e==we); model.Add(lits[wm]==1)
+        if key not in frozen and key!=pt_source:
+            release=int(op.get('start_time',0))
+            if key in set(ctx.direct_affected_keys):
+                mb=ev.get('mb_event') if isinstance(ev.get('mb_event'),dict) else (ev if ev.get('type')=='machine_breakdown' else None)
+                if mb: release=max(release,int(mb.get('start_time',release)))
+            model.Add(s>=release)
         if key in frozen or key==pt_source:
             fixed=ctx.repaired_map.get(key,op);model.Add(s==int(fixed['start_time']));fixed_m=int(fixed['machine_id']);fixed_p=int(fixed.get('proc_time',options[0][1]));model.Add(e==int(fixed['start_time'])+fixed_p)
             if fixed_m in lits:model.Add(lits[fixed_m]==1)
@@ -34,30 +43,11 @@ def solve_full_schedule(env, time_limit=30.0):
             lit=lits_by[key][fm];before=model.NewBoolVar(f'b_{key}_{fm}');after=model.NewBoolVar(f'a_{key}_{fm}');model.Add(ends[key]<=a).OnlyEnforceIf([lit,before]);model.Add(starts[key]>=b).OnlyEnforceIf([lit,after]);model.AddBoolOr([lit.Not(),before,after])
     makespan=model.NewIntVar(0,horizon,'makespan');model.AddMaxEquality(makespan,list(ends.values()));old_ms=max(int(o['end_time']) for o in original);delays=[];shifts=[];mchanges=[];changed=[]
     for key,op in om.items():
-        j,o=key
-        d=model.NewIntVar(0,horizon,f'd_{j}_{o}')
-        model.AddMaxEquality(d,[ends[key]-int(op['end_time']),0])
-        delays.append(d)
-
-        # The shift magnitude is an integer time difference, not a Boolean.
-        # A changed-operation indicator must never cap the magnitude at one.
-        shift=model.NewIntVar(0,horizon,f'shift_{j}_{o}')
-        model.AddAbsEquality(shift,starts[key]-int(op['start_time']))
-        shifts.append(shift)
-        shifted=model.NewBoolVar(f'shifted_{j}_{o}')
-        model.Add(shift>=1).OnlyEnforceIf(shifted)
-        model.Add(shift==0).OnlyEnforceIf(shifted.Not())
-
-        mc=model.NewBoolVar(f'mc_{j}_{o}')
-        mchanges.append(mc)
-        mc_lit=lits_by[key].get(int(op['machine_id']))
-        model.Add(mc==1-mc_lit if mc_lit is not None else mc==1)
-
-        # ch is true iff the start time or assigned machine changed.
-        ch=model.NewBoolVar(f'ch_{j}_{o}')
-        model.AddMaxEquality(ch,[mc,shifted])
-        changed.append(ch)
-    model.Minimize(1000*(makespan-old_ms)+sum(delays)+sum(shifts)+100*sum(mchanges)+10*sum(changed));solver=cp_model.CpSolver();solver.parameters.max_time_in_seconds=float(time_limit);solver.parameters.num_search_workers=8;t=time.perf_counter();status=solver.Solve(model);elapsed=time.perf_counter()-t
+        j,o=key;d=model.NewIntVar(0,horizon,f'd_{j}_{o}');model.AddMaxEquality(d,[ends[key]-int(op['end_time']),0]);delays.append(d);sp=model.NewIntVar(0,horizon,f'sp_{j}_{o}');sn=model.NewIntVar(0,horizon,f'sn_{j}_{o}');model.Add(starts[key]-int(op['start_time'])==sp-sn);shifts.append(sp+sn);shifted=model.NewBoolVar(f'shifted_{j}_{o}');model.Add(sp+sn>=1).OnlyEnforceIf(shifted);model.Add(sp+sn==0).OnlyEnforceIf(shifted.Not());mc=model.NewBoolVar(f'mc_{j}_{o}');mchanges.append(mc);mc_lit=lits_by[key].get(int(op['machine_id']));model.Add(mc==1-mc_lit if mc_lit is not None else mc==1);ch=model.NewBoolVar(f'ch_{j}_{o}');changed.append(ch);model.AddMaxEquality(ch,[mc,shifted])
+    w=env.objective_weights; scale=1000
+    objective=scale*float(w.get('alpha',1.0))*(makespan-old_ms)+scale*float(w.get('beta',.001))*sum(delays)+scale*float(w.get('gamma',.001))*sum(shifts)+scale*float(w.get('eta',.1))*sum(mchanges)+scale*float(w.get('mu',.01))*sum(changed)
+    if optimize: model.Minimize(objective)
+    solver=cp_model.CpSolver();solver.parameters.max_time_in_seconds=float(time_limit);solver.parameters.num_search_workers=8;t=time.perf_counter();status=solver.Solve(model);elapsed=time.perf_counter()-t
     out={'status':solver.StatusName(status),'elapsed_seconds':elapsed,'objective_raw':solver.ObjectiveValue(),'best_bound':solver.BestObjectiveBound()}
     if status not in (cp_model.OPTIMAL,cp_model.FEASIBLE):return out
     sched=[]
