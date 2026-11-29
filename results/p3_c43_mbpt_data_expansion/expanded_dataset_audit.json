@@ -1,0 +1,18 @@
+{
+  "source_actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd",
+  "states": 216,
+  "candidates": 358,
+  "states_by_mk": {
+    "mk01": 36,
+    "mk02": 36,
+    "mk03": 36,
+    "mk04": 36,
+    "mk05": 36,
+    "mk06": 36
+  },
+  "candidate_proxy_signs": {
+    "negative": 250,
+    "positive": 95
+  },
+  "formal_test_accessed": false
+}
