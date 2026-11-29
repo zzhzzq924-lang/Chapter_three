@@ -1,0 +1,26 @@
+{
+  "planned": 60,
+  "comparable": 60,
+  "incomplete_or_truncated": 0,
+  "proxy_gold_sign_confusion": {
+    "negative->negative": 29,
+    "positive->positive": 23,
+    "equal->equal": 2,
+    "equal->positive": 1,
+    "positive->negative": 2,
+    "negative->positive": 3
+  },
+  "mae": 0.2644684910476053,
+  "by_mk": {
+    "mk01": 12,
+    "mk02": 10,
+    "mk03": 10,
+    "mk04": 8,
+    "mk05": 10,
+    "mk06": 10
+  },
+  "by_split": {
+    "train": 44,
+    "validation": 16
+  }
+}
