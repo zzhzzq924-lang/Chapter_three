@@ -1,0 +1,34 @@
+{
+  "groups": [
+    {
+      "group": "D0",
+      "train_states": 162,
+      "val_states": 230,
+      "steps": 115,
+      "checkpoint": "D:\\\u6cb3\u6d77\u7814\u7a76\u751f\\\u5927\u8bba\u6587\\\u7b2c\u4e09\u7ae0\\\u4ee3\u7801\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c43_rp1_mbpt_expansion\\checkpoints\\D0_best.pt",
+      "source_actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd"
+    },
+    {
+      "group": "D1",
+      "train_states": 426,
+      "val_states": 230,
+      "steps": 280,
+      "checkpoint": "D:\\\u6cb3\u6d77\u7814\u7a76\u751f\\\u5927\u8bba\u6587\\\u7b2c\u4e09\u7ae0\\\u4ee3\u7801\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c43_rp1_mbpt_expansion\\checkpoints\\D1_best.pt",
+      "source_actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd"
+    },
+    {
+      "group": "D2",
+      "train_states": 689,
+      "val_states": 230,
+      "steps": 440,
+      "checkpoint": "D:\\\u6cb3\u6d77\u7814\u7a76\u751f\\\u5927\u8bba\u6587\\\u7b2c\u4e09\u7ae0\\\u4ee3\u7801\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c43_rp1_mbpt_expansion\\checkpoints\\D2_best.pt",
+      "source_actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd"
+    }
+  ],
+  "old_runtime_states": 210,
+  "new_runtime_states": 709,
+  "shared_val_states": 230,
+  "old_train_families": 8,
+  "old_validation_families": 2,
+  "formal_test_accessed": false
+}
