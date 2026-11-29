@@ -1,0 +1,1748 @@
+{
+  "metadata": {
+    "schema": "p3_c43_expanded_mbpt_v1",
+    "seed": 202643,
+    "target_new_parent_families": 72,
+    "target_new_scenarios": 216,
+    "actual_parent_families": 72,
+    "actual_scenarios": 216,
+    "attempts": 3626,
+    "old_train_manifest_preserved": true,
+    "formal_test_accessed": false,
+    "variants": [
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "records": [
+    {
+      "scenario_id": "p3c43_mk01_514c580ed3_low",
+      "parent_composite_id": "p3c43_mk01_514c580ed3",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk01_514c580ed3_medium",
+      "parent_composite_id": "p3c43_mk01_514c580ed3",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk01_514c580ed3_high",
+      "parent_composite_id": "p3c43_mk01_514c580ed3",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk01_a82698d47e_low",
+      "parent_composite_id": "p3c43_mk01_a82698d47e",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk01_a82698d47e_medium",
+      "parent_composite_id": "p3c43_mk01_a82698d47e",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk01_a82698d47e_high",
+      "parent_composite_id": "p3c43_mk01_a82698d47e",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk01_9756b2f855_low",
+      "parent_composite_id": "p3c43_mk01_9756b2f855",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk01_9756b2f855_medium",
+      "parent_composite_id": "p3c43_mk01_9756b2f855",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk01_9756b2f855_high",
+      "parent_composite_id": "p3c43_mk01_9756b2f855",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk01_93c1b32cdc_low",
+      "parent_composite_id": "p3c43_mk01_93c1b32cdc",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk01_93c1b32cdc_medium",
+      "parent_composite_id": "p3c43_mk01_93c1b32cdc",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk01_93c1b32cdc_high",
+      "parent_composite_id": "p3c43_mk01_93c1b32cdc",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk01_dca85cf5b4_low",
+      "parent_composite_id": "p3c43_mk01_dca85cf5b4",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk01_dca85cf5b4_medium",
+      "parent_composite_id": "p3c43_mk01_dca85cf5b4",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk01_dca85cf5b4_high",
+      "parent_composite_id": "p3c43_mk01_dca85cf5b4",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk01_8957ea7dc2_low",
+      "parent_composite_id": "p3c43_mk01_8957ea7dc2",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk01_8957ea7dc2_medium",
+      "parent_composite_id": "p3c43_mk01_8957ea7dc2",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk01_8957ea7dc2_high",
+      "parent_composite_id": "p3c43_mk01_8957ea7dc2",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk01_3c52137db0_low",
+      "parent_composite_id": "p3c43_mk01_3c52137db0",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk01_3c52137db0_medium",
+      "parent_composite_id": "p3c43_mk01_3c52137db0",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk01_3c52137db0_high",
+      "parent_composite_id": "p3c43_mk01_3c52137db0",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk01_ae48d6f378_low",
+      "parent_composite_id": "p3c43_mk01_ae48d6f378",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk01_ae48d6f378_medium",
+      "parent_composite_id": "p3c43_mk01_ae48d6f378",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk01_ae48d6f378_high",
+      "parent_composite_id": "p3c43_mk01_ae48d6f378",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk01_22ee7e77f8_low",
+      "parent_composite_id": "p3c43_mk01_22ee7e77f8",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk01_22ee7e77f8_medium",
+      "parent_composite_id": "p3c43_mk01_22ee7e77f8",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk01_22ee7e77f8_high",
+      "parent_composite_id": "p3c43_mk01_22ee7e77f8",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk01_219f5897a9_low",
+      "parent_composite_id": "p3c43_mk01_219f5897a9",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk01_219f5897a9_medium",
+      "parent_composite_id": "p3c43_mk01_219f5897a9",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk01_219f5897a9_high",
+      "parent_composite_id": "p3c43_mk01_219f5897a9",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk01_80e17bf470_low",
+      "parent_composite_id": "p3c43_mk01_80e17bf470",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk01_80e17bf470_medium",
+      "parent_composite_id": "p3c43_mk01_80e17bf470",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk01_80e17bf470_high",
+      "parent_composite_id": "p3c43_mk01_80e17bf470",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk01_84b18ad19f_low",
+      "parent_composite_id": "p3c43_mk01_84b18ad19f",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk01_84b18ad19f_medium",
+      "parent_composite_id": "p3c43_mk01_84b18ad19f",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk01_84b18ad19f_high",
+      "parent_composite_id": "p3c43_mk01_84b18ad19f",
+      "mk": "mk01",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk02_2007fb588a_low",
+      "parent_composite_id": "p3c43_mk02_2007fb588a",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk02_2007fb588a_medium",
+      "parent_composite_id": "p3c43_mk02_2007fb588a",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk02_2007fb588a_high",
+      "parent_composite_id": "p3c43_mk02_2007fb588a",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk02_f11f94d60e_low",
+      "parent_composite_id": "p3c43_mk02_f11f94d60e",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk02_f11f94d60e_medium",
+      "parent_composite_id": "p3c43_mk02_f11f94d60e",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk02_f11f94d60e_high",
+      "parent_composite_id": "p3c43_mk02_f11f94d60e",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk02_2e2f8bc5bb_low",
+      "parent_composite_id": "p3c43_mk02_2e2f8bc5bb",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk02_2e2f8bc5bb_medium",
+      "parent_composite_id": "p3c43_mk02_2e2f8bc5bb",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk02_2e2f8bc5bb_high",
+      "parent_composite_id": "p3c43_mk02_2e2f8bc5bb",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk02_e2df1d28ce_low",
+      "parent_composite_id": "p3c43_mk02_e2df1d28ce",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk02_e2df1d28ce_medium",
+      "parent_composite_id": "p3c43_mk02_e2df1d28ce",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk02_e2df1d28ce_high",
+      "parent_composite_id": "p3c43_mk02_e2df1d28ce",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk02_0a54a93595_low",
+      "parent_composite_id": "p3c43_mk02_0a54a93595",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk02_0a54a93595_medium",
+      "parent_composite_id": "p3c43_mk02_0a54a93595",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk02_0a54a93595_high",
+      "parent_composite_id": "p3c43_mk02_0a54a93595",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk02_8c5101b3b5_low",
+      "parent_composite_id": "p3c43_mk02_8c5101b3b5",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk02_8c5101b3b5_medium",
+      "parent_composite_id": "p3c43_mk02_8c5101b3b5",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk02_8c5101b3b5_high",
+      "parent_composite_id": "p3c43_mk02_8c5101b3b5",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk02_12f22a2420_low",
+      "parent_composite_id": "p3c43_mk02_12f22a2420",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk02_12f22a2420_medium",
+      "parent_composite_id": "p3c43_mk02_12f22a2420",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk02_12f22a2420_high",
+      "parent_composite_id": "p3c43_mk02_12f22a2420",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk02_42d588ac12_low",
+      "parent_composite_id": "p3c43_mk02_42d588ac12",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk02_42d588ac12_medium",
+      "parent_composite_id": "p3c43_mk02_42d588ac12",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk02_42d588ac12_high",
+      "parent_composite_id": "p3c43_mk02_42d588ac12",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk02_54634dfe4c_low",
+      "parent_composite_id": "p3c43_mk02_54634dfe4c",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk02_54634dfe4c_medium",
+      "parent_composite_id": "p3c43_mk02_54634dfe4c",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk02_54634dfe4c_high",
+      "parent_composite_id": "p3c43_mk02_54634dfe4c",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk02_7e8ef25c3c_low",
+      "parent_composite_id": "p3c43_mk02_7e8ef25c3c",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk02_7e8ef25c3c_medium",
+      "parent_composite_id": "p3c43_mk02_7e8ef25c3c",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk02_7e8ef25c3c_high",
+      "parent_composite_id": "p3c43_mk02_7e8ef25c3c",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk02_8549a9bc51_low",
+      "parent_composite_id": "p3c43_mk02_8549a9bc51",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk02_8549a9bc51_medium",
+      "parent_composite_id": "p3c43_mk02_8549a9bc51",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk02_8549a9bc51_high",
+      "parent_composite_id": "p3c43_mk02_8549a9bc51",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk02_f11485ef6f_low",
+      "parent_composite_id": "p3c43_mk02_f11485ef6f",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk02_f11485ef6f_medium",
+      "parent_composite_id": "p3c43_mk02_f11485ef6f",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk02_f11485ef6f_high",
+      "parent_composite_id": "p3c43_mk02_f11485ef6f",
+      "mk": "mk02",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk03_b6d82a83fc_low",
+      "parent_composite_id": "p3c43_mk03_b6d82a83fc",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk03_b6d82a83fc_medium",
+      "parent_composite_id": "p3c43_mk03_b6d82a83fc",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk03_b6d82a83fc_high",
+      "parent_composite_id": "p3c43_mk03_b6d82a83fc",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk03_4510a110a7_low",
+      "parent_composite_id": "p3c43_mk03_4510a110a7",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk03_4510a110a7_medium",
+      "parent_composite_id": "p3c43_mk03_4510a110a7",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk03_4510a110a7_high",
+      "parent_composite_id": "p3c43_mk03_4510a110a7",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk03_e6722568fc_low",
+      "parent_composite_id": "p3c43_mk03_e6722568fc",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk03_e6722568fc_medium",
+      "parent_composite_id": "p3c43_mk03_e6722568fc",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk03_e6722568fc_high",
+      "parent_composite_id": "p3c43_mk03_e6722568fc",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk03_a0dcb762e7_low",
+      "parent_composite_id": "p3c43_mk03_a0dcb762e7",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk03_a0dcb762e7_medium",
+      "parent_composite_id": "p3c43_mk03_a0dcb762e7",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk03_a0dcb762e7_high",
+      "parent_composite_id": "p3c43_mk03_a0dcb762e7",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk03_97825c7681_low",
+      "parent_composite_id": "p3c43_mk03_97825c7681",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk03_97825c7681_medium",
+      "parent_composite_id": "p3c43_mk03_97825c7681",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk03_97825c7681_high",
+      "parent_composite_id": "p3c43_mk03_97825c7681",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk03_a1ab4c2b15_low",
+      "parent_composite_id": "p3c43_mk03_a1ab4c2b15",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk03_a1ab4c2b15_medium",
+      "parent_composite_id": "p3c43_mk03_a1ab4c2b15",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk03_a1ab4c2b15_high",
+      "parent_composite_id": "p3c43_mk03_a1ab4c2b15",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk03_97fb872596_low",
+      "parent_composite_id": "p3c43_mk03_97fb872596",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk03_97fb872596_medium",
+      "parent_composite_id": "p3c43_mk03_97fb872596",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk03_97fb872596_high",
+      "parent_composite_id": "p3c43_mk03_97fb872596",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk03_f710edb4d2_low",
+      "parent_composite_id": "p3c43_mk03_f710edb4d2",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk03_f710edb4d2_medium",
+      "parent_composite_id": "p3c43_mk03_f710edb4d2",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk03_f710edb4d2_high",
+      "parent_composite_id": "p3c43_mk03_f710edb4d2",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk03_0d1807775e_low",
+      "parent_composite_id": "p3c43_mk03_0d1807775e",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk03_0d1807775e_medium",
+      "parent_composite_id": "p3c43_mk03_0d1807775e",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk03_0d1807775e_high",
+      "parent_composite_id": "p3c43_mk03_0d1807775e",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk03_789401b418_low",
+      "parent_composite_id": "p3c43_mk03_789401b418",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk03_789401b418_medium",
+      "parent_composite_id": "p3c43_mk03_789401b418",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk03_789401b418_high",
+      "parent_composite_id": "p3c43_mk03_789401b418",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk03_8afbd349ab_low",
+      "parent_composite_id": "p3c43_mk03_8afbd349ab",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk03_8afbd349ab_medium",
+      "parent_composite_id": "p3c43_mk03_8afbd349ab",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk03_8afbd349ab_high",
+      "parent_composite_id": "p3c43_mk03_8afbd349ab",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk03_3875492431_low",
+      "parent_composite_id": "p3c43_mk03_3875492431",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk03_3875492431_medium",
+      "parent_composite_id": "p3c43_mk03_3875492431",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk03_3875492431_high",
+      "parent_composite_id": "p3c43_mk03_3875492431",
+      "mk": "mk03",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk04_0092690785_low",
+      "parent_composite_id": "p3c43_mk04_0092690785",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk04_0092690785_medium",
+      "parent_composite_id": "p3c43_mk04_0092690785",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk04_0092690785_high",
+      "parent_composite_id": "p3c43_mk04_0092690785",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk04_95437d7cef_low",
+      "parent_composite_id": "p3c43_mk04_95437d7cef",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk04_95437d7cef_medium",
+      "parent_composite_id": "p3c43_mk04_95437d7cef",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk04_95437d7cef_high",
+      "parent_composite_id": "p3c43_mk04_95437d7cef",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk04_ab104531b6_low",
+      "parent_composite_id": "p3c43_mk04_ab104531b6",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk04_ab104531b6_medium",
+      "parent_composite_id": "p3c43_mk04_ab104531b6",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk04_ab104531b6_high",
+      "parent_composite_id": "p3c43_mk04_ab104531b6",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk04_ddc8906ed3_low",
+      "parent_composite_id": "p3c43_mk04_ddc8906ed3",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk04_ddc8906ed3_medium",
+      "parent_composite_id": "p3c43_mk04_ddc8906ed3",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk04_ddc8906ed3_high",
+      "parent_composite_id": "p3c43_mk04_ddc8906ed3",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk04_c5837c9bdf_low",
+      "parent_composite_id": "p3c43_mk04_c5837c9bdf",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk04_c5837c9bdf_medium",
+      "parent_composite_id": "p3c43_mk04_c5837c9bdf",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk04_c5837c9bdf_high",
+      "parent_composite_id": "p3c43_mk04_c5837c9bdf",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk04_4b3c7b4c51_low",
+      "parent_composite_id": "p3c43_mk04_4b3c7b4c51",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk04_4b3c7b4c51_medium",
+      "parent_composite_id": "p3c43_mk04_4b3c7b4c51",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk04_4b3c7b4c51_high",
+      "parent_composite_id": "p3c43_mk04_4b3c7b4c51",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk04_292e948fa7_low",
+      "parent_composite_id": "p3c43_mk04_292e948fa7",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk04_292e948fa7_medium",
+      "parent_composite_id": "p3c43_mk04_292e948fa7",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk04_292e948fa7_high",
+      "parent_composite_id": "p3c43_mk04_292e948fa7",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk04_e769083c59_low",
+      "parent_composite_id": "p3c43_mk04_e769083c59",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk04_e769083c59_medium",
+      "parent_composite_id": "p3c43_mk04_e769083c59",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk04_e769083c59_high",
+      "parent_composite_id": "p3c43_mk04_e769083c59",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk04_50849fb597_low",
+      "parent_composite_id": "p3c43_mk04_50849fb597",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk04_50849fb597_medium",
+      "parent_composite_id": "p3c43_mk04_50849fb597",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk04_50849fb597_high",
+      "parent_composite_id": "p3c43_mk04_50849fb597",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk04_628d8b8908_low",
+      "parent_composite_id": "p3c43_mk04_628d8b8908",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk04_628d8b8908_medium",
+      "parent_composite_id": "p3c43_mk04_628d8b8908",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk04_628d8b8908_high",
+      "parent_composite_id": "p3c43_mk04_628d8b8908",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk04_6136a80618_low",
+      "parent_composite_id": "p3c43_mk04_6136a80618",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk04_6136a80618_medium",
+      "parent_composite_id": "p3c43_mk04_6136a80618",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk04_6136a80618_high",
+      "parent_composite_id": "p3c43_mk04_6136a80618",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk04_e55140f7cf_low",
+      "parent_composite_id": "p3c43_mk04_e55140f7cf",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk04_e55140f7cf_medium",
+      "parent_composite_id": "p3c43_mk04_e55140f7cf",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk04_e55140f7cf_high",
+      "parent_composite_id": "p3c43_mk04_e55140f7cf",
+      "mk": "mk04",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk05_dc5f551f09_low",
+      "parent_composite_id": "p3c43_mk05_dc5f551f09",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk05_dc5f551f09_medium",
+      "parent_composite_id": "p3c43_mk05_dc5f551f09",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk05_dc5f551f09_high",
+      "parent_composite_id": "p3c43_mk05_dc5f551f09",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk05_0441304821_low",
+      "parent_composite_id": "p3c43_mk05_0441304821",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk05_0441304821_medium",
+      "parent_composite_id": "p3c43_mk05_0441304821",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk05_0441304821_high",
+      "parent_composite_id": "p3c43_mk05_0441304821",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk05_78a18d0b9e_low",
+      "parent_composite_id": "p3c43_mk05_78a18d0b9e",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk05_78a18d0b9e_medium",
+      "parent_composite_id": "p3c43_mk05_78a18d0b9e",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk05_78a18d0b9e_high",
+      "parent_composite_id": "p3c43_mk05_78a18d0b9e",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk05_975e2cc5cd_low",
+      "parent_composite_id": "p3c43_mk05_975e2cc5cd",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk05_975e2cc5cd_medium",
+      "parent_composite_id": "p3c43_mk05_975e2cc5cd",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk05_975e2cc5cd_high",
+      "parent_composite_id": "p3c43_mk05_975e2cc5cd",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk05_5cb047931b_low",
+      "parent_composite_id": "p3c43_mk05_5cb047931b",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk05_5cb047931b_medium",
+      "parent_composite_id": "p3c43_mk05_5cb047931b",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk05_5cb047931b_high",
+      "parent_composite_id": "p3c43_mk05_5cb047931b",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk05_efe037cb53_low",
+      "parent_composite_id": "p3c43_mk05_efe037cb53",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk05_efe037cb53_medium",
+      "parent_composite_id": "p3c43_mk05_efe037cb53",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk05_efe037cb53_high",
+      "parent_composite_id": "p3c43_mk05_efe037cb53",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk05_a588441670_low",
+      "parent_composite_id": "p3c43_mk05_a588441670",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk05_a588441670_medium",
+      "parent_composite_id": "p3c43_mk05_a588441670",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk05_a588441670_high",
+      "parent_composite_id": "p3c43_mk05_a588441670",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk05_0365344bd1_low",
+      "parent_composite_id": "p3c43_mk05_0365344bd1",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk05_0365344bd1_medium",
+      "parent_composite_id": "p3c43_mk05_0365344bd1",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk05_0365344bd1_high",
+      "parent_composite_id": "p3c43_mk05_0365344bd1",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk05_cd2e252c36_low",
+      "parent_composite_id": "p3c43_mk05_cd2e252c36",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk05_cd2e252c36_medium",
+      "parent_composite_id": "p3c43_mk05_cd2e252c36",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk05_cd2e252c36_high",
+      "parent_composite_id": "p3c43_mk05_cd2e252c36",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk05_520c989587_low",
+      "parent_composite_id": "p3c43_mk05_520c989587",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk05_520c989587_medium",
+      "parent_composite_id": "p3c43_mk05_520c989587",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk05_520c989587_high",
+      "parent_composite_id": "p3c43_mk05_520c989587",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk05_ca10fc6f4a_low",
+      "parent_composite_id": "p3c43_mk05_ca10fc6f4a",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk05_ca10fc6f4a_medium",
+      "parent_composite_id": "p3c43_mk05_ca10fc6f4a",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk05_ca10fc6f4a_high",
+      "parent_composite_id": "p3c43_mk05_ca10fc6f4a",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk05_f3e20df476_low",
+      "parent_composite_id": "p3c43_mk05_f3e20df476",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk05_f3e20df476_medium",
+      "parent_composite_id": "p3c43_mk05_f3e20df476",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk05_f3e20df476_high",
+      "parent_composite_id": "p3c43_mk05_f3e20df476",
+      "mk": "mk05",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk06_a5e082caed_low",
+      "parent_composite_id": "p3c43_mk06_a5e082caed",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk06_a5e082caed_medium",
+      "parent_composite_id": "p3c43_mk06_a5e082caed",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk06_a5e082caed_high",
+      "parent_composite_id": "p3c43_mk06_a5e082caed",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk06_c825803b4b_low",
+      "parent_composite_id": "p3c43_mk06_c825803b4b",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk06_c825803b4b_medium",
+      "parent_composite_id": "p3c43_mk06_c825803b4b",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk06_c825803b4b_high",
+      "parent_composite_id": "p3c43_mk06_c825803b4b",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk06_bab84d07d3_low",
+      "parent_composite_id": "p3c43_mk06_bab84d07d3",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk06_bab84d07d3_medium",
+      "parent_composite_id": "p3c43_mk06_bab84d07d3",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk06_bab84d07d3_high",
+      "parent_composite_id": "p3c43_mk06_bab84d07d3",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk06_e95f2f6d37_low",
+      "parent_composite_id": "p3c43_mk06_e95f2f6d37",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk06_e95f2f6d37_medium",
+      "parent_composite_id": "p3c43_mk06_e95f2f6d37",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk06_e95f2f6d37_high",
+      "parent_composite_id": "p3c43_mk06_e95f2f6d37",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk06_63bd2a797b_low",
+      "parent_composite_id": "p3c43_mk06_63bd2a797b",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk06_63bd2a797b_medium",
+      "parent_composite_id": "p3c43_mk06_63bd2a797b",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk06_63bd2a797b_high",
+      "parent_composite_id": "p3c43_mk06_63bd2a797b",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk06_c1d51daea9_low",
+      "parent_composite_id": "p3c43_mk06_c1d51daea9",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk06_c1d51daea9_medium",
+      "parent_composite_id": "p3c43_mk06_c1d51daea9",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk06_c1d51daea9_high",
+      "parent_composite_id": "p3c43_mk06_c1d51daea9",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk06_8438b72690_low",
+      "parent_composite_id": "p3c43_mk06_8438b72690",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk06_8438b72690_medium",
+      "parent_composite_id": "p3c43_mk06_8438b72690",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk06_8438b72690_high",
+      "parent_composite_id": "p3c43_mk06_8438b72690",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk06_77bd202551_low",
+      "parent_composite_id": "p3c43_mk06_77bd202551",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk06_77bd202551_medium",
+      "parent_composite_id": "p3c43_mk06_77bd202551",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk06_77bd202551_high",
+      "parent_composite_id": "p3c43_mk06_77bd202551",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-coupled",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk06_630e2b8332_low",
+      "parent_composite_id": "p3c43_mk06_630e2b8332",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk06_630e2b8332_medium",
+      "parent_composite_id": "p3c43_mk06_630e2b8332",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk06_630e2b8332_high",
+      "parent_composite_id": "p3c43_mk06_630e2b8332",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk06_4db84c6f9f_low",
+      "parent_composite_id": "p3c43_mk06_4db84c6f9f",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk06_4db84c6f9f_medium",
+      "parent_composite_id": "p3c43_mk06_4db84c6f9f",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk06_4db84c6f9f_high",
+      "parent_composite_id": "p3c43_mk06_4db84c6f9f",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk06_845b8d3774_low",
+      "parent_composite_id": "p3c43_mk06_845b8d3774",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk06_845b8d3774_medium",
+      "parent_composite_id": "p3c43_mk06_845b8d3774",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk06_845b8d3774_high",
+      "parent_composite_id": "p3c43_mk06_845b8d3774",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    },
+    {
+      "scenario_id": "p3c43_mk06_69b199e624_low",
+      "parent_composite_id": "p3c43_mk06_69b199e624",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "low"
+    },
+    {
+      "scenario_id": "p3c43_mk06_69b199e624_medium",
+      "parent_composite_id": "p3c43_mk06_69b199e624",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "medium"
+    },
+    {
+      "scenario_id": "p3c43_mk06_69b199e624_high",
+      "parent_composite_id": "p3c43_mk06_69b199e624",
+      "mk": "mk06",
+      "status": "accepted",
+      "label": "composite-independent",
+      "variant": "high"
+    }
+  ]
+}
