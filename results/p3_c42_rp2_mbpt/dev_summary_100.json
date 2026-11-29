@@ -1,0 +1,160 @@
+{
+  "records": 50,
+  "rp2_hash": "2f560571d67d6edaeee5e1f92635732b5e28313cf91d608b7369b7b0a5326619",
+  "source_actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd",
+  "selected_epoch": 10,
+  "protocol_hash": "dd88537221882ca47db173b0567325d6dc1e437eb2b459fa62ac6b3274cbc9b9",
+  "methods": {
+    "IG": {
+      "groups": {
+        "all": {
+          "count": 10,
+          "mean_J": 3.435,
+          "feasible": 10,
+          "truncated": 0,
+          "runtime_seconds": 37.31119730000137
+        },
+        "coupled": {
+          "count": 8,
+          "mean_J": 3.379625,
+          "feasible": 8,
+          "truncated": 0,
+          "runtime_seconds": 34.964509200002794
+        },
+        "independent": {
+          "count": 2,
+          "mean_J": 3.6565000000000003,
+          "feasible": 2,
+          "truncated": 0,
+          "runtime_seconds": 2.3466880999985733
+        }
+      },
+      "vs_ig": {
+        "wins": 0,
+        "ties": 10,
+        "losses": 0
+      }
+    },
+    "V2_original": {
+      "groups": {
+        "all": {
+          "count": 10,
+          "mean_J": 6.8812,
+          "feasible": 10,
+          "truncated": 0,
+          "runtime_seconds": 42.217793599997094
+        },
+        "coupled": {
+          "count": 8,
+          "mean_J": 7.674874999999999,
+          "feasible": 8,
+          "truncated": 0,
+          "runtime_seconds": 39.48128779999752
+        },
+        "independent": {
+          "count": 2,
+          "mean_J": 3.7065000000000006,
+          "feasible": 2,
+          "truncated": 0,
+          "runtime_seconds": 2.736505799999577
+        }
+      },
+      "vs_ig": {
+        "wins": 0,
+        "ties": 1,
+        "losses": 9
+      }
+    },
+    "C42_supervised": {
+      "groups": {
+        "all": {
+          "count": 10,
+          "mean_J": 5.9076,
+          "feasible": 10,
+          "truncated": 0,
+          "runtime_seconds": 42.17583569999988
+        },
+        "coupled": {
+          "count": 8,
+          "mean_J": 6.457875,
+          "feasible": 8,
+          "truncated": 0,
+          "runtime_seconds": 39.39668159999928
+        },
+        "independent": {
+          "count": 2,
+          "mean_J": 3.7065000000000006,
+          "feasible": 2,
+          "truncated": 0,
+          "runtime_seconds": 2.7791541000005964
+        }
+      },
+      "vs_ig": {
+        "wins": 0,
+        "ties": 4,
+        "losses": 6
+      }
+    },
+    "C42_RP1": {
+      "groups": {
+        "all": {
+          "count": 10,
+          "mean_J": 6.859399999999999,
+          "feasible": 10,
+          "truncated": 0,
+          "runtime_seconds": 42.4521304999962
+        },
+        "coupled": {
+          "count": 8,
+          "mean_J": 7.647625,
+          "feasible": 8,
+          "truncated": 0,
+          "runtime_seconds": 39.656880299995464
+        },
+        "independent": {
+          "count": 2,
+          "mean_J": 3.7065000000000006,
+          "feasible": 2,
+          "truncated": 0,
+          "runtime_seconds": 2.795250200000737
+        }
+      },
+      "vs_ig": {
+        "wins": 0,
+        "ties": 3,
+        "losses": 7
+      }
+    },
+    "C42_RP2": {
+      "groups": {
+        "all": {
+          "count": 10,
+          "mean_J": 18.247600000000002,
+          "feasible": 10,
+          "truncated": 0,
+          "runtime_seconds": 127.0418664000008
+        },
+        "coupled": {
+          "count": 8,
+          "mean_J": 13.332375,
+          "feasible": 8,
+          "truncated": 0,
+          "runtime_seconds": 113.74878569999964
+        },
+        "independent": {
+          "count": 2,
+          "mean_J": 37.908500000000004,
+          "feasible": 2,
+          "truncated": 0,
+          "runtime_seconds": 13.293080700001155
+        }
+      },
+      "vs_ig": {
+        "wins": 0,
+        "ties": 2,
+        "losses": 8
+      }
+    }
+  },
+  "formal_test_accessed": false
+}
