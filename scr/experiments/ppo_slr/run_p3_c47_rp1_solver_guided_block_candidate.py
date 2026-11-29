@@ -23,23 +23,31 @@ MAX_STEPS=100
 def _key(x): return (int(x['job_id']),int(x['op_id']))
 def _map(s): return {_key(x):x for x in s}
 
-def execute_solver_plan_then_ig(env, specs, max_steps=100):
-    """Execute the solver plan through real env.step actions.
-
-    CP-SAT may choose a later equivalent insertion time than the mature move
-    generator exposes.  In that case we select the closest legal move with
-    the same operation/operator/machine and record the semantic deviation;
-    no context is replaced directly.
-    """
+def execute_solver_plan_then_ig(env, specs, placements, max_steps=100):
+    """Execute exact plan actions through env.step with reservation-aware support."""
+    env.enable_solver_plan({'placements': placements, 'active_specs': specs})
     actions=[]
     for spec in specs:
-        moves=env.get_candidate_actions(); chosen=None; flat=None
+        # A placement that is already completed by the reservation-aware
+        # support phase is not an active decision.  Record it explicitly and
+        # never try to substitute a queue-head/nearest action.
+        try:
+            op_text = str(spec['operation_id'])
+            sj, so = op_text.split('-O', 1)
+            spec_key = (int(str(sj).lstrip('J')), int(so))
+        except Exception:
+            spec_key = None
+        if spec_key is not None and spec_key in set(env.context.completed_keys):
+            actions.append({'support_preapplied': True, 'requested': spec,
+                            'key': list(spec_key), 'step': int(env.step_count)})
+            continue
+        moves=env.get_candidate_actions(); flat=None
         for i,m in enumerate(moves):
             if str(m.operation_id)==spec['operation_id'] and str(m.action_type)==spec['action_type'] and int(m.target_machine)==int(spec['target_machine']):
-                score=abs(int(m.insertion_start)-int(spec['insertion_start']))+abs(int(m.insertion_end)-int(spec['insertion_end']))
-                if chosen is None or score < chosen[0]: chosen=(score,m); flat=i
+                if int(m.insertion_start)==int(spec['insertion_start']) and int(m.insertion_end)==int(spec['insertion_end']):
+                    flat=i; break
         if flat is None or not env.get_action_mask()[int(flat)]:
-            return {'explicit_valid':False,'truncated':False,'error':'semantic_move_unavailable','actions':actions}
+            return {'explicit_valid':False,'truncated':False,'error':'exact_semantic_move_unavailable','actions':actions,'solver_plan_placements':list(env.solver_plan_placement_log)}
         m=moves[flat]; _,_,done,info=env.step(int(flat)); actions.append({'flat':int(flat),'requested':spec,'executed':{'operation_id':m.operation_id,'action_type':m.action_type,'target_machine':int(m.target_machine),'insertion_start':int(m.insertion_start),'insertion_end':int(m.insertion_end)},'step':int(env.step_count-1),'done':bool(done)})
         if done and spec is not specs[-1]: return {'explicit_valid':False,'truncated':bool(env.truncated),'error':'plan_terminated_early','actions':actions}
     while not env.done and env.step_count<max_steps:
@@ -47,7 +55,7 @@ def execute_solver_plan_then_ig(env, specs, max_steps=100):
     f=env.final_result(); remaining=sum(k not in env.context.completed_keys for k in env.context.remaining_keys)
     feasible=bool(f.get('final_feasible_by_constraints',f.get('feasible')))
     explicit=bool(env.done and not f.get('truncated') and remaining==0 and feasible)
-    return {'explicit_valid':explicit,'truncated':bool(f.get('truncated')),'repair_complete':bool(f.get('repair_complete')),'remaining':remaining,'J':f.get('final_J',f.get('J')),'steps':env.step_count,'actions':actions,'finalization_mode':f.get('finalization_mode')}
+    return {'explicit_valid':explicit,'truncated':bool(f.get('truncated')),'repair_complete':bool(f.get('repair_complete')),'remaining':remaining,'J':f.get('final_J',f.get('J')),'steps':env.step_count,'actions':actions,'solver_plan_placements':list(env.solver_plan_placement_log),'finalization_mode':f.get('finalization_mode')}
 
 def run_ig(sc):
     env=pipe.make_env(sc,max_steps=MAX_STEPS); actions=[]; t=time.perf_counter()
@@ -127,7 +135,7 @@ def candidate_for(sc, expansion=0, time_limit=8.0):
             typ='ALT_MACHINE_INSERT' if int(op['machine_id'])!=int(old['machine_id']) else ('KEEP_RIGHT_SHIFT' if int(op['start_time'])>=int(old['start_time']) else 'LOCAL_REINSERT')
             specs.append({'operation_id':f'J{key[0]}-O{key[1]}','action_type':typ,'target_machine':int(op['machine_id']),'insertion_start':int(op['start_time']),'insertion_end':int(op['end_time'])})
         actual_env=pipe.make_env(sc,max_steps=MAX_STEPS)
-        actual=execute_solver_plan_then_ig(actual_env,specs,max_steps=MAX_STEPS) if specs else {'explicit_valid':False,'error':'no_initial_plan_actions'}
+        actual=execute_solver_plan_then_ig(actual_env,specs,sol.get('schedule',[]),max_steps=MAX_STEPS) if specs else {'explicit_valid':False,'error':'no_initial_plan_actions'}
         if actual.get('J') is not None:
             actual['strictly_better_than_ig']=float(actual['J']) < float(ig['J'])-1e-9
     positive=bool(actual.get('explicit_valid') and actual.get('strictly_better_than_ig'))
