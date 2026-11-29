@@ -1,0 +1,1442 @@
+[
+  {
+    "scenario_id": "mk01_td10_m1_d2_rho2_s20261627",
+    "family_id": "mk01_td10_m1_d2_rho2_s20261627",
+    "state_step": 1,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -1.6879361914257232,
+    "gold_gain": -1.6879361914257232,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 1.696,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d2_rho2_s20261627",
+    "family_id": "mk01_td10_m1_d2_rho2_s20261627",
+    "state_step": 2,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -0.15453639082751747,
+    "gold_gain": -0.15453639082751747,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.158,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
+    "state_step": 0,
+    "op": 1,
+    "can": 2,
+    "idx": 4,
+    "ig_idx": 0,
+    "proxy_gain": 0.7416466477396811,
+    "gold_gain": 0.747005988023952,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 3.6759999999999997,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.18300000000000002,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
+    "state_step": 0,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": -0.025769818737715628,
+    "gold_gain": -0.025235243798118118,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 3.6759999999999997,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 3.794,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
+    "state_step": 1,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": 0.4463856737278881,
+    "gold_gain": 0.4366980325064157,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 3.6759999999999997,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 1.6340000000000001,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
+    "state_step": 1,
+    "op": 1,
+    "can": 3,
+    "idx": 5,
+    "ig_idx": 0,
+    "proxy_gain": -0.019654946494867938,
+    "gold_gain": -0.0192472198460224,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 3.6759999999999997,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 3.7660000000000005,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
+    "state_step": 2,
+    "op": 1,
+    "can": 4,
+    "idx": 6,
+    "ig_idx": 0,
+    "proxy_gain": 0.7045206376938196,
+    "gold_gain": 0.6899059024807527,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 3.6759999999999997,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.45,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.5_s20261130",
+    "state_step": 2,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -0.024896265560166043,
+    "gold_gain": -0.024379811804961574,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 3.6759999999999997,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 3.79,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d2_rho1.5_s20261638",
+    "family_id": "mk01_td10_m2_d2_rho1.5_s20261638",
+    "state_step": 1,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": 0.016103059581320443,
+    "gold_gain": 0.016103059581320443,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.24200000000000002,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.22200000000000003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
+    "state_step": 0,
+    "op": 1,
+    "can": 2,
+    "idx": 4,
+    "ig_idx": 0,
+    "proxy_gain": -0.23843137254901967,
+    "gold_gain": -0.23843137254901967,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.275,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.5790000000000001,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
+    "state_step": 1,
+    "op": 1,
+    "can": 2,
+    "idx": 4,
+    "ig_idx": 0,
+    "proxy_gain": -1.7717647058823534,
+    "gold_gain": -1.7717647058823534,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.275,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 2.5340000000000003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_MB_PT",
+    "family_id": "mk03_td135_m8_d4_rho1.25_s20261136",
+    "state_step": 2,
+    "op": 1,
+    "can": 2,
+    "idx": 4,
+    "ig_idx": 0,
+    "proxy_gain": -0.3552941176470588,
+    "gold_gain": -0.3984313725490196,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.275,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.783,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho2_s20261624",
+    "family_id": "mk01_td58_m3_d8_rho2_s20261624",
+    "state_step": 0,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -1.1451612903225805,
+    "gold_gain": -0.08908296943231442,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.145,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.247,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho2_s20261624",
+    "family_id": "mk01_td58_m3_d8_rho2_s20261624",
+    "state_step": 1,
+    "op": 2,
+    "can": 0,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": 0.025327510917030553,
+    "gold_gain": 0.025327510917030553,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.145,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.116,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho2_s20261624",
+    "family_id": "mk01_td58_m3_d8_rho2_s20261624",
+    "state_step": 1,
+    "op": 1,
+    "can": 1,
+    "idx": 1,
+    "ig_idx": 0,
+    "proxy_gain": -0.046288209606986916,
+    "gold_gain": -0.046288209606986916,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.145,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.198,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho2_s20261624",
+    "family_id": "mk01_td58_m3_d8_rho2_s20261624",
+    "state_step": 2,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": -1.979039301310044,
+    "gold_gain": -2.0646288209606984,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.145,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 2.509,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d8_rho1.25_s20261634",
+    "family_id": "mk01_td10_m1_d8_rho1.25_s20261634",
+    "state_step": 1,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -0.43213610586011353,
+    "gold_gain": -0.43213610586011353,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 1.645,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 2.7880000000000003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d8_rho1.25_s20261634",
+    "family_id": "mk01_td10_m1_d8_rho1.25_s20261634",
+    "state_step": 2,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": 0.4620037807183365,
+    "gold_gain": 0.4620037807183365,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 1.645,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.42300000000000004,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d8_rho1.25_s20261634",
+    "family_id": "mk01_td10_m1_d8_rho1.25_s20261634",
+    "state_step": 2,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -0.816257088846881,
+    "gold_gain": -0.816257088846881,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 1.645,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 3.8040000000000003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
+    "state_step": 0,
+    "op": 1,
+    "can": 2,
+    "idx": 4,
+    "ig_idx": 0,
+    "proxy_gain": 0.5283809523809524,
+    "gold_gain": 0.5455212922173274,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 1.724,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.23800000000000002,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
+    "state_step": 0,
+    "op": 1,
+    "can": 3,
+    "idx": 5,
+    "ig_idx": 0,
+    "proxy_gain": -0.47238095238095246,
+    "gold_gain": -0.07709251101321583,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 1.724,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 1.934,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
+    "state_step": 1,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": 0.35923809523809525,
+    "gold_gain": 0.38252569750367105,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 1.724,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.6819999999999999,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_MB_PT",
+    "family_id": "mk06_td205_m1_d4_rho1.25_s20261148",
+    "state_step": 2,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": 0.5348571428571428,
+    "gold_gain": 0.5517621145374448,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 1.724,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.22100000000000003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td67_m2_d6_rho1.25_s20261607",
+    "family_id": "mk01_td67_m2_d6_rho1.25_s20261607",
+    "state_step": 2,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": -0.10426540284360192,
+    "gold_gain": -0.10426540284360192,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.055,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.165,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d2_rho2_s20261639",
+    "family_id": "mk01_td10_m2_d2_rho2_s20261639",
+    "state_step": 1,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": 0.016090104585679797,
+    "gold_gain": 0.016090104585679797,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.24300000000000002,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.22300000000000003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d6_rho1.25_s20261631",
+    "family_id": "mk01_td10_m1_d6_rho1.25_s20261631",
+    "state_step": 1,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -0.2646288209606987,
+    "gold_gain": -0.2646288209606987,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.14500000000000002,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.448,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d6_rho1.25_s20261631",
+    "family_id": "mk01_td10_m1_d6_rho1.25_s20261631",
+    "state_step": 2,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -1.4157205240174675,
+    "gold_gain": -1.4157205240174675,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.14500000000000002,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 1.7660000000000002,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
+    "state_step": 0,
+    "op": 1,
+    "can": 2,
+    "idx": 4,
+    "ig_idx": 0,
+    "proxy_gain": -0.23843137254901967,
+    "gold_gain": -0.23843137254901967,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.275,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.5790000000000001,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
+    "state_step": 1,
+    "op": 1,
+    "can": 2,
+    "idx": 4,
+    "ig_idx": 0,
+    "proxy_gain": -1.7717647058823534,
+    "gold_gain": -1.7717647058823534,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.275,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 2.5340000000000003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho1.25_s20261133",
+    "state_step": 2,
+    "op": 1,
+    "can": 2,
+    "idx": 4,
+    "ig_idx": 0,
+    "proxy_gain": -0.3552941176470588,
+    "gold_gain": -0.3984313725490196,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.275,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.783,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d4_rho1.5_s20261629",
+    "family_id": "mk01_td10_m1_d4_rho1.5_s20261629",
+    "state_step": 1,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -0.14811490125673252,
+    "gold_gain": -0.14811490125673252,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.114,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.279,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d4_rho1.5_s20261629",
+    "family_id": "mk01_td10_m1_d4_rho1.5_s20261629",
+    "state_step": 2,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -1.419210053859964,
+    "gold_gain": -1.419210053859964,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.114,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 1.695,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d6_rho1.5_s20261620",
+    "family_id": "mk01_td58_m3_d6_rho1.5_s20261620",
+    "state_step": 0,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": 0.7387555348403635,
+    "gold_gain": 0.6753547639733565,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 2.4530000000000003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.121,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d6_rho1.5_s20261620",
+    "family_id": "mk01_td58_m3_d6_rho1.5_s20261620",
+    "state_step": 1,
+    "op": 2,
+    "can": 0,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -0.2789865871833083,
+    "gold_gain": 0.023747465971618836,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 2.4530000000000003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 2.3710000000000004,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d6_rho1.5_s20261620",
+    "family_id": "mk01_td58_m3_d6_rho1.5_s20261620",
+    "state_step": 2,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": -0.6396423248882264,
+    "gold_gain": -0.03185635679119602,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 2.4530000000000003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 2.563,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td10_m2_d6_rho1.25_s20261643",
+    "family_id": "mk01_td10_m2_d6_rho1.25_s20261643",
+    "state_step": 1,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": 0.525151623260792,
+    "gold_gain": 0.2817053426875337,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.853,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.331,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d4_rho1.25_s20261628",
+    "family_id": "mk01_td10_m1_d4_rho1.25_s20261628",
+    "state_step": 1,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -0.1482479784366577,
+    "gold_gain": -0.1482479784366577,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.113,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.278,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d4_rho1.25_s20261628",
+    "family_id": "mk01_td10_m1_d4_rho1.25_s20261628",
+    "state_step": 2,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -1.4204851752021566,
+    "gold_gain": -1.4204851752021566,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.113,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 1.6940000000000002,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d6_rho2_s20261633",
+    "family_id": "mk01_td10_m1_d6_rho2_s20261633",
+    "state_step": 1,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -0.26416739319965127,
+    "gold_gain": -0.26416739319965127,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.14700000000000002,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.45,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td10_m1_d6_rho2_s20261633",
+    "family_id": "mk01_td10_m1_d6_rho2_s20261633",
+    "state_step": 2,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -1.4132519616390586,
+    "gold_gain": -1.4132519616390586,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.14700000000000002,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 1.7680000000000002,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
+    "state_step": 0,
+    "op": 1,
+    "can": 2,
+    "idx": 4,
+    "ig_idx": 0,
+    "proxy_gain": -0.31640912435614427,
+    "gold_gain": -0.31640912435614427,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.359,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.789,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
+    "state_step": 1,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": -0.11920529801324506,
+    "gold_gain": -0.11920529801324506,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.359,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.521,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk03_td135_m8_d2_rho2_s20261135_MB_PT",
+    "family_id": "mk03_td135_m8_d2_rho2_s20261135",
+    "state_step": 2,
+    "op": 1,
+    "can": 3,
+    "idx": 5,
+    "ig_idx": 0,
+    "proxy_gain": -0.08020603384841803,
+    "gold_gain": -0.08020603384841803,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 0.359,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.4680000000000001,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d4_rho1.5_s20261617",
+    "family_id": "mk01_td58_m3_d4_rho1.5_s20261617",
+    "state_step": 0,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": 0.7387555348403635,
+    "gold_gain": 0.6753547639733565,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 2.4530000000000003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.121,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d4_rho1.5_s20261617",
+    "family_id": "mk01_td58_m3_d4_rho1.5_s20261617",
+    "state_step": 1,
+    "op": 2,
+    "can": 0,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -0.2789865871833083,
+    "gold_gain": 0.023747465971618836,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 2.4530000000000003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 2.3710000000000004,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d4_rho1.5_s20261617",
+    "family_id": "mk01_td58_m3_d4_rho1.5_s20261617",
+    "state_step": 2,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": -0.6396423248882264,
+    "gold_gain": -0.03185635679119602,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 2.4530000000000003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 2.563,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d2_rho2_s20261615",
+    "family_id": "mk01_td58_m3_d2_rho2_s20261615",
+    "state_step": 0,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": -0.060931899641577074,
+    "gold_gain": 0.658001155401502,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 2.462,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.18400000000000002,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d2_rho2_s20261615",
+    "family_id": "mk01_td58_m3_d2_rho2_s20261615",
+    "state_step": 1,
+    "op": 2,
+    "can": 0,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": 0.6682520808561236,
+    "gold_gain": 0.6776429809358752,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 2.462,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.116,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d2_rho2_s20261615",
+    "family_id": "mk01_td58_m3_d2_rho2_s20261615",
+    "state_step": 2,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": -0.6379310344827586,
+    "gold_gain": -0.03177354130560379,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 2.462,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 2.5720000000000005,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho1.5_s20261623",
+    "family_id": "mk01_td58_m3_d8_rho1.5_s20261623",
+    "state_step": 0,
+    "op": 2,
+    "can": 0,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": 0.5375262054507338,
+    "gold_gain": 0.542168674698795,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 1.4899999999999998,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.14,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho1.5_s20261623",
+    "family_id": "mk01_td58_m3_d8_rho1.5_s20261623",
+    "state_step": 1,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": 0.4718875502008032,
+    "gold_gain": 0.4718875502008032,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 1.4899999999999998,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.315,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk01_td58_m3_d8_rho1.5_s20261623",
+    "family_id": "mk01_td58_m3_d8_rho1.5_s20261623",
+    "state_step": 2,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": -0.8377510040160645,
+    "gold_gain": -0.4682730923694781,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 1.4899999999999998,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 2.656,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
+    "state_step": 0,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": 0.35695238095238097,
+    "gold_gain": 0.38032305433186486,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 1.724,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.688,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
+    "state_step": 0,
+    "op": 1,
+    "can": 3,
+    "idx": 5,
+    "ig_idx": 0,
+    "proxy_gain": -0.47238095238095246,
+    "gold_gain": -0.07709251101321583,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 1.724,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 1.934,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
+    "state_step": 1,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": 0.35923809523809525,
+    "gold_gain": 0.38252569750367105,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 1.724,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.6819999999999999,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk06_td205_m1_d2_rho1.25_s20261145_MB_PT",
+    "family_id": "mk06_td205_m1_d2_rho1.25_s20261145",
+    "state_step": 2,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": 0.5348571428571428,
+    "gold_gain": 0.5517621145374448,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 1.724,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.22100000000000003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
+    "state_step": 0,
+    "op": 1,
+    "can": 4,
+    "idx": 6,
+    "ig_idx": 0,
+    "proxy_gain": 0.6644886363636363,
+    "gold_gain": 0.6820140010770059,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 2.714,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.18100000000000002,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
+    "state_step": 0,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": -0.026704545454545415,
+    "gold_gain": 0.0008077544426493456,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 2.714,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 2.7110000000000003,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
+    "state_step": 1,
+    "op": 1,
+    "can": 0,
+    "idx": 2,
+    "ig_idx": 0,
+    "proxy_gain": 0.2744318181818182,
+    "gold_gain": 0.6620893914916532,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 2.714,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 0.255,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  },
+  {
+    "scenario_id": "mk02_td39_m1_d2_rho1.25_s20261129_MB_PT",
+    "family_id": "mk02_td39_m1_d2_rho1.25_s20261129",
+    "state_step": 1,
+    "op": 1,
+    "can": 1,
+    "idx": 3,
+    "ig_idx": 0,
+    "proxy_gain": -0.3366477272727273,
+    "gold_gain": 0.2619816908992999,
+    "gold_known": true,
+    "ig_branch": {
+      "J": 2.714,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    },
+    "residual_branch": {
+      "J": 1.741,
+      "explicit_valid": true,
+      "truncated": false,
+      "feasible": true
+    }
+  }
+]
