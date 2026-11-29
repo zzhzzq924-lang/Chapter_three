@@ -55,7 +55,7 @@ def execute_solver_plan_then_ig(env, specs, placements, max_steps=100):
     f=env.final_result(); remaining=sum(k not in env.context.completed_keys for k in env.context.remaining_keys)
     feasible=bool(f.get('final_feasible_by_constraints',f.get('feasible')))
     explicit=bool(env.done and not f.get('truncated') and remaining==0 and feasible)
-    return {'explicit_valid':explicit,'truncated':bool(f.get('truncated')),'repair_complete':bool(f.get('repair_complete')),'remaining':remaining,'J':f.get('final_J',f.get('J')),'steps':env.step_count,'actions':actions,'solver_plan_placements':list(env.solver_plan_placement_log),'finalization_mode':f.get('finalization_mode')}
+    return {'explicit_valid':explicit,'feasible':bool(f.get('final_feasible_by_constraints',f.get('feasible'))),'truncated':bool(f.get('truncated')),'repair_complete':bool(f.get('repair_complete')),'remaining':remaining,'J':f.get('final_J',f.get('J')),'steps':env.step_count,'actions':actions,'solver_plan_placements':list(env.solver_plan_placement_log),'finalization_mode':f.get('finalization_mode'),'final_schedule':f.get('final_schedule'),'metrics':{k:f.get(k) for k in ('makespan_increase','completion_delay_sum','start_shift_sum','machine_change_count','changed_ops_count')},'feasibility_errors':f.get('feasibility_errors'),'guard':f.get('guard_diagnostics')}
 
 def run_ig(sc):
     env=pipe.make_env(sc,max_steps=MAX_STEPS); actions=[]; t=time.perf_counter()
@@ -107,7 +107,7 @@ def conflict_block(env, ig_schedule, expansion=0):
                 if int(o['machine_id'])==sm and int(o['start_time']) < se and ss < int(o['end_time']): block.add(k)
     return sorted(block)
 
-def candidate_for(sc, expansion=0, time_limit=8.0):
+def candidate_for(sc, expansion=0, time_limit=8.0, execute=True):
     # Keep an untouched initial context for causal-block extraction; the IG
     # rollout is deliberately executed on a separate environment.
     base_env=pipe.make_env(sc,max_steps=MAX_STEPS)
@@ -134,8 +134,11 @@ def candidate_for(sc, expansion=0, time_limit=8.0):
             if not op or not old: continue
             typ='ALT_MACHINE_INSERT' if int(op['machine_id'])!=int(old['machine_id']) else ('KEEP_RIGHT_SHIFT' if int(op['start_time'])>=int(old['start_time']) else 'LOCAL_REINSERT')
             specs.append({'operation_id':f'J{key[0]}-O{key[1]}','action_type':typ,'target_machine':int(op['machine_id']),'insertion_start':int(op['start_time']),'insertion_end':int(op['end_time'])})
-        actual_env=pipe.make_env(sc,max_steps=MAX_STEPS)
-        actual=execute_solver_plan_then_ig(actual_env,specs,sol.get('schedule',[]),max_steps=MAX_STEPS) if specs else {'explicit_valid':False,'error':'no_initial_plan_actions'}
+        if execute:
+            actual_env=pipe.make_env(sc,max_steps=MAX_STEPS)
+            actual=execute_solver_plan_then_ig(actual_env,specs,sol.get('schedule',[]),max_steps=MAX_STEPS) if specs else {'explicit_valid':False,'error':'no_initial_plan_actions'}
+        else:
+            actual={'explicit_valid':None,'deferred_execution':True,'specs':specs}
         if actual.get('J') is not None:
             actual['strictly_better_than_ig']=float(actual['J']) < float(ig['J'])-1e-9
     positive=bool(actual.get('explicit_valid') and actual.get('strictly_better_than_ig'))
