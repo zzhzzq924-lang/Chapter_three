@@ -1,0 +1,12 @@
+{
+  "states": 971,
+  "states_mk01": 136,
+  "candidates": 2595,
+  "states_mk02": 176,
+  "states_mk03": 150,
+  "states_mk04": 143,
+  "states_mk05": 192,
+  "states_mk06": 174,
+  "source_actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd",
+  "formal_test_accessed": false
+}
