@@ -1,0 +1,11 @@
+{
+  "checkpoint": "c42_rp1_selector.pt",
+  "source_actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd",
+  "checkpoint_sha256": "813ED7A56C1093430DA9BF2368D10C9E2B164A24122F949E45404144112D5F83",
+  "base64_archive_path": "results/p3_c42_rp1_mbpt/c42_rp1_selector.pt.b64",
+  "base64_roundtrip_sha256": "813ED7A56C1093430DA9BF2368D10C9E2B164A24122F949E45404144112D5F83",
+  "torch_load_verified": true,
+  "state_dict_verified": true,
+  "formal_test_accessed": false
+}
+
