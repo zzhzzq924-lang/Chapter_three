@@ -1,0 +1,20 @@
+{
+  "schema": "forced_acceptance_composite_only_v2",
+  "actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd",
+  "max_steps": 100,
+  "scene_count": 10,
+  "record_count": 30,
+  "frozen_plan_eligible_count": 9,
+  "planned_quota": {"F20": 2, "F30": 3, "F50": 5},
+  "actual_forced_accept_count": {"F20": 2, "F30": 3, "F50": 5},
+  "all_composite": {
+    "F20": {"mean_J": 3.456, "coupled_mean_J": 3.405875, "independent_mean_J": 3.6565, "truncated": 0, "feasible": 10, "runtime_seconds": 127.5704801, "improved": 0, "equal": 8, "worse": 2},
+    "F30": {"mean_J": 3.466, "coupled_mean_J": 3.405875, "independent_mean_J": 3.7065, "truncated": 0, "feasible": 10, "runtime_seconds": 126.0665041, "improved": 0, "equal": 7, "worse": 3},
+    "F50": {"mean_J": 3.4878, "coupled_mean_J": 3.433125, "independent_mean_J": 3.7065, "truncated": 0, "feasible": 10, "runtime_seconds": 127.0970122, "improved": 0, "equal": 5, "worse": 5}
+  },
+  "f0_reference_mean_J": 3.435,
+  "f0_reference_coupled_mean_J": 3.379625,
+  "f0_reference_independent_mean_J": 3.6565,
+  "formal_test_accessed": false
+}
+
