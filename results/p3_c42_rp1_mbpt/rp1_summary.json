@@ -1,0 +1,13 @@
+{
+  "records": 30,
+  "train_records": 60,
+  "gold_known": 60,
+  "source_actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd",
+  "formal_test_accessed": false,
+  "log_tail": {
+    "stage": "joint",
+    "epoch": 15,
+    "loss": 1.2472918033599854,
+    "pairs": 5
+  }
+}
