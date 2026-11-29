@@ -186,4 +186,10 @@ python scr/experiments/ppo_slr/run_p3_c41_pt_only_100_trace.py
 
 完整记录、冻结排名和摘要见 `P3_C41_COMPOSITE_ONLY_FORCED_ACCEPTANCE_REPORT.md` 及 `results/p3_c41_effective_learning/forced_acceptance_composite_10_*`。
 
+## 15. MB+PT专项F20/F30/F50比例敏感性
+
+继续沿用同一10个MB+PT场景和上一轮N=9的冻结排名，新增F20（前2条）、F30（前3条）、F50（前5条）各10条真实100步Episode。相对F0平均J分别为：F20=3.456000（+0.021000）、F30=3.466000（+0.031000）、F50=3.487800（+0.052800）。Coupled平均J分别为3.405875、3.405875、3.433125；independent分别为3.656500、3.706500、3.706500。
+
+F20/F30/F50分别实际接受2/3/5次，均10/10可行、无截断；改善/持平/恶化场景数分别为0/8/2、0/7/3、0/5/5。接受比例增加没有产生任何正收益场景，且恶化场景数随比例增加。完整结果见 `P3_C41_COMPOSITE_FORCED_ACCEPTANCE_20_30_50_REPORT.md` 和 `forced_acceptance_composite_20_30_50_results.jsonl`。
+
 
