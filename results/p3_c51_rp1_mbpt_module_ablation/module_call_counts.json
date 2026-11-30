@@ -1,0 +1,67 @@
+{
+  "method_counts": {
+    "A0_FULL": 150,
+    "A1_WO_GRAPH": 150,
+    "A2_WO_JOINT": 150,
+    "A3_WO_POLICY": 150,
+    "A4_WO_RESERVATION": 150,
+    "A5_WO_PPO": 150
+  },
+  "model_roles": {
+    "A0_FULL|frozen_c48_ppo": 150,
+    "A1_WO_GRAPH|frozen_c48_ppo": 150,
+    "A2_WO_JOINT|none": 150,
+    "A3_WO_POLICY|none": 150,
+    "A4_WO_RESERVATION|frozen_c48_ppo": 150,
+    "A5_WO_PPO|supervised_only": 150
+  },
+  "decision_counts": {
+    "A0_FULL|KEEP_IG_FALLBACK": 17,
+    "A1_WO_GRAPH|KEEP_IG_REJECT": 150,
+    "A2_WO_JOINT|KEEP_IG_NO_JOINT": 150,
+    "A3_WO_POLICY|KEEP_IG_FALLBACK": 17,
+    "A4_WO_RESERVATION|KEEP_IG_FALLBACK": 94,
+    "A5_WO_PPO|KEEP_IG_FALLBACK": 16,
+    "A5_WO_PPO|KEEP_IG_REJECT": 49,
+    "A0_FULL|SOLVER_GUIDED_PLAN": 86,
+    "A3_WO_POLICY|DIRECT_ACCEPT": 86,
+    "A5_WO_PPO|SOLVER_GUIDED_PLAN": 85,
+    "A0_FULL|KEEP_IG_REJECT": 47,
+    "A3_WO_POLICY|KEEP_IG_REJECT": 47,
+    "A4_WO_RESERVATION|KEEP_IG_REJECT": 48,
+    "A4_WO_RESERVATION|SOLVER_GUIDED_PLAN": 8
+  },
+  "fallback_counts": {
+    "A0_FULL|exact_semantic_move_unavailable": 15,
+    "A1_WO_GRAPH|": 150,
+    "A2_WO_JOINT|joint_disabled": 150,
+    "A3_WO_POLICY|exact_semantic_move_unavailable": 15,
+    "A4_WO_RESERVATION|exact_spec_unavailable": 94,
+    "A5_WO_PPO|exact_semantic_move_unavailable": 14,
+    "A5_WO_PPO|": 134,
+    "A0_FULL|": 133,
+    "A3_WO_POLICY|": 133,
+    "A0_FULL|invalid_plan": 2,
+    "A3_WO_POLICY|invalid_plan": 2,
+    "A5_WO_PPO|invalid_plan": 2,
+    "A4_WO_RESERVATION|": 56
+  },
+  "eligible": {
+    "A0_FULL": 103,
+    "A3_WO_POLICY": 103,
+    "A4_WO_RESERVATION": 102,
+    "A5_WO_PPO": 102
+  },
+  "accepted": {
+    "A0_FULL": 103,
+    "A3_WO_POLICY": 103,
+    "A4_WO_RESERVATION": 102,
+    "A5_WO_PPO": 101
+  },
+  "executed": {
+    "A0_FULL": 86,
+    "A3_WO_POLICY": 86,
+    "A5_WO_PPO": 85,
+    "A4_WO_RESERVATION": 8
+  }
+}
