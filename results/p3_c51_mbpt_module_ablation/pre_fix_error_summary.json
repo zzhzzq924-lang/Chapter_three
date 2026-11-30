@@ -1,0 +1,7 @@
+{
+  "records": 900,
+  "error_records": 743,
+  "error": "C50 scenario IDs were passed to proposal_observation without the base-instance prefix; conversion of the operation token (for example c5) failed.",
+  "handling": "Preserved locally as ablation_results_900_pre_fix.jsonl; active results were rebuilt after safe_obs added the manifest base_instance prefix. No schedule or objective semantics were changed."
+}
+
