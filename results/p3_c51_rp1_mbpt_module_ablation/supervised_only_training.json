@@ -1,0 +1,31 @@
+{
+  "seed": 48481,
+  "epochs": 200,
+  "train_rows": 56,
+  "validation_rows": 14,
+  "train_families": 56,
+  "validation_families": 14,
+  "logs": [
+    {
+      "epoch": 1,
+      "loss": 0.6411595344543457,
+      "grad_norm": 0.35929664969444275
+    },
+    {
+      "epoch": 50,
+      "loss": 0.47403019666671753,
+      "grad_norm": 0.37812334299087524
+    },
+    {
+      "epoch": 100,
+      "loss": 0.266082763671875,
+      "grad_norm": 0.148164764046669
+    },
+    {
+      "epoch": 200,
+      "loss": 0.1330939382314682,
+      "grad_norm": 0.0717877522110939
+    }
+  ],
+  "sha256": "8e0bb99f96f546666179ded9157b1c0b273ed3d64ec2c732f363f88a17866feb"
+}
