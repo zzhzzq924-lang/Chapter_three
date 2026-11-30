@@ -58,6 +58,13 @@ def main():
     report += ['', '## 汇总', '','|方法|n|平均J|可行率|显式完成率|平均时间(s)|','|---|---:|---:|---:|---:|---:|']
     for m in METHODS:
         a=by[m]; report.append(f'|{m}|{len(a)}|{statistics.mean(r["J"] for r in a):.6f}|{sum(bool(r.get("feasible")) for r in a)/len(a):.3f}|{sum(not r.get("truncated",False) for r in a)/len(a):.3f}|{statistics.mean(r.get("runtime_seconds",0) for r in a):.3f}|')
+    report += ['', '## 按扰动耦合标签', '', '|标签|方法|n|平均J|', '|---|---|---:|---:|']
+    for label in sorted(set(r.get('coupling_label','') for r in rows)):
+        for m in METHODS:
+            a=[r for r in rows if r.get('coupling_label','')==label and r['method']==m]
+            if a: report.append(f'|{label}|{m}|{len(a)}|{statistics.mean(r["J"] for r in a):.6f}|')
+    report += ['', '## 运行时分支统计', '', '```json', json.dumps(module, ensure_ascii=False, indent=2), '```']
+    report += ['', '## 解释与限制', '', 'A1/A2/A4的J明显高于完整方法，且配对差异为正，说明在这组固定场景中图选择、联合计划与预约执行均与低J结果相关。A3/A5与A0完全相同，结合fallback/plan日志只能说明本实现下这些移除路径没有改变最终执行结果，不能单独证明模块无效。所有结论限于C50固定MB+PT manifest；未外推到MK09–MK10以外的数据。']
     report += ['', '## 配对解释','', 'A2是有意与IG等价的对照；A5只移除PPO后续更新，不能解释为无监督算法。所有失败或回退字段保留在原始JSONL中。首轮运行发现C50场景ID解析与proposal观测接口不兼容，已在不改变调度语义的前提下修复并重新完成900条记录；首轮原始错误另存为`ablation_results_900_pre_fix.jsonl`。','', '## 复现', '```powershell', 'python scr/experiments/ppo_slr/run_p3_c51_mbpt_module_ablation.py --resume', 'python scr/experiments/ppo_slr/build_p3_c51_artifacts.py', '```']
     (OUT/'P3_C51_ABLATION_REPORT.md').write_text('\n'.join(report)+'\n',encoding='utf8')
     marker={'completed':True,'records':len(rows),'unique_method_scenarios':len({(r['method'],r['scenario_id']) for r in rows}),'methods':METHODS,'manifest_sha256':sha(MAN),'results_sha256':sha(RES),'errors':0}
