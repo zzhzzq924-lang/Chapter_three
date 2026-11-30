@@ -1,0 +1,14 @@
+coupling_label,method,n,mean_J,std_J,mean_runtime_seconds,feasible_rate,explicit_valid_rate,truncated_count,eligible_count,accepted_count,executed_count,fallback_count
+composite-coupled,A0_FULL,26,1.540000,2.567358,1.9477,1.000000,0.000000,0,21,21,10,11
+composite-coupled,A1_WO_GRAPH,26,2.141808,2.517404,1.3502,1.000000,0.000000,0,0,0,0,0
+composite-coupled,A2_WO_JOINT,26,2.141808,2.517404,0.8252,1.000000,0.000000,0,0,0,0,26
+composite-coupled,A3_WO_POLICY,26,1.540000,2.567358,1.9879,1.000000,0.000000,0,21,21,10,11
+composite-coupled,A4_WO_RESERVATION,26,2.141808,2.517404,1.6183,1.000000,0.000000,0,21,21,0,21
+composite-coupled,A5_WO_PPO,26,1.540000,2.567358,1.9376,1.000000,0.000000,0,21,20,10,10
+composite-independent,A0_FULL,124,2.180266,3.164786,2.5343,1.000000,0.000000,0,82,82,76,6
+composite-independent,A1_WO_GRAPH,124,3.770097,2.872904,2.3003,1.000000,0.000000,0,0,0,0,0
+composite-independent,A2_WO_JOINT,124,3.770097,2.872904,1.0593,1.000000,0.000000,0,0,0,0,124
+composite-independent,A3_WO_POLICY,124,2.180266,3.164786,2.4642,1.000000,0.000000,0,82,82,76,6
+composite-independent,A4_WO_RESERVATION,124,3.698065,2.907053,2.0834,1.000000,0.000000,0,81,81,8,73
+composite-independent,A5_WO_PPO,124,2.231081,3.184231,2.3719,1.000000,0.000000,0,81,81,75,6
+
