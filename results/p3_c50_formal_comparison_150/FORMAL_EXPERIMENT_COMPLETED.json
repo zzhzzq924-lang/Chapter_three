@@ -1,0 +1,16 @@
+{
+  "completed": true,
+  "manifest_sha256": "8380fd9570ad74098a3775fd3314e81f2a444fbbb401a3701808e99dc5920f94",
+  "dqn_selected_seed": 2,
+  "dqn_checkpoint_sha256": "f7a5e3adb3bc39215e4bccc4eb1ca0fa50e8fc8b56ceec2af27c24bab4b6390d",
+  "methods": [
+    "IG",
+    "RS_MBPT",
+    "Masked_DQN",
+    "GR_HM_PPO_C48_RP1"
+  ],
+  "scenario_count": 150,
+  "episode_count": 600,
+  "max_steps": 100,
+  "formal_results_sha256": "ae98d5ffe7242b7f5fef8c8e1a3da50a26d243d08709bf736de1f8614106dbfd"
+}
