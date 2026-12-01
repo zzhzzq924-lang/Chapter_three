@@ -30,13 +30,13 @@ def plot_training():
             w=5; sm=[sum(ys[max(0,i-w+1):i+1])/len(ys[max(0,i-w+1):i+1]) for i in range(len(ys))]
             ax.plot(xs,sm,color=color,lw=1.6,label='5次移动均值')
             ax.legend(['5-update moving mean'],frameon=False,fontsize=7,loc='best')
-        ax.set_title(title); ax.set_xlabel('PPO更新次数'); ax.set_ylabel(ylabel)
+            ax.set_title(title); ax.set_xlabel('PPO update')
     ppo_panel(axs[0,0],updates,reward,'#1f77b4','(a) PPO mean reward','Mean reward')
     ppo_panel(axs[0,1],updates,pol,'#d62728','(b) PPO policy loss','Policy loss')
     # Supervised log contains only four checkpoints (1/50/100/200); markers only
     # are used so the graphic does not imply unrecorded intermediate epochs.
     se=[x['epoch'] for x in sup]; sl=[x['loss'] for x in sup]
-    axs[1,0].scatter(se,sl,color='#2ca02c',s=32,zorder=3,label='真实检查点')
+    axs[1,0].scatter(se,sl,color='#2ca02c',s=32,zorder=3,label='recorded checkpoint')
     for x,y in zip(se,sl): axs[1,0].annotate(f'{x}',(x,y),xytext=(0,5),textcoords='offset points',ha='center',fontsize=7)
     axs[1,0].set_title('(c) supervised pre-training loss (recorded checkpoints)'); axs[1,0].set_xlabel('Supervised epoch'); axs[1,0].set_ylabel('Binary cross-entropy'); axs[1,0].legend(frameon=False,fontsize=7)
     ppo_panel(axs[1,1],updates,ent,'#9467bd','(d) policy entropy','Entropy')
