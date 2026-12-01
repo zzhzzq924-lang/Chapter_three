@@ -1,0 +1,58 @@
+{
+  "training": {
+    "supervised_points": 4,
+    "ppo_updates": 50,
+    "critic_curve": false,
+    "source": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c48_rp1_leak_free\\training_log.json"
+  },
+  "comparison": {
+    "source": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c50_formal_comparison_150\\PAPER_TABLE_4_7_MBPT_150.csv",
+    "overall": {
+      "RS": 3.4409,
+      "Masked_DQN": 4.673206666666666,
+      "IG": 3.48786,
+      "GR_HM_PPO": 0.2922466666666667
+    }
+  },
+  "gantt": {
+    "scenario_id": "p3c50_mk01_04_8913a8c9ca_MB_PT",
+    "method": "GR_HM_PPO_C48_RP1",
+    "event": {
+      "type": "composite_mb_pt",
+      "detect_time": 1.0,
+      "mb_event": {
+        "type": "machine_breakdown",
+        "machine_id": 2,
+        "start_time": 1,
+        "end_time": 7
+      },
+      "pt_event": {
+        "type": "processing_time_extension",
+        "source_operation_key": [
+          1,
+          1
+        ],
+        "machine_id": 3,
+        "detect_time": 1.0,
+        "planned_start_time": 0,
+        "planned_proc_time": 4,
+        "planned_end_time": 4,
+        "rho": 2.0,
+        "actual_proc_time": 8,
+        "actual_end_time": 8,
+        "overrun_duration": 4,
+        "start_time": 0,
+        "end_time": 8
+      },
+      "machine_id": 2,
+      "start_time": 1,
+      "end_time": 7
+    },
+    "J": 0.216,
+    "feasible": true,
+    "source_manifest": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c50_formal_comparison_150\\formal_manifest_150.json",
+    "source_results": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c50_formal_comparison_150\\formal_results_600.jsonl"
+  },
+  "experimental_version": "C50 formal MB+PT / C48-RP1",
+  "notes": "Figures are derived from frozen local records; no training or model modification performed."
+}
