@@ -120,19 +120,15 @@ def main() -> None:
     # A/B limits are computed from actual smoothed data to avoid clipping real trends.
     _, ys = plot_panel(axs[0, 0], data, "reward", "（a）PPO训练批次平均奖励", "训练批次平均奖励", 31,
                        padded_limits([data[s]["reward"] for s in SEEDS], 31, 0.498, 0.518))
-    draw_inset(axs[0, 0], x, ys, 31, 100, "奖励")
-    axs[0, 0].annotate("前期快速提升", xy=(58, 0.512), xytext=(135, 0.505),
-                       arrowprops=dict(arrowstyle="->", color="#444", lw=.8), fontsize=9, color="#333")
-    axs[0, 0].annotate("后期趋于稳定", xy=(720, 0.514), xytext=(560, 0.507),
-                       arrowprops=dict(arrowstyle="->", color="#444", lw=.8), fontsize=9, color="#333")
+    # RP5: remove the inset and arrow lines from panel A for a cleaner thesis layout.
+    axs[0, 0].text(0.04, 0.10, "前期快速提升，后期趋于稳定", transform=axs[0, 0].transAxes,
+                   fontsize=9, color="#444", bbox=dict(facecolor="white", alpha=.78, edgecolor="none"))
 
     _, ys = plot_panel(axs[0, 1], data, "loss", "（b）PPO策略损失", "Actor策略损失", 31,
                        padded_limits([data[s]["loss"] for s in SEEDS], 31, -0.1345, -0.1295))
-    draw_inset(axs[0, 1], x, ys, 31, 150, "损失")
-    axs[0, 1].annotate("前期快速调整", xy=(72, -0.132), xytext=(150, -0.1304),
-                       arrowprops=dict(arrowstyle="->", color="#444", lw=.8), fontsize=9, color="#333")
-    axs[0, 1].annotate("后期稳定波动", xy=(720, -0.1313), xytext=(540, -0.1333),
-                       arrowprops=dict(arrowstyle="->", color="#444", lw=.8), fontsize=9, color="#333")
+    # RP5: no inset in panel B; retain compact text-only annotation.
+    axs[0, 1].text(0.04, 0.10, "前期快速调整、后期稳定波动", transform=axs[0, 1].transAxes,
+                   fontsize=9, color="#444", bbox=dict(facecolor="white", alpha=.78, edgecolor="none"))
 
     # C: no recoverable full-resolution legacy series was found; use only current RP2 records.
     cys = [data[s]["sloss"] for s in SEEDS]
@@ -141,11 +137,26 @@ def main() -> None:
     cmean = np.mean([rolling(y, 21) for y in cys], axis=0)
     axs[1, 0].plot(sx, cmean, color=MEAN, lw=2.9)
     axs[1, 0].axvline(60, color="#777", ls="--", lw=.8)
-    axs[1, 0].axvline(160, color="#aaa", ls=":", lw=.8)
+    axs[1, 0].axvline(160, color="#555", ls="--", lw=1.0)
     axs[1, 0].text(63, .57, "前期快速下降", fontsize=8.5, color="#555")
-    axs[1, 0].text(112, .18, "中后期下降幅度减小", fontsize=8.5, color="#555")
-    axs[1, 0].annotate("真实记录约0.64 → 约0.12", xy=(178, float(cmean[-1])), xytext=(112, .27),
-                       arrowprops=dict(arrowstyle="->", color="#444", lw=.8), fontsize=8.7, color="#333")
+    axs[1, 0].text(163, .53, "160轮后：下降幅度减小，进入收敛观察段", fontsize=8.5, color="#555",
+                   bbox=dict(facecolor="white", alpha=.78, edgecolor="none"))
+    axs[1, 0].text(112, .18, "中后期下降趋缓", fontsize=8.5, color="#555")
+    axs[1, 0].text(112, .27, "真实记录约0.64 → 约0.12", fontsize=8.7, color="#333",
+                   bbox=dict(facecolor="white", alpha=.78, edgecolor="none"))
+    # A late-stage zoom makes the real post-160 decline visible without inventing points.
+    ci = inset_axes(axs[1, 0], width="34%", height="32%", loc="upper right", borderpad=1.0)
+    late = sx >= 140
+    for i, y in enumerate(cys):
+        cy = rolling(y, 21)
+        ci.plot(sx[late], cy[late], color=COLORS[i], lw=1.05)
+    ci.plot(sx[late], cmean[late], color=MEAN, lw=2.1)
+    ci.axvline(160, color="#555", ls="--", lw=.7)
+    ci.set_xlim(140, 200)
+    ci.set_title("160轮后局部", fontsize=7, pad=2)
+    ci.tick_params(labelsize=6)
+    ci.grid(True, alpha=.14)
+    ci.spines[["top", "right"]].set_visible(False)
     axs[1, 0].set_title("（c）监督预训练损失", fontsize=12, pad=8)
     axs[1, 0].set_xlabel("监督训练轮数")
     axs[1, 0].set_ylabel("二元交叉熵损失")
@@ -184,7 +195,7 @@ def main() -> None:
     (OUT / "figure_metadata.json").write_text(json.dumps(metadata, ensure_ascii=False, indent=2), encoding="utf-8")
     (OUT / "RP5_FINAL_FIGURES_REPORT.md").write_text(
         "# P3-C52-RP5训练曲线最终美化报告\n\n"
-        "A、B图仅进行了真实数据范围缩放、局部放大、透明度和注释布局优化。D图仅轻微调整。\n\n"
+        "A、B图去除了局部小图和直线箭头，并进行了真实数据范围缩放、透明度和注释布局优化。D图仅轻微调整。C图增加160轮后真实数据局部观察窗。\n\n"
         "已检索本地results、训练脚本、历史监督训练摘要及PR #26当前分支文件，未找到包含完整"
         "‘约160轮后趋稳’记录的旧版逐轮监督损失序列；仅发现旧版检查点摘要（1/50/100/200轮），"
         "不足以恢复完整曲线。因此C图严格使用当前RP2真实200轮数据，采用21轮平滑，并表述为"
