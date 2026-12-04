@@ -1,0 +1,25 @@
+{
+  "seeds": [
+    48481,
+    48482,
+    48483
+  ],
+  "supervised_records_per_seed": {
+    "48481": 200,
+    "48482": 200,
+    "48483": 200
+  },
+  "ppo_records_per_seed": {
+    "48481": 1000,
+    "48482": 1000,
+    "48483": 1000
+  },
+  "ppo_update_range": "1..1000",
+  "supervised_epoch_range": "1..200",
+  "ppo_smoothing_window": 31,
+  "supervised_smoothing_window": 11,
+  "missing_or_invalid_records": [],
+  "formal_test_accessed": false,
+  "reward_interpretation": "reward_mean is the training-batch reward computed from the logged proposal gains and sampled actions; it is not described as a fresh online environment rollout at every update.",
+  "heldout_validation_not_plotted_as_panel_c": "Panel (c) is supervised binary cross-entropy; heldout_validation.mean_J is retained only in ppo_metrics_raw.csv for traceability."
+}
