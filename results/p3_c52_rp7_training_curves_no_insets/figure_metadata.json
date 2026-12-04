@@ -1,0 +1,23 @@
+{
+  "source": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c52_rp2_training_curves",
+  "seeds": [
+    48481,
+    48482,
+    48483
+  ],
+  "insets": false,
+  "data_changed": false,
+  "training_changed": false,
+  "formal_test_accessed": false,
+  "reward_unique_values": {
+    "48481": 8,
+    "48482": 10,
+    "48483": 19
+  },
+  "reward_dominant_value_counts": {
+    "48481": 990,
+    "48482": 984,
+    "48483": 962
+  },
+  "legacy_supervised_curve_recovered": false
+}
