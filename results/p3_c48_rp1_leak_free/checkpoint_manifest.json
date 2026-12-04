@@ -1,0 +1,27 @@
+{
+  "checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c48_rp1_leak_free\\c48_rp1_masked_ppo.pt",
+  "sha256": "09e3a50426c848a0ad40cdefc517dd5e676ce903e375c835ce05899c56ad0152",
+  "features": [
+    "ig_reference_J",
+    "solver_proxy_J",
+    "solver_proxy_gain",
+    "solver_feasible",
+    "solver_status_positive",
+    "free_key_count",
+    "spec_count",
+    "coupled",
+    "mb_machine",
+    "pt_machine",
+    "pt_rho",
+    "mk",
+    "changed_count",
+    "machine_changes",
+    "start_shift",
+    "makespan_delta"
+  ],
+  "train_rows": 56,
+  "validation_rows": 14,
+  "train_families": 56,
+  "validation_families": 14,
+  "seed": 48481
+}

@@ -1,0 +1,15 @@
+test_1_all_candidates_scored_and_best_gain_selected (tests.test_p3_c42_rp2.C42RP2Tests.test_1_all_candidates_scored_and_best_gain_selected) ... ok
+test_2_ig_fallback_illegal_and_equivalent_filtered (tests.test_p3_c42_rp2.C42RP2Tests.test_2_ig_fallback_illegal_and_equivalent_filtered) ... ok
+test_3_noncontinuous_flat_roundtrip (tests.test_p3_c42_rp2.C42RP2Tests.test_3_noncontinuous_flat_roundtrip) ... ok
+test_4_real_losses_unknown_mask_gold_override_and_gradients (tests.test_p3_c42_rp2.C42RP2Tests.test_4_real_losses_unknown_mask_gold_override_and_gradients) ... ok
+test_5_family_split_no_leak_and_balancing (tests.test_p3_c42_rp2.C42RP2Tests.test_5_family_split_no_leak_and_balancing) ... ok
+test_6_stage_freezing_validation_and_best_metric (tests.test_p3_c42_rp2.C42RP2Tests.test_6_stage_freezing_validation_and_best_metric) ... ok
+test_7_real_gold_branch_and_prefix_protocol (tests.test_p3_c42_rp2.C42RP2Tests.test_7_real_gold_branch_and_prefix_protocol) ... ok
+test_8_checkpoint_strict_load_hash_and_identity (tests.test_p3_c42_rp2.C42RP2Tests.test_8_checkpoint_strict_load_hash_and_identity) ... ok
+test_9_real_training_state_smoke_all_legal_scored (tests.test_p3_c42_rp2.C42RP2Tests.test_9_real_training_state_smoke_all_legal_scored) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 5.944s
+
+OK
+

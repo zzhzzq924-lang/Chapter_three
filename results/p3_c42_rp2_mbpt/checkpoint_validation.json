@@ -1,0 +1,13 @@
+{
+  "checkpoint": "checkpoint_best.pt",
+  "file_sha256": "f60d3ebacbb47cf020a41171b8b5c5730dfc9c0a5f268ef06d7b695fe15f9dca",
+  "selector_state_dict_hash": "2f560571d67d6edaeee5e1f92635732b5e28313cf91d608b7369b7b0a5326619",
+  "source_actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd",
+  "selected_epoch": 10,
+  "strict_load_verified": true,
+  "decoded_base64_file_sha256_matches": true,
+  "inference_decision_consistency_verified": true,
+  "rp2_hash_differs_from_source_v2": true,
+  "formal_test_accessed": false
+}
+

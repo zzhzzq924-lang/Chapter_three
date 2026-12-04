@@ -1,0 +1,13 @@
+{
+  "source": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c52_rp1_extended_training\\training_proposals_source.jsonl",
+  "sha256": "a7a02d729461083464b860bfdabe45416bcee0f623b0aa6962de2bfc8008556c",
+  "formal_test_accessed": false,
+  "seeds": [
+    48481,
+    48482,
+    48483
+  ],
+  "supervised_epochs": 200,
+  "ppo_updates": 1000,
+  "validation_family_count": 14
+}

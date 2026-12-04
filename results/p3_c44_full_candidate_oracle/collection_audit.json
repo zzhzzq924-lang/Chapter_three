@@ -1,0 +1,18 @@
+{
+  "states": 227,
+  "candidate_rows": 304,
+  "states_mk07_td467_m2_d2_rho1.25_s20261149_MB_PT": 4,
+  "states_mk07_td467_m2_d2_rho1.5_s20261150_MB_PT": 4,
+  "states_mk07_td467_m2_d2_rho2_s20261151_MB_PT": 4,
+  "states_mk07_td467_m2_d4_rho1.25_s20261152_MB_PT": 4,
+  "states_mk08_td47_m1_d2_rho1.25_s20261153_MB_PT": 44,
+  "states_mk08_td47_m1_d2_rho1.5_s20261154_MB_PT": 44,
+  "states_mk08_td47_m1_d2_rho2_s20261155_MB_PT": 44,
+  "states_mk08_td47_m1_d4_rho1.25_s20261156_MB_PT": 44,
+  "states_mk07_td21_m1_d2_rho1.25_s20269510": 21,
+  "states_mk08_td2_m2_d2_rho1.25_s20279501": 14,
+  "unique_non_equivalent": 81,
+  "equivalent_rows": 223,
+  "plan_sha256": "ee60d711a0b36748a4d87ea3f7506cfa569e55c5af5c79605daf610d78154bc1",
+  "formal_test_accessed": false
+}

@@ -1,0 +1,10 @@
+{
+  "source": "D:\\�Ӻ��о���\\������\\������\\����\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c41_effective_learning\\same_state_value_tables.json",
+  "train_fraction": 0.8,
+  "family_count": 72,
+  "train_family_count": 57,
+  "positive_gain_count": 121,
+  "threshold_top10": 0.7393939393939394,
+  "threshold_top5": 0.7416466477396811,
+  "max_gain": 0.7750582750582751
+}

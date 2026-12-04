@@ -1,0 +1,28 @@
+{
+  "scenario_count": 76,
+  "methods": [
+    "C48"
+  ],
+  "rows": 152,
+  "expected": 76,
+  "summary": [
+    {
+      "method": "GR_HM_PPO_C48_RP1",
+      "n": 76,
+      "mean_J": 0.5166447368421053,
+      "feasible": 76,
+      "truncated": 0
+    },
+    {
+      "method": "IG",
+      "n": 76,
+      "mean_J": 2.4025526315789474,
+      "feasible": 76,
+      "truncated": 0
+    }
+  ],
+  "pending_baselines": [],
+  "checkpoint": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c48_rp1_leak_free\\c48_rp1_masked_ppo.pt",
+  "checkpoint_sha256": "09e3a50426c848a0ad40cdefc517dd5e676ce903e375c835ce05899c56ad0152",
+  "formal_test_accessed": true
+}

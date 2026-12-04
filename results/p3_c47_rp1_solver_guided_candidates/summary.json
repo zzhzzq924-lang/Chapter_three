@@ -1,0 +1,278 @@
+{
+  "train_only": true,
+  "formal_test_accessed": false,
+  "scenario_count": 24,
+  "positive_count": 2,
+  "status_counts": {
+    "NO_STRICT_IMPROVEMENT": 12,
+    "NO_CAUSAL_BLOCK": 3,
+    "POSITIVE": 2,
+    "INTERFACE_BLOCKED": 7
+  },
+  "rows": [
+    {
+      "scenario_id": "mk03_td135_m8_d4_rho1.25_s20261136_PT_only",
+      "base_instance": "mk03",
+      "status": "NO_STRICT_IMPROVEMENT",
+      "positive": false,
+      "J_IG": 0.371,
+      "J_candidate": null,
+      "free_count": 17,
+      "solver_status": "INFEASIBLE",
+      "solver_elapsed": 0.0050037999972119
+    },
+    {
+      "scenario_id": "mk03_td135_m8_d2_rho1.5_s20261134_PT_only",
+      "base_instance": "mk03",
+      "status": "NO_STRICT_IMPROVEMENT",
+      "positive": false,
+      "J_IG": 0.257,
+      "J_candidate": null,
+      "free_count": 12,
+      "solver_status": "INFEASIBLE",
+      "solver_elapsed": 0.006318200001260266
+    },
+    {
+      "scenario_id": "mk01_td10_m1_d2_rho2_s20261627",
+      "base_instance": null,
+      "status": "NO_CAUSAL_BLOCK",
+      "positive": false,
+      "J_IG": 0.003,
+      "J_candidate": null,
+      "free_count": 0,
+      "solver_status": null,
+      "solver_elapsed": null
+    },
+    {
+      "scenario_id": "mk02_td39_m1_d2_rho1.5_s20261130_MB_PT",
+      "base_instance": "mk02",
+      "status": "POSITIVE",
+      "positive": true,
+      "J_IG": 3.6759999999999997,
+      "J_candidate": 0.071,
+      "free_count": 37,
+      "solver_status": "OPTIMAL",
+      "solver_elapsed": 0.15457329999480862
+    },
+    {
+      "scenario_id": "mk06_td205_m1_d2_rho2_s20261147_MB_only",
+      "base_instance": null,
+      "status": "NO_CAUSAL_BLOCK",
+      "positive": false,
+      "J_IG": 0.0,
+      "J_candidate": null,
+      "free_count": 0,
+      "solver_status": null,
+      "solver_elapsed": null
+    },
+    {
+      "scenario_id": "mk02_td39_m1_d2_rho2_s20261131_PT_only",
+      "base_instance": "mk02",
+      "status": "NO_STRICT_IMPROVEMENT",
+      "positive": false,
+      "J_IG": 0.20700000000000002,
+      "J_candidate": null,
+      "free_count": 19,
+      "solver_status": "INFEASIBLE",
+      "solver_elapsed": 0.00276579999626847
+    },
+    {
+      "scenario_id": "mk01_td88_m1_d2_rho1.25_s20261125_PT_only",
+      "base_instance": "mk01",
+      "status": "NO_STRICT_IMPROVEMENT",
+      "positive": false,
+      "J_IG": 0.20700000000000002,
+      "J_candidate": null,
+      "free_count": 13,
+      "solver_status": "INFEASIBLE",
+      "solver_elapsed": 0.0023934999990160577
+    },
+    {
+      "scenario_id": "mk01_td10_m2_d2_rho1.5_s20261638",
+      "base_instance": "mk01",
+      "status": "INTERFACE_BLOCKED",
+      "positive": false,
+      "J_IG": 0.24200000000000002,
+      "J_candidate": 0.14200000000000002,
+      "free_count": 10,
+      "solver_status": "OPTIMAL",
+      "solver_elapsed": 0.03077589999884367
+    },
+    {
+      "scenario_id": "mk06_td205_m1_d2_rho1.5_s20261146_PT_only",
+      "base_instance": "mk06",
+      "status": "NO_STRICT_IMPROVEMENT",
+      "positive": false,
+      "J_IG": 1.826,
+      "J_candidate": null,
+      "free_count": 52,
+      "solver_status": "INFEASIBLE",
+      "solver_elapsed": 0.006938300000911113
+    },
+    {
+      "scenario_id": "mk04_td183_m4_d2_rho2_s20261139_PT_only",
+      "base_instance": "mk04",
+      "status": "NO_STRICT_IMPROVEMENT",
+      "positive": false,
+      "J_IG": 1.447,
+      "J_candidate": null,
+      "free_count": 26,
+      "solver_status": "INFEASIBLE",
+      "solver_elapsed": 0.003025300000444986
+    },
+    {
+      "scenario_id": "mk01_td88_m1_d2_rho1.5_s20261126_PT_only",
+      "base_instance": "mk01",
+      "status": "NO_STRICT_IMPROVEMENT",
+      "positive": false,
+      "J_IG": 0.154,
+      "J_candidate": null,
+      "free_count": 7,
+      "solver_status": "INFEASIBLE",
+      "solver_elapsed": 0.002838799999153707
+    },
+    {
+      "scenario_id": "mk01_td58_m3_d8_rho2_s20261624",
+      "base_instance": "mk01",
+      "status": "POSITIVE",
+      "positive": true,
+      "J_IG": 0.145,
+      "J_candidate": 0.088,
+      "free_count": 5,
+      "solver_status": "OPTIMAL",
+      "solver_elapsed": 0.025110399998084176
+    },
+    {
+      "scenario_id": "mk05_td455_m1_d4_rho1.25_s20261144_PT_only",
+      "base_instance": "mk05",
+      "status": "NO_STRICT_IMPROVEMENT",
+      "positive": false,
+      "J_IG": 1.6840000000000002,
+      "J_candidate": null,
+      "free_count": 14,
+      "solver_status": "INFEASIBLE",
+      "solver_elapsed": 0.0033551000014995225
+    },
+    {
+      "scenario_id": "mk06_td205_m1_d4_rho1.25_s20261148_PT_only",
+      "base_instance": "mk06",
+      "status": "NO_STRICT_IMPROVEMENT",
+      "positive": false,
+      "J_IG": 1.823,
+      "J_candidate": null,
+      "free_count": 52,
+      "solver_status": "INFEASIBLE",
+      "solver_elapsed": 0.0065011999977286905
+    },
+    {
+      "scenario_id": "mk01_td10_m1_d8_rho1.25_s20261634",
+      "base_instance": "mk01",
+      "status": "INTERFACE_BLOCKED",
+      "positive": false,
+      "J_IG": 1.645,
+      "J_candidate": 0.091,
+      "free_count": 48,
+      "solver_status": "OPTIMAL",
+      "solver_elapsed": 0.11857289999898057
+    },
+    {
+      "scenario_id": "mk01_td67_m2_d6_rho1.25_s20261607",
+      "base_instance": "mk01",
+      "status": "NO_STRICT_IMPROVEMENT",
+      "positive": false,
+      "J_IG": 0.055,
+      "J_candidate": 0.055,
+      "free_count": 3,
+      "solver_status": "OPTIMAL",
+      "solver_elapsed": 0.023959300000569783
+    },
+    {
+      "scenario_id": "mk05_td455_m1_d2_rho2_s20261143_PT_only",
+      "base_instance": "mk05",
+      "status": "NO_STRICT_IMPROVEMENT",
+      "positive": false,
+      "J_IG": 1.6960000000000002,
+      "J_candidate": null,
+      "free_count": 14,
+      "solver_status": "INFEASIBLE",
+      "solver_elapsed": 0.003446399998210836
+    },
+    {
+      "scenario_id": "mk01_td10_m2_d2_rho2_s20261639",
+      "base_instance": "mk01",
+      "status": "INTERFACE_BLOCKED",
+      "positive": false,
+      "J_IG": 0.24300000000000002,
+      "J_candidate": 0.14300000000000002,
+      "free_count": 10,
+      "solver_status": "OPTIMAL",
+      "solver_elapsed": 0.02657780000299681
+    },
+    {
+      "scenario_id": "mk01_td10_m1_d6_rho1.25_s20261631",
+      "base_instance": "mk01",
+      "status": "INTERFACE_BLOCKED",
+      "positive": false,
+      "J_IG": 0.14500000000000002,
+      "J_candidate": 0.087,
+      "free_count": 9,
+      "solver_status": "OPTIMAL",
+      "solver_elapsed": 0.024212500000430737
+    },
+    {
+      "scenario_id": "mk03_td135_m8_d2_rho1.25_s20261133_MB_PT",
+      "base_instance": "mk03",
+      "status": "INTERFACE_BLOCKED",
+      "positive": false,
+      "J_IG": 0.275,
+      "J_candidate": 0.135,
+      "free_count": 17,
+      "solver_status": "OPTIMAL",
+      "solver_elapsed": 0.08182010000018636
+    },
+    {
+      "scenario_id": "mk05_td455_m1_d2_rho1.25_s20261141_PT_only",
+      "base_instance": "mk05",
+      "status": "NO_STRICT_IMPROVEMENT",
+      "positive": false,
+      "J_IG": 1.6840000000000002,
+      "J_candidate": null,
+      "free_count": 14,
+      "solver_status": "INFEASIBLE",
+      "solver_elapsed": 0.0037063999989186414
+    },
+    {
+      "scenario_id": "mk01_td88_m1_d2_rho2_s20261127_MB_only",
+      "base_instance": null,
+      "status": "NO_CAUSAL_BLOCK",
+      "positive": false,
+      "J_IG": 0.0,
+      "J_candidate": null,
+      "free_count": 0,
+      "solver_status": null,
+      "solver_elapsed": null
+    },
+    {
+      "scenario_id": "mk01_td10_m1_d4_rho1.5_s20261629",
+      "base_instance": "mk01",
+      "status": "INTERFACE_BLOCKED",
+      "positive": false,
+      "J_IG": 0.114,
+      "J_candidate": 0.084,
+      "free_count": 9,
+      "solver_status": "OPTIMAL",
+      "solver_elapsed": 0.031587699995725416
+    },
+    {
+      "scenario_id": "mk01_td58_m3_d6_rho1.5_s20261620",
+      "base_instance": "mk01",
+      "status": "INTERFACE_BLOCKED",
+      "positive": false,
+      "J_IG": 2.4530000000000003,
+      "J_candidate": 0.028999999999999998,
+      "free_count": 22,
+      "solver_status": "OPTIMAL",
+      "solver_elapsed": 0.06423090000316733
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "manifest_sha256": "8380fd9570ad74098a3775fd3314e81f2a444fbbb401a3701808e99dc5920f94",
+  "c48_checkpoint_sha256": "09e3a50426c848a0ad40cdefc517dd5e676ce903e375c835ce05899c56ad0152",
+  "supervised_only_checkpoint_sha256": "2f3498433b523951b8827e85bb31c080e8380acee25cd8adfc3d5aa2b5884269",
+  "max_steps": 100,
+  "methods": [
+    "A0_FULL",
+    "A1_WO_GRAPH",
+    "A2_WO_JOINT",
+    "A3_WO_POLICY",
+    "A4_WO_RESERVATION",
+    "A5_WO_PPO"
+  ],
+  "records_sha256": "25808bc5977f397fa4100a767336ea2ed4f2d4ba317675bf13134db07886e900"
+}

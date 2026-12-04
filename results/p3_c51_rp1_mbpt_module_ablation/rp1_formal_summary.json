@@ -1,0 +1,9 @@
+{
+  "mode": "formal",
+  "scenario_count": 150,
+  "expected_records": 900,
+  "result_file": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c51_rp1_mbpt_module_ablation\\ablation_results_900.jsonl",
+  "ppo_sha256": "09e3a50426c848a0ad40cdefc517dd5e676ce903e375c835ce05899c56ad0152",
+  "supervised_sha256": "8e0bb99f96f546666179ded9157b1c0b273ed3d64ec2c732f363f88a17866feb",
+  "record_count": 900
+}

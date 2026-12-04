@@ -1,0 +1,22 @@
+{
+  "method_counts": {
+    "A2_WO_JOINT": 150,
+    "A3_WO_POLICY": 150,
+    "A0_FULL": 150,
+    "A1_WO_GRAPH": 150,
+    "A4_WO_RESERVATION": 150,
+    "A5_WO_PPO": 150
+  },
+  "plan_mask_counts": {
+    "0": 178,
+    "1": 722
+  },
+  "fallback_counts": {
+    "joint_disabled": 150,
+    "": 530,
+    "exact_semantic_move_unavailable": 75,
+    "exact_spec_unavailable": 135,
+    "invalid_plan": 10
+  },
+  "total": 900
+}

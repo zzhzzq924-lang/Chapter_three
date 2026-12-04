@@ -1,0 +1,66 @@
+{
+  "count": 10,
+  "records_parseable": true,
+  "files": [
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_PT",
+      "path": "results\\p3_c46_full_schedule_headroom\\per_scenario\\mk07_td467_m2_d2_rho1.25_s20261149_MB_PT.json",
+      "sha256": "f5437dae37d650a835a545c6c9cafce73b37708d1d399b569393f5ca8193fbd1",
+      "bytes": 79670
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_PT",
+      "path": "results\\p3_c46_full_schedule_headroom\\per_scenario\\mk07_td467_m2_d2_rho1.5_s20261150_MB_PT.json",
+      "sha256": "0d584326d607bb37f432044d7a20af826dcd23b1b0bfa3fc3617f50797c94fe8",
+      "bytes": 79666
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_PT",
+      "path": "results\\p3_c46_full_schedule_headroom\\per_scenario\\mk07_td467_m2_d2_rho2_s20261151_MB_PT.json",
+      "sha256": "521f63581dcc36f2cdbc21b8780ae2805b7635b63caa7d308c56082ed3feb585",
+      "bytes": 79664
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_PT",
+      "path": "results\\p3_c46_full_schedule_headroom\\per_scenario\\mk07_td467_m2_d4_rho1.25_s20261152_MB_PT.json",
+      "sha256": "de3764b68b83b6f8fbff4d70a8d30e8362574298f97dfa30a95ee7b21963738c",
+      "bytes": 79670
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_PT",
+      "path": "results\\p3_c46_full_schedule_headroom\\per_scenario\\mk08_td47_m1_d2_rho1.25_s20261153_MB_PT.json",
+      "sha256": "b72e13a15fc3ee257cc3e95fd4ccceb5782cf9f34b2c6dd91444e17ea45ae12d",
+      "bytes": 174800
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_PT",
+      "path": "results\\p3_c46_full_schedule_headroom\\per_scenario\\mk08_td47_m1_d2_rho1.5_s20261154_MB_PT.json",
+      "sha256": "959c11060228f986235ccdf52426dd94dbe6ebeff51c4db0bb33a2676858208d",
+      "bytes": 174802
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_PT",
+      "path": "results\\p3_c46_full_schedule_headroom\\per_scenario\\mk08_td47_m1_d2_rho2_s20261155_MB_PT.json",
+      "sha256": "49c028a1be354f999dff522a1dcced83db4582dd5463b8c7c8b4e77460edc0d8",
+      "bytes": 174804
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_PT",
+      "path": "results\\p3_c46_full_schedule_headroom\\per_scenario\\mk08_td47_m1_d4_rho1.25_s20261156_MB_PT.json",
+      "sha256": "29575908be322cf41b20597bd7de64a6afa6682eb2b5709a06e27dbb7bd99933",
+      "bytes": 174800
+    },
+    {
+      "scenario_id": "mk07_td21_m1_d2_rho1.25_s20269510",
+      "path": "results\\p3_c46_full_schedule_headroom\\per_scenario\\mk07_td21_m1_d2_rho1.25_s20269510.json",
+      "sha256": "b1b3d6a8deac366a32e1c95db49294d69a72c8e41061fcf6bd3bfc923ea6a280",
+      "bytes": 78610
+    },
+    {
+      "scenario_id": "mk08_td2_m2_d2_rho1.25_s20279501",
+      "path": "results\\p3_c46_full_schedule_headroom\\per_scenario\\mk08_td2_m2_d2_rho1.25_s20279501.json",
+      "sha256": "7b698f97dc53ddf3230f4468c7de1812e8b97e9c4c02b4802c9a2905aaea81f4",
+      "bytes": 170294
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd",
+  "family_seed": 735039,
+  "train_families": [
+    "mk01_td67_m2_d2_rho1.25_s20261601_MB_only",
+    "mk02_td39_m1_d2_rho1.25_s20261129",
+    "mk01_td10_m1_d2_rho1.25_s20261625",
+    "mk01_td10_m1_d2_rho1.5_s20261626",
+    "mk01_td10_m1_d2_rho2_s20261627",
+    "mk01_td10_m1_d4_rho1.5_s20261629",
+    "mk01_td10_m1_d4_rho2_s20261630",
+    "mk01_td10_m1_d6_rho2_s20261633",
+    "mk01_td10_m1_d8_rho1.25_s20261634",
+    "mk01_td10_m1_d8_rho2_s20261636",
+    "mk01_td10_m2_d2_rho1.5_s20261638",
+    "mk01_td10_m2_d4_rho1.25_s20261640"
+  ],
+  "validation_families": [
+    "mk01_td88_m1_d2_rho1.25_s20261125",
+    "mk01_td10_m1_d4_rho1.25_s20261628",
+    "mk01_td10_m1_d6_rho1.25_s20261631",
+    "mk01_td10_m1_d6_rho1.5_s20261632"
+  ],
+  "sample_count": 48,
+  "positive_normal_train_count": 2,
+  "counts_by_group_kind": {
+    "train": {
+      "COMPOSITE": 30,
+      "MB": 3,
+      "PT": 3
+    },
+    "validation": {
+      "COMPOSITE": 9,
+      "PT": 3
+    }
+  },
+  "threshold_status": "insufficient",
+  "selected_gate": "G1",
+  "epsilon": 1e-06
+}

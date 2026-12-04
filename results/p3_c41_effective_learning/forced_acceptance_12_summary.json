@@ -1,0 +1,35 @@
+{
+  "schema": "forced_acceptance_12_summary_v1",
+  "actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd",
+  "max_steps": 100,
+  "record_count": 36,
+  "eligible_count": 23,
+  "K0": 0,
+  "K5": 2,
+  "K10": 3,
+  "actual_forced_accept_count": {"F0": 0, "F5": 2, "F10": 2},
+  "all_scenarios": {
+    "F0": {"mean_J": 3.7940833333333335, "truncated": 2, "feasible": 12, "runtime_seconds": 288.4933290001354},
+    "F5": {"mean_J": 2.2136666666666667, "truncated": 0, "feasible": 12, "runtime_seconds": 133.76136680005584},
+    "F10": {"mean_J": 2.2136666666666667, "truncated": 0, "feasible": 12, "runtime_seconds": 134.2556408000528}
+  },
+  "original_six": {
+    "F0_mean_J": 2.856666666666667,
+    "F5_mean_J": 1.3223333333333334,
+    "F10_mean_J": 1.3223333333333334,
+    "F0_truncated": 1,
+    "F5_truncated": 0,
+    "F10_truncated": 0
+  },
+  "new_six": {
+    "F0_mean_J": 4.7315,
+    "F5_mean_J": 3.105,
+    "F10_mean_J": 3.105,
+    "F0_truncated": 1,
+    "F5_truncated": 0,
+    "F10_truncated": 0
+  },
+  "f10_unavailable_planned_action_count": 1,
+  "formal_test_accessed": false
+}
+

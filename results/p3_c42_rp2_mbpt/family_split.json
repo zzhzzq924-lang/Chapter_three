@@ -1,0 +1,46 @@
+{
+  "seed": 735,
+  "train_families": [
+    "mk01_td10_m1",
+    "mk01_td10_m2",
+    "mk01_td67_m2",
+    "mk01_td88_m1",
+    "mk02_td39_m1",
+    "mk03_td135_m8",
+    "mk04_td183_m4",
+    "mk05_td455_m1"
+  ],
+  "validation_families": [
+    "mk01_td58_m3",
+    "mk06_td205_m1"
+  ],
+  "intersection": [],
+  "unavoidable_single_family_instances": [
+    "mk02",
+    "mk03",
+    "mk04",
+    "mk05",
+    "mk06"
+  ],
+  "counts": {
+    "train": {
+      "states": 162,
+      "families": 8,
+      "by_mk": {
+        "mk01": 114,
+        "mk02": 12,
+        "mk03": 12,
+        "mk04": 12,
+        "mk05": 12
+      }
+    },
+    "validation": {
+      "states": 48,
+      "families": 2,
+      "by_mk": {
+        "mk01": 36,
+        "mk06": 12
+      }
+    }
+  }
+}

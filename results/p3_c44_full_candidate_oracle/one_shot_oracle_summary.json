@@ -1,0 +1,97 @@
+{
+  "scenarios": [
+    {
+      "scenario_id": "mk07_td21_m1_d2_rho1.25_s20269510",
+      "coupling_label": "composite-independent",
+      "ig_J": 2.1710000000000003,
+      "oracle_J": 0.332,
+      "delta_J": 1.8390000000000002,
+      "oracle_plan_key": "265403859e5f53d0c14ecf912331ef4f06ca91a24e432275fac0ed0a0c94fee9",
+      "interventions": 1
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 0.251,
+      "oracle_J": 0.30300000000000005,
+      "delta_J": -0.052000000000000046,
+      "oracle_plan_key": "770897d7c9ce6c7d1930922dab2229c914c4dccf5c2596f254f0c2dce7483e32",
+      "interventions": 0
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho1.5_s20261150_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 0.252,
+      "oracle_J": 0.30400000000000005,
+      "delta_J": -0.052000000000000046,
+      "oracle_plan_key": "eeea7d12eafb8f28287148cdbb0a1b8346fd10e4643066d6c83f3b778d538099",
+      "interventions": 0
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d2_rho2_s20261151_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 0.255,
+      "oracle_J": 0.30700000000000005,
+      "delta_J": -0.052000000000000046,
+      "oracle_plan_key": "146e6b5935249780faae304d2f588db1787dc2d7f4c7593840a728a123651ddb",
+      "interventions": 0
+    },
+    {
+      "scenario_id": "mk07_td467_m2_d4_rho1.25_s20261152_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 0.251,
+      "oracle_J": 0.30300000000000005,
+      "delta_J": -0.052000000000000046,
+      "oracle_plan_key": "ac8b72a6121a3fdd95e3097db14778656689df62c75ac69ef3f97a4b3875896c",
+      "interventions": 0
+    },
+    {
+      "scenario_id": "mk08_td2_m2_d2_rho1.25_s20279501",
+      "coupling_label": "composite-independent",
+      "ig_J": 5.142,
+      "oracle_J": 5.242000000000001,
+      "delta_J": -0.10000000000000053,
+      "oracle_plan_key": "295e37fd37cc22eb562edf1dc8b219678a70b077ad5927d2ad5ecccb2a669a1f",
+      "interventions": 0
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.25_s20261153_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 5.068,
+      "oracle_J": 5.177,
+      "delta_J": -0.10899999999999999,
+      "oracle_plan_key": "b922a375fda13f104f21536f5c9467fd34747260354326c41228cfc206803f22",
+      "interventions": 0
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho1.5_s20261154_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 6.507,
+      "oracle_J": 6.613999999999999,
+      "delta_J": -0.10699999999999932,
+      "oracle_plan_key": "96b458e5cb7f2356e8e2ea0718423b673e77fb89081c5db6183101a72858360f",
+      "interventions": 0
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d2_rho2_s20261155_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 9.385,
+      "oracle_J": 9.488,
+      "delta_J": -0.10299999999999976,
+      "oracle_plan_key": "24eb1bce956ea1cd8f0560f49e3b7146568bf5bf0464e9cd1d0e4e6d0cfba990",
+      "interventions": 0
+    },
+    {
+      "scenario_id": "mk08_td47_m1_d4_rho1.25_s20261156_MB_PT",
+      "coupling_label": "composite-coupled",
+      "ig_J": 5.068,
+      "oracle_J": 5.177,
+      "delta_J": -0.10899999999999999,
+      "oracle_plan_key": "3cf9c5b68392800ec47a7bdc3277d9e83bece24f47f4492e03c188cd6334f16d",
+      "interventions": 0
+    }
+  ],
+  "mean_ig": 3.435,
+  "mean_oracle": 3.3247,
+  "formal_test_accessed": false
+}

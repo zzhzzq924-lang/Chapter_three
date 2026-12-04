@@ -1,0 +1,41 @@
+{
+  "records": 50,
+  "methods": {
+    "IG": {
+      "count": 10,
+      "mean_J": 3.435,
+      "feasible": 10,
+      "truncated": 0,
+      "mean_runtime": 3.7251665100004177
+    },
+    "V2_original": {
+      "count": 10,
+      "mean_J": 6.8812,
+      "feasible": 10,
+      "truncated": 0,
+      "mean_runtime": 4.17644672000024
+    },
+    "D0": {
+      "count": 10,
+      "mean_J": 6.909999999999999,
+      "feasible": 10,
+      "truncated": 0,
+      "mean_runtime": 12.606155219999891
+    },
+    "D1": {
+      "count": 10,
+      "mean_J": 13.6371,
+      "feasible": 10,
+      "truncated": 0,
+      "mean_runtime": 12.594079579999562
+    },
+    "D2": {
+      "count": 10,
+      "mean_J": 3.435,
+      "feasible": 10,
+      "truncated": 0,
+      "mean_runtime": 12.751638669999739
+    }
+  },
+  "formal_test_accessed": false
+}

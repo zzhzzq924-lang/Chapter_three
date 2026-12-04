@@ -1,0 +1,70 @@
+[
+  {
+    "stage": "supervised",
+    "epoch": 1,
+    "loss": 0.7013275623321533,
+    "grad_norm": 0.295318603515625,
+    "train_acc": 0.5909090638160706,
+    "val_acc": 0.0
+  },
+  {
+    "stage": "supervised",
+    "epoch": 25,
+    "loss": 0.5925055742263794,
+    "grad_norm": 0.25483477115631104,
+    "train_acc": 0.9545454382896423,
+    "val_acc": 1.0
+  },
+  {
+    "stage": "supervised",
+    "epoch": 50,
+    "loss": 0.4784764051437378,
+    "grad_norm": 0.2708215117454529,
+    "train_acc": 1.0,
+    "val_acc": 1.0
+  },
+  {
+    "stage": "supervised",
+    "epoch": 100,
+    "loss": 0.25037068128585815,
+    "grad_norm": 0.21740758419036865,
+    "train_acc": 1.0,
+    "val_acc": 1.0
+  },
+  {
+    "stage": "supervised",
+    "epoch": 200,
+    "loss": 0.06904960423707962,
+    "grad_norm": 0.08533555269241333,
+    "train_acc": 1.0,
+    "val_acc": 1.0
+  },
+  {
+    "stage": "ppo",
+    "epoch": 1,
+    "loss": 0.05424511060118675,
+    "grad_norm": 0.22265879809856415,
+    "mean_sample_reward": 0.2895
+  },
+  {
+    "stage": "ppo",
+    "epoch": 10,
+    "loss": 0.02244795858860016,
+    "grad_norm": 0.10073477029800415,
+    "mean_sample_reward": 0.28495454545454546
+  },
+  {
+    "stage": "ppo",
+    "epoch": 25,
+    "loss": 0.003884808160364628,
+    "grad_norm": 0.017948301509022713,
+    "mean_sample_reward": 0.2895
+  },
+  {
+    "stage": "ppo",
+    "epoch": 50,
+    "loss": 0.001449704053811729,
+    "grad_norm": 0.006654763128608465,
+    "mean_sample_reward": 0.2895
+  }
+]

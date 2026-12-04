@@ -1,0 +1,11 @@
+{
+  "planned": 720,
+  "attempted": 720,
+  "comparable": 720,
+  "positive": 183,
+  "negative": 537,
+  "equal": 0,
+  "remaining": 0,
+  "plan_sha256": "a85d8f10742e3e2ec3ed25e675e3504304a9d6a3afac0cc3aa966ea6ac36fe3c",
+  "formal_test_accessed": false
+}

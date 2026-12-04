@@ -1,0 +1,63 @@
+[
+  {
+    "model": "V2_corrected",
+    "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_MB_only",
+    "scenario_mode": "",
+    "J": 8.406,
+    "feasible": true,
+    "truncated": false,
+    "steps": 4,
+    "runtime_seconds": 0.1119413000124041,
+    "interventions": 4,
+    "actions": [
+      {
+        "step": 0,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 2,
+        "ig": 0
+      },
+      {
+        "step": 1,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 1,
+        "ig": 0
+      },
+      {
+        "step": 2,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 2,
+        "ig": 0
+      },
+      {
+        "step": 3,
+        "operator": "LOCAL_REINSERT",
+        "candidate": 0,
+        "flat": 1,
+        "ig": 0
+      }
+    ]
+  },
+  {
+    "model": "V2_corrected",
+    "scenario_id": "mk07_td467_m2_d2_rho1.25_s20261149_PT_only",
+    "scenario_mode": "",
+    "J": 0.002,
+    "feasible": true,
+    "truncated": false,
+    "steps": 1,
+    "runtime_seconds": 0.0705696000077296,
+    "interventions": 0,
+    "actions": [
+      {
+        "step": 0,
+        "operator": "STOP",
+        "candidate": 0,
+        "flat": 0,
+        "ig": 0
+      }
+    ]
+  }
+]

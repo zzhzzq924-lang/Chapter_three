@@ -1,0 +1,217 @@
+{
+  "source_actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd",
+  "selector_state_dict_hash": "2f560571d67d6edaeee5e1f92635732b5e28313cf91d608b7369b7b0a5326619",
+  "selected_epoch": 10,
+  "selection_score": [
+    -0.20226709910487176,
+    0.6
+  ],
+  "runtime_states": 210,
+  "train_states": 162,
+  "validation_states": 48,
+  "frozen_before_hash": "468b87c71a31bb831e21f98718849e0ff8270afb0f6a17cf13641601f21b159b",
+  "frozen_after_hash": "468b87c71a31bb831e21f98718849e0ff8270afb0f6a17cf13641601f21b159b",
+  "frozen_unchanged": true,
+  "trainable_final": [
+    "base.operator_scorer.0.weight",
+    "base.operator_scorer.0.bias",
+    "base.operator_scorer.2.weight",
+    "base.operator_scorer.2.bias",
+    "base.candidate_scorer.0.weight",
+    "base.candidate_scorer.0.bias",
+    "base.candidate_scorer.2.weight",
+    "base.candidate_scorer.2.bias",
+    "base.operator_candidate_encoder.0.weight",
+    "base.operator_candidate_encoder.0.bias",
+    "base.operator_candidate_encoder.2.weight",
+    "base.operator_candidate_encoder.2.bias",
+    "base.operator_residual_head.0.weight",
+    "base.operator_residual_head.0.bias",
+    "base.operator_residual_head.2.weight",
+    "base.operator_residual_head.2.bias",
+    "gain_head.0.weight",
+    "gain_head.0.bias",
+    "gain_head.2.weight",
+    "gain_head.2.bias"
+  ],
+  "stage_audits": [
+    {
+      "stage": 1,
+      "trainable_parameters": [
+        "base.candidate_scorer.0.weight",
+        "base.candidate_scorer.0.bias",
+        "base.candidate_scorer.2.weight",
+        "base.candidate_scorer.2.bias",
+        "gain_head.0.weight",
+        "gain_head.0.bias",
+        "gain_head.2.weight",
+        "gain_head.2.bias"
+      ],
+      "optimizer_steps": 48,
+      "parameter_delta_max": {
+        "base.global_encoder.0.weight": 0.0,
+        "base.global_encoder.0.bias": 0.0,
+        "base.global_encoder.2.weight": 0.0,
+        "base.global_encoder.2.bias": 0.0,
+        "base.operator_scorer.0.weight": 0.0,
+        "base.operator_scorer.0.bias": 0.0,
+        "base.operator_scorer.2.weight": 0.0,
+        "base.operator_scorer.2.bias": 0.0,
+        "base.candidate_scorer.0.weight": 0.004233088344335556,
+        "base.candidate_scorer.0.bias": 0.001823892816901207,
+        "base.candidate_scorer.2.weight": 0.0039014816284179688,
+        "base.candidate_scorer.2.bias": 4.053860902786255e-05,
+        "base.value_head.0.weight": 0.0,
+        "base.value_head.0.bias": 0.0,
+        "base.value_head.2.weight": 0.0,
+        "base.value_head.2.bias": 0.0,
+        "base.gate_scorer.0.weight": 0.0,
+        "base.gate_scorer.0.bias": 0.0,
+        "base.gate_scorer.2.weight": 0.0,
+        "base.gate_scorer.2.bias": 0.0,
+        "base.operator_candidate_encoder.0.weight": 0.0,
+        "base.operator_candidate_encoder.0.bias": 0.0,
+        "base.operator_candidate_encoder.2.weight": 0.0,
+        "base.operator_candidate_encoder.2.bias": 0.0,
+        "base.operator_residual_head.0.weight": 0.0,
+        "base.operator_residual_head.0.bias": 0.0,
+        "base.operator_residual_head.2.weight": 0.0,
+        "base.operator_residual_head.2.bias": 0.0,
+        "gain_head.0.weight": 0.004215233027935028,
+        "gain_head.0.bias": 0.0029707178473472595,
+        "gain_head.2.weight": 0.003616640344262123,
+        "gain_head.2.bias": 0.0015068203210830688
+      }
+    },
+    {
+      "stage": 2,
+      "trainable_parameters": [
+        "base.operator_scorer.0.weight",
+        "base.operator_scorer.0.bias",
+        "base.operator_scorer.2.weight",
+        "base.operator_scorer.2.bias",
+        "base.candidate_scorer.0.weight",
+        "base.candidate_scorer.0.bias",
+        "base.candidate_scorer.2.weight",
+        "base.candidate_scorer.2.bias",
+        "base.operator_candidate_encoder.0.weight",
+        "base.operator_candidate_encoder.0.bias",
+        "base.operator_candidate_encoder.2.weight",
+        "base.operator_candidate_encoder.2.bias",
+        "base.operator_residual_head.0.weight",
+        "base.operator_residual_head.0.bias",
+        "base.operator_residual_head.2.weight",
+        "base.operator_residual_head.2.bias",
+        "gain_head.0.weight",
+        "gain_head.0.bias",
+        "gain_head.2.weight",
+        "gain_head.2.bias"
+      ],
+      "optimizer_steps": 29,
+      "parameter_delta_max": {
+        "base.global_encoder.0.weight": 0.0,
+        "base.global_encoder.0.bias": 0.0,
+        "base.global_encoder.2.weight": 0.0,
+        "base.global_encoder.2.bias": 0.0,
+        "base.operator_scorer.0.weight": 0.0026065483689308167,
+        "base.operator_scorer.0.bias": 0.002510577440261841,
+        "base.operator_scorer.2.weight": 0.0024359598755836487,
+        "base.operator_scorer.2.bias": 0.0005262196063995361,
+        "base.candidate_scorer.0.weight": 0.0026793405413627625,
+        "base.candidate_scorer.0.bias": 0.0014002658426761627,
+        "base.candidate_scorer.2.weight": 0.0026768743991851807,
+        "base.candidate_scorer.2.bias": 3.388151526451111e-05,
+        "base.value_head.0.weight": 0.0,
+        "base.value_head.0.bias": 0.0,
+        "base.value_head.2.weight": 0.0,
+        "base.value_head.2.bias": 0.0,
+        "base.gate_scorer.0.weight": 0.0,
+        "base.gate_scorer.0.bias": 0.0,
+        "base.gate_scorer.2.weight": 0.0,
+        "base.gate_scorer.2.bias": 0.0,
+        "base.operator_candidate_encoder.0.weight": 0.0026602745056152344,
+        "base.operator_candidate_encoder.0.bias": 0.0025542788207530975,
+        "base.operator_candidate_encoder.2.weight": 0.0025772880762815475,
+        "base.operator_candidate_encoder.2.bias": 0.0025361143052577972,
+        "base.operator_residual_head.0.weight": 0.0027228444814682007,
+        "base.operator_residual_head.0.bias": 0.0025460515171289444,
+        "base.operator_residual_head.2.weight": 0.0023291558027267456,
+        "base.operator_residual_head.2.bias": 0.0005262363119982183,
+        "gain_head.0.weight": 0.0026559061370790005,
+        "gain_head.0.bias": 0.002010086551308632,
+        "gain_head.2.weight": 0.001969367265701294,
+        "gain_head.2.bias": 0.0004888847470283508
+      }
+    }
+  ],
+  "final_validation": {
+    "candidate_micro": {
+      "count": 100,
+      "gain_mae": 0.4667250000730084,
+      "positive_precision": 0.5636363636363636,
+      "positive_recall": 0.6595744680851063
+    },
+    "gold": {
+      "count": 16,
+      "gain_mae": 0.32177955387066737,
+      "positive_precision": 0.5,
+      "positive_recall": 0.6
+    },
+    "proxy": {
+      "count": 84,
+      "gain_mae": 0.49433365649250194,
+      "positive_precision": 0.5813953488372093,
+      "positive_recall": 0.6756756756756757
+    },
+    "state_micro": {
+      "count": 48,
+      "mean_regret": 0.20226709910487176,
+      "best_action_accuracy": 0.3541666666666667,
+      "ig_correct_retention": 0.43478260869565216,
+      "known_positive_missed_as_ig": 4,
+      "operator_accuracy": 0.68,
+      "candidate_accuracy": 0.28
+    },
+    "macro_by_mk": {
+      "mk01": {
+        "count": 36,
+        "mean_regret": 0.2008381214458551,
+        "best_action_accuracy": 0.4444444444444444,
+        "ig_correct_retention": 0.47619047619047616,
+        "known_positive_missed_as_ig": 2,
+        "operator_accuracy": 0.6,
+        "candidate_accuracy": 0.4
+      },
+      "mk06": {
+        "count": 12,
+        "mean_regret": 0.2065540320819218,
+        "best_action_accuracy": 0.08333333333333333,
+        "ig_correct_retention": 0.0,
+        "known_positive_missed_as_ig": 2,
+        "operator_accuracy": 0.8,
+        "candidate_accuracy": 0.1
+      }
+    },
+    "macro_by_parent": {
+      "mk01_td58_m3": {
+        "count": 36,
+        "mean_regret": 0.2008381214458551,
+        "best_action_accuracy": 0.4444444444444444,
+        "ig_correct_retention": 0.47619047619047616,
+        "known_positive_missed_as_ig": 2,
+        "operator_accuracy": 0.6,
+        "candidate_accuracy": 0.4
+      },
+      "mk06_td205_m1": {
+        "count": 12,
+        "mean_regret": 0.2065540320819218,
+        "best_action_accuracy": 0.08333333333333333,
+        "ig_correct_retention": 0.0,
+        "known_positive_missed_as_ig": 2,
+        "operator_accuracy": 0.8,
+        "candidate_accuracy": 0.1
+      }
+    }
+  },
+  "formal_test_accessed": false
+}

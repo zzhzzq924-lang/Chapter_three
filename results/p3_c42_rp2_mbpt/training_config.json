@@ -1,0 +1,22 @@
+{
+  "seed": 735,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "stage1_epochs": 8,
+  "stage2_epochs": 12,
+  "patience": 3,
+  "tau": 1.0,
+  "loss_weights": {
+    "list": 1.0,
+    "gain": 0.5,
+    "sign": 0.25,
+    "operator": 0.5,
+    "candidate": 0.5
+  },
+  "label_weights": {
+    "gold": 1.0,
+    "proxy": 0.25
+  },
+  "epsilon": 1e-06,
+  "best_metric": "gold_selection_regret_then_beneficial_recall"
+}

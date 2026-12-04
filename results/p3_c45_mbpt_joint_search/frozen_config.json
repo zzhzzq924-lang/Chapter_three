@@ -1,0 +1,11 @@
+{
+  "protocol": "C45|joint-plan-search|100|IG-continuation-v1",
+  "max_env_steps": 100,
+  "max_first_moves": 6,
+  "max_plans_per_state": 20,
+  "max_related_operations": 6,
+  "feature_flag": "C45_JOINT_MBPT",
+  "formal_scenarios": 10,
+  "formal_test_accessed": false
+}
+

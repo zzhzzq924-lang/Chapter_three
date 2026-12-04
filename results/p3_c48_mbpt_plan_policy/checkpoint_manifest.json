@@ -1,0 +1,7 @@
+{
+  "path": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c48_mbpt_plan_policy\\c48_plan_policy.pt",
+  "sha256": "8ab0053f0eceb2000c3b2407eea647492590ab5cb893cfbb9d45ba08ea987a58",
+  "train_rows": 22,
+  "val_rows": 2,
+  "seed": 4848
+}

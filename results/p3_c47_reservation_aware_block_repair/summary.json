@@ -1,0 +1,20 @@
+{
+  "records": 20,
+  "formal_test_accessed": false,
+  "methods": {
+    "IG": {
+      "count": 10,
+      "mean_J": 3.435,
+      "feasible": 10,
+      "truncated": 0,
+      "mean_runtime": 3.747495140000683
+    },
+    "C47_BLOCK": {
+      "count": 10,
+      "mean_J": 3.435,
+      "feasible": 10,
+      "truncated": 0,
+      "mean_runtime": 3.79733497000052
+    }
+  }
+}

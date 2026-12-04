@@ -1,0 +1,44 @@
+{
+  "checkpoint_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd",
+  "max_steps": 80,
+  "records": 78,
+  "epsilon": 1e-06,
+  "by_model": {
+    "IG": {
+      "n": 26,
+      "mean_J": 3.349153846153846,
+      "explicit_done": 22,
+      "truncated": 4,
+      "feasible": 26,
+      "proposals": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "mean_runtime_seconds": 5.807443392310793,
+      "mean_gate_seconds": 0.0
+    },
+    "actor_only": {
+      "n": 26,
+      "mean_J": 4.177807692307692,
+      "explicit_done": 26,
+      "truncated": 0,
+      "feasible": 26,
+      "proposals": 439,
+      "accepted": 0,
+      "rejected": 439,
+      "mean_runtime_seconds": 3.4665769615385216,
+      "mean_gate_seconds": 0.0
+    },
+    "gated": {
+      "n": 26,
+      "mean_J": 3.349153846153846,
+      "explicit_done": 22,
+      "truncated": 4,
+      "feasible": 26,
+      "proposals": 735,
+      "accepted": 0,
+      "rejected": 735,
+      "mean_runtime_seconds": 338.01974370384636,
+      "mean_gate_seconds": 332.24749699615325
+    }
+  }
+}

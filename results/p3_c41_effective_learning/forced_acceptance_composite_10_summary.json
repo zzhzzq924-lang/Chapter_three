@@ -1,0 +1,21 @@
+{
+  "schema": "forced_acceptance_composite_only_v1",
+  "actor_hash": "9c7d52d7f603e6d0e25b2a87a4e07569810330c63cbcb3a4a0ea88b9d38424fd",
+  "max_steps": 100,
+  "composite_scene_count": 10,
+  "record_count": 30,
+  "eligible_count": 9,
+  "K0": 0,
+  "K5": 1,
+  "K10": 1,
+  "actual_forced_accept_count": {"F0": 0, "F5": 1, "F10": 1},
+  "all_composite": {
+    "F0": {"mean_J": 3.435, "coupled_mean_J": 3.379625, "independent_mean_J": 3.6565, "truncated": 0, "feasible": 10, "runtime_seconds": 124.9481413},
+    "F5": {"mean_J": 3.4453, "coupled_mean_J": 3.3925, "independent_mean_J": 3.6565, "truncated": 0, "feasible": 10, "runtime_seconds": 125.0342936},
+    "F10": {"mean_J": 3.4453, "coupled_mean_J": 3.3925, "independent_mean_J": 3.6565, "truncated": 0, "feasible": 10, "runtime_seconds": 125.9103186}
+  },
+  "additional_composite_scenes_added": 0,
+  "reason_not_12": "The fixed MK07-MK08 development manifest contains exactly 8 coupled and 2 independent MB+PT scenes; no additional physically validated MB+PT scenes were available without generating new data outside this evaluation.",
+  "formal_test_accessed": false
+}
+
