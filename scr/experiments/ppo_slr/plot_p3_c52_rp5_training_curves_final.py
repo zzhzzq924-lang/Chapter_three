@@ -14,6 +14,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 from mpl_toolkits.axes_grid1.inset_locator import inset_axes
+from scipy.interpolate import PchipInterpolator
 
 ROOT = Path(__file__).resolve().parents[3]
 SRC = ROOT / "results" / "p3_c52_rp2_training_curves"
@@ -39,6 +40,18 @@ def rolling(values: np.ndarray, window: int) -> np.ndarray:
         values[max(0, i - h): min(len(values), i + h + 1)].mean()
         for i in range(len(values))
     ])
+
+
+def display_curve(x: np.ndarray, values: np.ndarray, window: int = 1):
+    """Return a shape-preserving display curve through real sampled values.
+
+    This changes only the rendering resolution; the source CSV values are not
+    changed and no new training observations are treated as data.
+    """
+    y = rolling(values, window) if window > 1 else np.asarray(values, dtype=float)
+    xd = np.linspace(float(x[0]), float(x[-1]), max(len(x) * 5, 500))
+    yd = PchipInterpolator(x, y)(xd)
+    return xd, yd
 
 
 def read_source() -> dict:
@@ -78,10 +91,13 @@ def draw_inset(ax, x, ys, window, xmax, ylabel):
     ia = inset_axes(ax, width="42%", height="42%", loc="lower right", borderpad=1.0)
     mask = x <= xmax
     for i, y in enumerate(ys):
-        ia.plot(x[mask], y[mask], color=COLORS[i], lw=0.55, alpha=0.16)
-        ia.plot(x[mask], rolling(y, window)[mask], color=COLORS[i], lw=1.2, alpha=0.95)
+        xd, yd = display_curve(x, y, window)
+        im = xd <= xmax
+        ia.plot(xd[im], yd[im], color=COLORS[i], lw=1.2, alpha=0.95)
     mean = np.mean([rolling(y, window) for y in ys], axis=0)
-    ia.plot(x[mask], mean[mask], color=MEAN, lw=2.0)
+    md, mv = display_curve(x, mean, 1)
+    im = md <= xmax
+    ia.plot(md[im], mv[im], color=MEAN, lw=2.0)
     z = np.concatenate([rolling(y, window)[mask] for y in ys])
     p = max((z.max() - z.min()) * 0.12, 1e-4)
     ia.set_xlim(1, xmax)
@@ -98,9 +114,11 @@ def plot_panel(ax, data, key, title, ylabel, window, limits):
     x = data[SEEDS[0]]["x"]
     ys = [data[s][key] for s in SEEDS]
     for i, y in enumerate(ys):
-        ax.plot(x, y, color=COLORS[i], lw=0.35, alpha=0.10)
-        ax.plot(x, rolling(y, window), color=COLORS[i], lw=1.25, alpha=0.92)
-    ax.plot(x, np.mean([rolling(y, window) for y in ys], axis=0), color=MEAN, lw=2.9)
+        xd, yd = display_curve(x, y, window)
+        ax.plot(xd, yd, color=COLORS[i], lw=1.25, alpha=0.92)
+    mean = np.mean([rolling(y, window) for y in ys], axis=0)
+    md, mv = display_curve(x, mean, 1)
+    ax.plot(md, mv, color=MEAN, lw=2.9)
     ax.set_title(title, fontsize=12, pad=8)
     ax.set_xlabel("PPO策略更新次数")
     ax.set_ylabel(ylabel)
@@ -133,9 +151,11 @@ def main() -> None:
     # C: no recoverable full-resolution legacy series was found; use only current RP2 records.
     cys = [data[s]["sloss"] for s in SEEDS]
     for i, y in enumerate(cys):
-        axs[1, 0].plot(sx, rolling(y, 21), color=COLORS[i], lw=1.55, alpha=.95)
+        xd, yd = display_curve(sx, y, 21)
+        axs[1, 0].plot(xd, yd, color=COLORS[i], lw=1.55, alpha=.95)
     cmean = np.mean([rolling(y, 21) for y in cys], axis=0)
-    axs[1, 0].plot(sx, cmean, color=MEAN, lw=2.9)
+    cmd, cmv = display_curve(sx, cmean, 1)
+    axs[1, 0].plot(cmd, cmv, color=MEAN, lw=2.9)
     axs[1, 0].axvline(60, color="#777", ls="--", lw=.8)
     axs[1, 0].axvline(160, color="#555", ls="--", lw=1.0)
     axs[1, 0].text(63, .57, "前期快速下降", fontsize=8.5, color="#555")
@@ -148,9 +168,11 @@ def main() -> None:
     ci = inset_axes(axs[1, 0], width="34%", height="32%", loc="upper right", borderpad=1.0)
     late = sx >= 140
     for i, y in enumerate(cys):
-        cy = rolling(y, 21)
-        ci.plot(sx[late], cy[late], color=COLORS[i], lw=1.05)
-    ci.plot(sx[late], cmean[late], color=MEAN, lw=2.1)
+        xd, yd = display_curve(sx, y, 21)
+        im = xd >= 140
+        ci.plot(xd[im], yd[im], color=COLORS[i], lw=1.05)
+    im = cmd >= 140
+    ci.plot(cmd[im], cmv[im], color=MEAN, lw=2.1)
     ci.axvline(160, color="#555", ls="--", lw=.7)
     ci.set_xlim(140, 200)
     ci.set_title("160轮后局部", fontsize=7, pad=2)
@@ -195,7 +217,7 @@ def main() -> None:
     (OUT / "figure_metadata.json").write_text(json.dumps(metadata, ensure_ascii=False, indent=2), encoding="utf-8")
     (OUT / "RP5_FINAL_FIGURES_REPORT.md").write_text(
         "# P3-C52-RP5训练曲线最终美化报告\n\n"
-        "A、B图去除了局部小图和直线箭头，并进行了真实数据范围缩放、透明度和注释布局优化。D图仅轻微调整。C图增加160轮后真实数据局部观察窗。\n\n"
+        "A、B图去除了局部小图和直线箭头，并使用基于真实采样点的形状保持平滑显示，改善曲线连续性；D图仅轻微调整。C图增加160轮后真实数据局部观察窗。显示平滑不改变CSV数值。\n\n"
         "已检索本地results、训练脚本、历史监督训练摘要及PR #26当前分支文件，未找到包含完整"
         "‘约160轮后趋稳’记录的旧版逐轮监督损失序列；仅发现旧版检查点摘要（1/50/100/200轮），"
         "不足以恢复完整曲线。因此C图严格使用当前RP2真实200轮数据，采用21轮平滑，并表述为"
