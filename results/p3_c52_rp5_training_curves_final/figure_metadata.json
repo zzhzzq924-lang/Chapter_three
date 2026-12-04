@@ -1,0 +1,30 @@
+{
+  "source": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c52_rp2_training_curves",
+  "seeds": [
+    48481,
+    48482,
+    48483
+  ],
+  "ppo_records_per_seed": {
+    "48481": 1000,
+    "48482": 1000,
+    "48483": 1000
+  },
+  "supervised_records_per_seed": {
+    "48481": 200,
+    "48482": 200,
+    "48483": 200
+  },
+  "ppo_smoothing_window": 31,
+  "supervised_smoothing_window": 21,
+  "entropy_smoothing_window": 81,
+  "legacy_supervised_curve_recovered": false,
+  "legacy_search_scope": [
+    "local results",
+    "local scripts",
+    "PR #26 branch files"
+  ],
+  "data_changed": false,
+  "training_changed": false,
+  "formal_test_accessed": false
+}
