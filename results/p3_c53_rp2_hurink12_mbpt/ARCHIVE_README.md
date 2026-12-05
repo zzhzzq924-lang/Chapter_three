@@ -17,7 +17,7 @@ C53-RP1 的历史正式 manifest（运行时 SHA-256 前缀 `2e8ca473`）在当�
 正式结果和 manifest 的压缩分片位于 `archive_parts/`。分片按文件名排序后拼接并 gzip 解压即可恢复原始文件。使用：
 
 ```powershell
-python scr/experiments/ppo_slr/merge_p3_c53_rp2_archive.py --verify
+python scr/experiments/ppo_slr/merge_p3_c53_rp2_archive.py results/p3_c53_rp2_hurink12_mbpt/archive_parts --output-dir restored_p3_c53_rp2
 ```
 
 脚本会检查分片顺序、恢复文件大小和 SHA-256；不会重新生成场景或结果。
