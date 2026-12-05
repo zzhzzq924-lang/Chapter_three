@@ -1,0 +1,22 @@
+{
+  "manifest_sha256": "1f56571fae3339933ca0fb9bff086c4bf5433aea7dbbc0490cfa4ed7a9746f25",
+  "results_sha256": "82bd5063b3d0b7ed0fecb213102c170f56f4d064f4b78f2108c1f3a4198ac21e",
+  "manifest_scenario_count": 240,
+  "result_count": 960,
+  "expected_result_count": 960,
+  "unique_result_scenarios": 240,
+  "methods": {
+    "IG": 240,
+    "RS": 240,
+    "Masked_DQN": 240,
+    "GR_HM_PPO": 240
+  },
+  "errors": 0,
+  "truncated": 0,
+  "infeasible": 0,
+  "coupling_counts": {
+    "composite-coupled": 120,
+    "composite-independent": 120
+  },
+  "audit_ready": true
+}

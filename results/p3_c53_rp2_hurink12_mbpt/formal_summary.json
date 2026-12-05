@@ -1,0 +1,28 @@
+{
+  "manifest_sha256": "1f56571fae3339933ca0fb9bff086c4bf5433aea7dbbc0490cfa4ed7a9746f25",
+  "expected_records": 960,
+  "actual_records": 960,
+  "successful_records": 960,
+  "error_records": 0,
+  "truncated_records": 0,
+  "infeasible_records": 0,
+  "methods": {
+    "GR_HM_PPO": {
+      "n": 240,
+      "mean_J": 4.187570833333334
+    },
+    "IG": {
+      "n": 240,
+      "mean_J": 10.53455
+    },
+    "Masked_DQN": {
+      "n": 240,
+      "mean_J": 16.136104166666666
+    },
+    "RS": {
+      "n": 240,
+      "mean_J": 20.391891666666666
+    }
+  },
+  "formal_test_accessed": false
+}
