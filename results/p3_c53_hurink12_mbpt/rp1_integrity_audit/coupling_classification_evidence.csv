@@ -1,0 +1,4 @@
+﻿scenario_id,base_instance,severity,coupling_label,source_operation_key,mb_machine,pt_machine,direct_count,adjustable_count,scope_count,classification_rule
+p3c53_la01_light_01_49cbc80dee,LA01,light,composite-independent,"[4, 1]",3,2,2,1,1,composite-coupled iff len(adjustable_operations) > 1
+p3c53_la01_light_02_0b204fb188,LA01,light,composite-coupled,"[9, 5]",5,3,3,2,2,composite-coupled iff len(adjustable_operations) > 1
+p3c53_la01_light_03_65ca847523,LA01,light,composite-independent,"[6, 2]",2,3,2,1,1,composite-coupled iff len(adjustable_operations) > 1
