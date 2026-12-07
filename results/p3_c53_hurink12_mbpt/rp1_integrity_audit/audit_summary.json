@@ -1,0 +1,82 @@
+{
+  "status": "NOT_AUDIT_READY",
+  "historical_results": {
+    "path": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c53_hurink12_mbpt\\formal_results.jsonl",
+    "sha256": "e12620c3f1bab84944c5d528140b16a38b02906caf621b40ba5d94f4addce951",
+    "parsed_records": 960,
+    "parse_errors": [],
+    "unique_scenarios": 240,
+    "method_counts": {
+      "IG": 240,
+      "RS": 240,
+      "Masked_DQN": 240,
+      "GR_HM_PPO": 240
+    },
+    "four_methods_per_scenario": true
+  },
+  "manifest": {
+    "path": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c53_hurink12_mbpt\\hurink12_manifest.json",
+    "sha256": "536c1a08a5065a304b4e571c3be45ff2138e40040fb5075d5638dffcdba38526",
+    "parse_error": null,
+    "scenario_count": 240,
+    "result_manifest_id_intersection": 0,
+    "result_ids_missing_from_manifest": 240,
+    "manifest_ids_missing_from_results": 240,
+    "exact_match": false
+  },
+  "hash_chain": {
+    "formal_run_recorded_in_previous_report": "2e8ca473005ffbc636f350025b59420ca4939a2a4f53d12ea51ba20971a1db3e",
+    "earlier_regenerated_hash_recorded_in_previous_report": "68d53741a52364c261f28c525b167840d0c240b03fa184269de8e32bbb6cc600",
+    "current_manifest_sha256": "536c1a08a5065a304b4e571c3be45ff2138e40040fb5075d5638dffcdba38526",
+    "formal_summary_manifest_sha256": "536c1a08a5065a304b4e571c3be45ff2138e40040fb5075d5638dffcdba38526",
+    "current_regenerated_copy_sha256": "536c1a08a5065a304b4e571c3be45ff2138e40040fb5075d5638dffcdba38526",
+    "note": "The 2e8ca and 68d537 files are not present locally; only their prior report claims are available. The current manifest and formal_summary both resolve to 536c1a08, but its scenario IDs do not match the historical results."
+  },
+  "gr_hm_ppo_execution": {
+    "records": 240,
+    "solver_status_counts": {
+      "INTERFACE_BLOCKED": 232,
+      "NO_STRICT_IMPROVEMENT": 8
+    },
+    "plan_mask_one": 232,
+    "proposal_payload_present": 227,
+    "placements_total": 25731,
+    "accepted_and_executed_valid": 223,
+    "fallback_after_invalid_execution": 4,
+    "policy_rejected_keep_ig": 5,
+    "no_plan_keep_ig": 8,
+    "accepted_plan_mean_real_J_improvement": 7.421201793721973,
+    "interpretation": "The frozen row schema has no independent accepted/executed flag. Counts above use the runner's explicit decision field; placement_count is only a proposal payload count."
+  },
+  "coupling_audit": {
+    "current_manifest_label_counts": {
+      "composite-independent": 156,
+      "composite-coupled": 84
+    },
+    "generator_rule": "composite-coupled iff len(classification_summary.adjustable_operations) > 1",
+    "evidence_file": "D:\\河海研究生\\大论文\\第三章\\代码\\gr_hm_ppo_staged_workspace_20260717\\results\\p3_c53_hurink12_mbpt\\rp1_integrity_audit\\coupling_classification_evidence.csv",
+    "conclusion": "All current regenerated scenarios are independent because the classifier produced at most one adjustable operation; this is a generator/instance coverage limitation, not evidence that historical rows were coupled."
+  },
+  "file_hashes": {
+    "formal_results.jsonl": {
+      "sha256": "e12620c3f1bab84944c5d528140b16a38b02906caf621b40ba5d94f4addce951",
+      "bytes": 16936991
+    },
+    "hurink12_manifest.json": {
+      "sha256": "536c1a08a5065a304b4e571c3be45ff2138e40040fb5075d5638dffcdba38526",
+      "bytes": 29224154
+    },
+    "hurink12_manifest_regenerated_536c1a08.json": {
+      "sha256": "536c1a08a5065a304b4e571c3be45ff2138e40040fb5075d5638dffcdba38526",
+      "bytes": 29224154
+    },
+    "formal_summary.json": {
+      "sha256": "4db6654cc0079d0893bc3f9f4afa1c09d776ec1d6ae5eed699daf757fc159d00",
+      "bytes": 610
+    },
+    "pilot_results.json": {
+      "sha256": "beabbb59d3c2edd2f15842349dbfd3036aeec88dc04cfef8ca3bda5a875e90c9",
+      "bytes": 1466882
+    }
+  }
+}

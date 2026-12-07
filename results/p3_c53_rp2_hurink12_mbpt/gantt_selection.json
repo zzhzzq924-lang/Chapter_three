@@ -1,0 +1,8 @@
+{
+  "selected_formal_scenario_id": "p3c53rp2_la01_light_01_e6a0fb104e",
+  "plot_manifest_scenario_id": "p3c53rp2_la01_light_01_e6a0fb104e",
+  "base_instance": "LA01",
+  "coupling_label": "composite-coupled",
+  "manifest_id_exact_match": true,
+  "reason": "first feasible GR-HM-PPO record with final_schedule; fixed file order; ordinal mapping used only if regenerated manifest differs"
+}
